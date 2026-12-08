@@ -6,7 +6,6 @@ state = {
 	state_category = rural
 	#impassable = yes
 
-
 	resources = {
 		oil = 2
 		steel = 7
@@ -16,6 +15,7 @@ state = {
 	history = {
 		owner = LEM
 		add_core_of = LEM
+		victory_points = { 4927 35 }
 	}
 
 	provinces = { 2498 2499 2500 2501 4927 5659 5660 5661 }

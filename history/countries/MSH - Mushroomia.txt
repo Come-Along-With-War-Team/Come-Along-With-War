@@ -5,16 +5,18 @@ set_stability = 0.60
 set_war_support = 0.30
 
 set_politics = {
-    ruling_party = rationalism
+    ruling_party = traditionalism
     last_election = "1000.1.1"
     election_frequency = 48
     elections_allowed = yes
 }
 
 set_popularities = {
-    rationalism = 50
+    rationalism = 20
     supremacist = 10
     collectivism = 20
-    traditionalism = 20
+    traditionalism = 50
     annihilation = 0
 }
+
+recruit_character = MSH_mushroom_mayor

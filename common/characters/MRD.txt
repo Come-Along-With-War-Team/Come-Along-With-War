@@ -1,0 +1,16 @@
+characters = {
+    MRD_head_marauder = {
+        name = "Head Marauder"
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/MRD/Head_Marauder.dds"
+            }
+        }
+        country_leader = {
+            ideology = despotism
+            traits = { }
+            expire = "1965.1.1"
+            id = -1
+        }
+    }
+}

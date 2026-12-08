@@ -19,6 +19,7 @@ state = {
 	history = {
 		owner = RNG
 		add_core_of = RNG
+		victory_points = { 3710 35 }
 	}
 
 	provinces = { 3710 3711 3712 }

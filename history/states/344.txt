@@ -17,8 +17,8 @@ state = {
 	}
 
 	history = {
-		owner = WZC
-		add_core_of = WZC
+		owner = WIZ
+		add_core_of = WIZ
 	}
 
 	provinces = { 3626 3627 3629 3631 3632 3633 3634 3636 3637 3638 3639 }

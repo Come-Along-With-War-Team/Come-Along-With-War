@@ -162,9 +162,9 @@
  GLS_DEF:0 "the Glass Kingdom"
  GLS_ADJ:0 "Glass"
 
- WZC:0 "Wizard Territory"
- WZC_DEF:0 "the Wizard Territory"
- WZC_ADJ:0 "Wizard"
+ WIZ:0 "Wizard Territory"
+ WIZ_DEF:0 "the Wizard Territory"
+ WIZ_ADJ:0 "Wizard"
 
  GRD:0 "Gridface Kingdom"
  GRD_DEF:0 "the Gridface Kingdom"
@@ -258,12 +258,12 @@
  TRE_DEF:0 "The Tree"
  TRE_ADJ:0 "Arboreal"
 
- RNG:0 "Engagement Ring Principality"
- RNG_DEF:0 "the Engagement Ring Principality"
+ RNG:0 "Engagement Ring Kingdom"
+ RNG_DEF:0 "the Engagement Ring Kingdom"
  RNG_ADJ:0 "Ring"
 
- FYG:0 "Frozen Yogurt Principality"
- FYG_DEF:0 "the Frozen Yogurt Principality"
+ FYG:0 "Frozen Yogurt Kingdom"
+ FYG_DEF:0 "the Frozen Yogurt Kingdom"
  FYG_ADJ:0 "Frozen Yogurt"
 
  CTN:0 "Cotton Candy Kingdom"

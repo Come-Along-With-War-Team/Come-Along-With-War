@@ -1,0 +1,16 @@
+characters = {
+    TRE_the_owl = {
+        name = "The Owl"
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/TRE/The_Owl.dds"
+            }
+        }
+        country_leader = {
+            ideology = national_confectionism
+            traits = { }
+            expire = "1965.1.1"
+            id = -1
+        }
+    }
+}

@@ -1,0 +1,16 @@
+characters = {
+    RNG_engagement_ring_princess = {
+        name = "Engagement Ring Princess"
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/RNG/Engagement_Ring_Princess.dds"
+            }
+        }
+        country_leader = {
+            ideology = despotism
+            traits = { }
+            expire = "1965.1.1"
+            id = -1
+        }
+    }
+}

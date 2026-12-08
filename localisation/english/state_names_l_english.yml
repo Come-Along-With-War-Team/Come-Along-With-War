@@ -1,10 +1,37 @@
 ﻿l_english:
 
 # CND CANDY KINGDOM
-
  STATE_820:0 "Candy Central"
  STATE_535:0 "Lake Butterscotch"
  STATE_439:0 "Lower Snacksony"
  STATE_289:0 "Bearn"
  STATE_382:0 "Sourland"
- STATE_1082:0 "Central Ice"
+ STATE_61:0 "Treefort"
+
+# GUMBALDIA
+ STATE_534:0 "Gumbaldia"
+ STATE_9:0 "Lollyville"
+
+#DUCHY OF NUTS
+ STATE_844:0 "Duketown"
+
+# LEMONGRAB
+ STATE_570:0 "Castle Lemongrab"
+
+# BEAUTOPIA
+ STATE_771:0 "Beautopia"
+
+# VERITAS
+ STATE_153:0 "Orchard"
+
+# ORDER OF MATTHEW
+ STATE_446:0 "Mount Matthew"
+
+# MARAUDERS
+ STATE_472:0 "Boom Boom Mountains"
+
+# ENGAGMENT RING
+ STATE_357:0 "Solitaire"
+
+# ICE KINGDOM
+ STATE_776:0 "Central Ice"

@@ -18,8 +18,8 @@ state = {
 	}
 
 	history = {
-		owner = WZC
-		add_core_of = WZC
+		owner = WIZ
+		add_core_of = WIZ
 		victory_points = { 6859 35 }
 	}
 

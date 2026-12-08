@@ -1,0 +1,16 @@
+characters = {
+    FYG_frozen_yogurt_princess = {
+        name = "Frozen Yogurt Princess"
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/FYG/Frozen_Yogurt_Princess.dds"
+            }
+        }
+        country_leader = {
+            ideology = despotism
+            traits = { }
+            expire = "1965.1.1"
+            id = -1
+        }
+    }
+}

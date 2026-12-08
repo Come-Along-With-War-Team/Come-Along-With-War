@@ -12,9 +12,11 @@ set_politics = {
 }
 
 set_popularities = {
-    rationalism = 15
-    supremacist = 65
+    rationalism = 10
+    supremacist = 75
     collectivism = 5
-    traditionalism = 15
+    traditionalism = 10
     annihilation = 0
 }
+
+recruit_character = ASN_me_mow

@@ -18,3 +18,5 @@ set_popularities = {
     traditionalism = 20
     annihilation = 5
 }
+
+recruit_character = WIZ_grand_master_wizard

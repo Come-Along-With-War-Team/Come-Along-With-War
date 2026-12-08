@@ -15,3 +15,5 @@ set_popularities = {
 	traditionalism = 65
 	annihilation = 0
 }
+
+recruit_character = MRD_head_marauder

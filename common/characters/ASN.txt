@@ -1,0 +1,16 @@
+characters = {
+    ASN_me_mow = {
+        name = "Me-Mow"
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/ASN/Me_Mow.dds"
+            }
+        }
+        country_leader = {
+            ideology = national_confectionism
+            traits = { }
+            expire = "1965.1.1"
+            id = -1
+        }
+    }
+}

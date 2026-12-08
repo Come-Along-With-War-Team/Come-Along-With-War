@@ -22,4 +22,6 @@ set_popularities = {
     annihilation = 0
 }
 
+recruit_character = ICE_ice_king
+
 add_ideas = { }

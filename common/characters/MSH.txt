@@ -1,0 +1,16 @@
+characters = {
+    MSH_mushroom_mayor = {
+        name = "Mushroom Mayor"
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/MSH/Mushroom_Mayor.dds"
+            }
+        }
+        country_leader = {
+            ideology = despotism
+            traits = { }
+            expire = "1965.1.1"
+            id = -1
+        }
+    }
+}

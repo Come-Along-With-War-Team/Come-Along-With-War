@@ -1,0 +1,16 @@
+characters = {
+    ICE_ice_king = {
+        name = "Ice King"
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/ICE/Ice_King.dds"
+            }
+        }
+        country_leader = {
+            ideology = despotism
+            traits = { }
+            expire = "1965.1.1"
+            id = -1
+        }
+    }
+}

@@ -1,0 +1,16 @@
+characters = {
+    BTP_susan_strong = {
+        name = "Susan Strong"
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/BTP/Susan_Strong.dds"
+            }
+        }
+        country_leader = {
+            ideology = bonnibelianism
+            traits = { }
+            expire = "1965.1.1"
+            id = -1
+        }
+    }
+}

@@ -1,0 +1,16 @@
+characters = {
+    CTN_cotton_candy_princess = {
+        name = "Cotton Candy Princess"
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/CTN/Cotton_Candy_Princess.dds"
+            }
+        }
+        country_leader = {
+            ideology = bonnibelianism
+            traits = { }
+            expire = "1965.1.1"
+            id = -1
+        }
+    }
+}

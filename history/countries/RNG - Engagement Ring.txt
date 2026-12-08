@@ -1,4 +1,4 @@
-capital = 71
+capital = 357
 
 set_research_slots = 2
 set_stability = 0.65
@@ -18,3 +18,5 @@ set_popularities = {
     traditionalism = 55
     annihilation = 0
 }
+
+recruit_character = RNG_engagement_ring_princess
