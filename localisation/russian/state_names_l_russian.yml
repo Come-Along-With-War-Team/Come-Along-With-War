@@ -1,1 +1,37 @@
 ﻿l_russian:
+
+# CND CANDY KINGDOM
+ STATE_820: "Candy Central"
+ STATE_535: "Lake Butterscotch"
+ STATE_439: "Lower Snacksony"
+ STATE_289: "Bearn"
+ STATE_382: "Sourland"
+ STATE_61: "Treefort"
+
+# GUMBALDIA
+ STATE_534: "Гумбальдия"
+ STATE_9: "Леденьцверг"
+
+#DUCHY OF NUTS
+ STATE_844: "Герцоград"
+
+# LEMONGRAB
+ STATE_570: "Castle Lemongrab"
+
+# BEAUTOPIA
+ STATE_771: "Красотопия"
+
+# VERITAS
+ STATE_153: "Старчбург"
+
+# ORDER OF MATTHEW
+ STATE_446: "Гора Матфея"
+
+# MARAUDERS
+ STATE_472: "Гора Бум-бум"
+
+# ENGAGMENT RING
+ STATE_357: "Пасьянс"
+
+# ICE KINGDOM
+ STATE_776: "Ледяная твердыня"
