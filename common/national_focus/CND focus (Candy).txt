@@ -1,0 +1,282 @@
+﻿search_filter_prios = {
+	FOCUS_FILTER_POLITICAL = 1010
+	FOCUS_FILTER_RESEARCH = 522
+	FOCUS_FILTER_INDUSTRY = 509
+	FOCUS_FILTER_ARMY_XP = 103
+	FOCUS_FILTER_NAVY_XP = 102
+	FOCUS_FILTER_AIR_XP = 101
+}
+
+focus_tree = {
+	id = candy_focus
+
+	country = {
+		base = 0
+		modifier = {
+			add = 10
+			tag = CND
+		}
+	}
+
+	default = no
+	reset_on_civilwar = no
+
+	initial_show_position = {
+		focus = CND_mama_knows_best
+	}
+
+	focus = {
+		id = CND_mama_knows_best
+		icon = GFX_goal_generic_allies_build_infantry
+		cost = 0
+
+		x = 10
+		y = 0
+
+		available = {
+			always = no
+		}
+
+		mutually_exclusive = { focus = CND_no_more_secrets }
+
+		completion_reward = { 
+			add_political_power = 50
+			add_popularity = {
+				ideology = rationalism
+				popularity = 0.1
+			}
+			swap_ideas = {
+				remove_idea = CND_a_house_divided
+				add_idea = CND_a_house_divided_iron
+			}
+		}
+	}
+
+	focus = {
+		id = CND_the_cooler_monitor_room
+		icon = GFX_goal_generic_allies_build_infantry
+		cost = 5
+
+		relative_position_id = CND_mama_knows_best
+		x = 0
+		y = 1
+
+		prerequisite = { focus = CND_mama_knows_best }
+
+		completion_reward = { 
+			
+		}
+	}
+
+	focus = {
+		id = CND_silence_the_graveyard_shift
+		icon = GFX_goal_generic_allies_build_infantry
+		cost = 5
+
+		relative_position_id = CND_the_cooler_monitor_room
+		x = 0
+		y = 1
+
+		prerequisite = { focus = CND_the_cooler_monitor_room }
+
+		completion_reward = { 
+			
+		}
+	}
+
+	focus = {
+		id = CND_o_captain_my_captain
+		icon = GFX_goal_generic_allies_build_infantry
+		cost = 5
+
+		relative_position_id = CND_silence_the_graveyard_shift
+		x = -1
+		y = 1
+
+		prerequisite = { focus = CND_silence_the_graveyard_shift }
+
+		completion_reward = { 
+			
+		}
+	}
+
+	focus = {
+		id = CND_reactivate_the_gumball_guards
+		icon = GFX_goal_generic_allies_build_infantry
+		cost = 5
+
+		relative_position_id = CND_o_captain_my_captain
+		x = 0
+		y = 1
+
+		prerequisite = { focus = CND_o_captain_my_captain }
+
+		completion_reward = { 
+			
+		}
+	}
+
+	focus = {
+		id = CND_royal_confectionary_armory
+		icon = GFX_goal_generic_allies_build_infantry
+		cost = 5
+
+		relative_position_id = CND_silence_the_graveyard_shift
+		x = 1
+		y = 1
+
+		prerequisite = { focus = CND_silence_the_graveyard_shift }
+
+		completion_reward = { 
+			
+		}
+	}
+
+	focus = {
+		id = CND_ball_blam_ordinance
+		icon = GFX_goal_generic_allies_build_infantry
+		cost = 5
+
+		relative_position_id = CND_royal_confectionary_armory
+		x = 0
+		y = 1
+
+		prerequisite = { focus = CND_royal_confectionary_armory }
+
+		completion_reward = { 
+			
+		}
+	}
+
+	focus = {
+		id = CND_no_more_secrets
+		icon = GFX_goal_generic_allies_build_infantry
+		cost = 0
+
+		relative_position_id = CND_mama_knows_best
+		x = 5
+		y = 0
+
+		available = {
+			always = no
+		}
+
+		mutually_exclusive = { focus = CND_mama_knows_best }
+
+		completion_reward = { 
+			add_stability = 0.05
+			add_popularity = {
+				ideology = traditionalism
+				popularity = 0.1
+			}
+			add_popularity = {
+				ideology = collectivism
+				popularity = 0.1
+			}
+			swap_ideas = {
+				remove_idea = CND_a_house_divided
+				add_idea = CND_a_house_divided_reform
+			}
+			remove_idea = CND_the_monitor_room
+		}
+	}
+
+	focus = {
+		id = CND_open_the_dungeon
+		icon = GFX_goal_generic_allies_build_infantry
+		cost = 5
+
+		relative_position_id = CND_no_more_secrets
+		x = 0
+		y = 1
+
+		prerequisite = { focus = CND_no_more_secrets }
+
+		completion_reward = { 
+			
+		}
+	}
+
+	focus = {
+		id = CND_royal_knight_errant
+		icon = GFX_goal_generic_allies_build_infantry
+		cost = 5
+
+		relative_position_id = CND_open_the_dungeon
+		x = -2
+		y = 1
+
+		prerequisite = { focus = CND_open_the_dungeon }
+
+		completion_reward = { 
+			
+		}
+	}
+
+	focus = {
+		id = CND_sugar_carta
+		icon = GFX_goal_generic_allies_build_infantry
+		cost = 5
+
+		relative_position_id = CND_open_the_dungeon
+		x = 0
+		y = 1
+
+		prerequisite = { focus = CND_open_the_dungeon }
+
+		completion_reward = { 
+			
+		}
+	}
+
+	focus = {
+		id = CND_favor_for_bonnie
+		icon = GFX_goal_generic_allies_build_infantry
+		cost = 5
+
+		relative_position_id = CND_open_the_dungeon
+		x = 2
+		y = 1
+
+		prerequisite = { focus = CND_open_the_dungeon }
+
+		completion_reward = { 
+			
+		}
+	}
+
+	focus = {
+		id = CND_guards_of_the_free_realm
+		icon = GFX_goal_generic_allies_build_infantry
+		cost = 5
+
+		relative_position_id = CND_sugar_carta
+		x = 0
+		y = 1
+
+		prerequisite = { focus = CND_royal_knight_errant }
+		prerequisite = { focus = CND_sugar_carta }
+		prerequisite = { focus = CND_favor_for_bonnie }
+
+
+		completion_reward = { 
+			
+		}
+	}
+
+	focus = {
+		id = CND_call_of_the_commons
+		icon = GFX_goal_generic_allies_build_infantry
+		cost = 5
+
+		relative_position_id = CND_guards_of_the_free_realm
+		x = 0
+		y = 1
+
+		prerequisite = { focus = CND_guards_of_the_free_realm }
+
+		completion_reward = { 
+			
+		}
+	}
+}

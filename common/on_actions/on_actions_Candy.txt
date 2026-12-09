@@ -1,0 +1,20 @@
+on_actions = { 
+  on_startup = { 
+    effect = { 
+      CND = { 
+        country_event = { 
+          id = caw_cnd.1 # The Weight of The Sugar Crown
+          days = 7
+        } 
+        country_event = { 
+          id = caw_cnd.2 # Something in the North
+          days = 122
+        } 
+        country_event = { 
+          id = caw_cnd.3 # The Porch at Dusk
+          days = 244
+        } 
+      } 
+    } 
+  } 
+}

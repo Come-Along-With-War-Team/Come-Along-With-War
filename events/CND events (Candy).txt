@@ -1,0 +1,51 @@
+
+###########################
+# Candy events
+###########################
+
+add_namespace = caw_cnd
+
+country_event = { # The Weight of The Sugar Crown
+	id = caw_cnd.1
+	title = caw_cnd.1.t
+	desc = caw_cnd.1.d
+
+	is_triggered_only = yes #triggered 7 days after game start
+
+	option = {
+		name = caw_cnd.1.a
+        complete_national_focus = CND_mama_knows_best
+	}
+    option = {
+        name = caw_cnd.1.b
+        complete_national_focus = CND_no_more_secrets
+    }
+}
+
+country_event = { # Something in the North
+	id = caw_cnd.2
+	title = caw_cnd.2.t
+	desc = caw_cnd.2.d
+
+	is_triggered_only = yes #triggered 4 months after game start
+
+	option = {
+		name = caw_cnd.2.a
+	}
+}
+
+
+country_event = { # The Porch at Dusk
+	id = caw_cnd.3
+	title = caw_cnd.3.t
+	desc = caw_cnd.3.d
+
+	is_triggered_only = yes #triggered 8 months after game start
+
+	option = {
+		name = caw_cnd.3.a
+	}
+	option = {
+		name = caw_cnd.3.b
+	}
+}
