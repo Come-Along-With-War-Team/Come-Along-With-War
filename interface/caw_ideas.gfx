@@ -1,5 +1,10 @@
 spriteTypes = {
     spriteType = {
+        name = "GFX_idea_wip_icon"
+        texturefile = "gfx/interface/ideas/idea_wip_icon.dds"
+    }
+
+    spriteType = {
         name = "GFX_idea_CND_the_monitor_room"
         texturefile = "gfx/interface/ideas/CND/CND_the_monitor_room.dds"
     }

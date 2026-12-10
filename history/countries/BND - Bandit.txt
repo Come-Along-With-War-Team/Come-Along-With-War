@@ -18,3 +18,5 @@ set_popularities = {
     traditionalism = 20
     annihilation = 0
 }
+
+recruit_character = BND_generic_leader

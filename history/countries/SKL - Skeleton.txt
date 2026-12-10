@@ -18,3 +18,5 @@ set_popularities = {
     traditionalism = 55
     annihilation = 10
 }
+
+recruit_character = SKL_generic_leader

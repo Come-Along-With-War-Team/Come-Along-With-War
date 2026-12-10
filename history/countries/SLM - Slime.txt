@@ -26,3 +26,5 @@ set_popularities = {
 }
 
 add_ideas = { }
+
+recruit_character = SLM_generic_leader

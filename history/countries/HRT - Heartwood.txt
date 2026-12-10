@@ -18,3 +18,5 @@ set_popularities = {
     traditionalism = 60
     annihilation = 0
 }
+
+recruit_character = HRT_generic_leader

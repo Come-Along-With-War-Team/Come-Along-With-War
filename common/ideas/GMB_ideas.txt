@@ -1,0 +1,122 @@
+ideas = {
+    country = {
+        GMB_triumvirate_of_candy = {
+            picture = wip_icon
+            allowed = {
+                always = no
+            }
+            removal_cost = -1
+            modifier = {
+                political_power_gain = -0.15
+                stability_factor = -0.05
+                drift_defence_factor = -0.15
+            }
+        }
+
+        GMB_overnight_metropolis = {
+            picture = wip_icon
+            allowed = {
+                always = no
+            }
+            removal_cost = -1
+            modifier = {
+                production_speed_arms_factory_factor = 0.15
+                industrial_capacity_factory = 0.10
+                production_factory_max_efficiency_factor = -0.15
+                consumer_goods_factor = 0.20
+                stability_factor = -0.10
+            }
+        }
+
+        GMB_dum_dum_doctrine = {
+            picture = wip_icon
+            allowed = {
+                always = no
+            }
+            removal_cost = -1
+            modifier = {
+                trade_opinion_factor = -0.50
+                opinion_gain_monthly_factor = -0.35
+                generate_wargoal_tension = -0.25
+                subversive_activites_upkeep = -0.25
+                resistance_target = -0.10
+            }
+        }
+
+        GMB_eight_hundred_years_of_spite = {
+            picture = wip_icon
+            allowed = {
+                always = no
+            }
+            removal_cost = -1
+            modifier = {
+                war_support_factor = 0.15
+                justify_war_goal_time = -0.25
+                research_speed_factor = -0.10
+                training_time_factor = -0.10
+            }
+        }
+
+        GMB_northern_powerhouse = {
+            picture = wip_icon
+            allowed = {
+                always = no
+            }
+            removal_cost = -1
+            modifier = {
+                production_speed_industrial_complex_factor = 0.15
+                production_speed_arms_factory_factor = 0.10
+                industrial_capacity_factory = 0.10
+                production_factory_max_efficiency_factor = 0.10
+                consumer_goods_factor = -0.05
+            }
+        }
+
+        GMB_weaponized_dum_dum = {
+            picture = wip_icon
+            allowed = {
+                always = no
+            }
+            removal_cost = -1
+            modifier = {
+                trade_opinion_factor = -0.50
+                opinion_gain_monthly_factor = -0.35
+                resistance_target = -0.20
+                army_artillery_attack_factor = 0.10
+                breakthrough_factor = 0.05
+                land_reinforce_rate = 0.02
+            }
+        }
+
+        GMB_war_foundry_overdrive = {
+            picture = wip_icon
+            allowed = {
+                always = no
+            }
+            removal_cost = -1
+            modifier = {
+                production_speed_arms_factory_factor = 0.25
+                industrial_capacity_factory = 0.20
+                production_factory_efficiency_gain_factor = 0.10
+                production_factory_max_efficiency_factor = -0.05
+                stability_factor = -0.05
+            }
+        }
+
+        GMB_great_gum_war = {
+            picture = wip_icon
+            allowed = {
+                always = no
+            }
+            removal_cost = -1
+            modifier = {
+                army_speed_factor = 0.10
+                supply_consumption_factor = -0.15
+            }
+            targeted_modifier = {
+                tag = CND
+                attack_bonus_against = 0.10
+            }
+        }
+    }
+}

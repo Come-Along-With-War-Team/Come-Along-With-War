@@ -18,3 +18,5 @@ set_popularities = {
     traditionalism = 55
     annihilation = 0
 }
+
+recruit_character = PNT_generic_leader

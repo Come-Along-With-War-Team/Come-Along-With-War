@@ -1,0 +1,174 @@
+add_namespace = caw_gmb
+
+# Intro event (fired by GMB_out_of_the_punch_bowl)
+country_event = {
+	id = caw_gmb.1
+	title = caw_gmb.1.t
+	desc = caw_gmb.1.d
+	picture = GFX_report_event_generic_conference
+
+	is_triggered_only = yes
+
+	option = {
+		name = caw_gmb.1.a
+		add_political_power = 25
+		add_war_support = 0.05
+	}
+}
+
+# Ultimatum sent to RNG (fired by GMB_demand_the_engagement_ring)
+country_event = {
+	id = caw_gmb.2
+	title = caw_gmb.2.t
+	desc = caw_gmb.2.d
+	picture = GFX_report_event_generic_army
+
+	is_triggered_only = yes
+
+	option = {
+		name = caw_gmb.2.a
+		ai_chance = {
+			base = 60
+		}
+		GMB = {
+			annex_country = {
+				target = RNG
+				transfer_troops = no
+			}
+			country_event = {
+				id = caw_gmb.3
+				days = 1
+			}
+		}
+	}
+
+	option = {
+		name = caw_gmb.2.b
+		ai_chance = {
+			base = 40
+		}
+		GMB = {
+			country_event = {
+				id = caw_gmb.4
+				days = 1
+			}
+		}
+	}
+}
+
+# RNG submits (sent to GMB)
+country_event = {
+	id = caw_gmb.3
+	title = caw_gmb.3.t
+	desc = caw_gmb.3.d
+	picture = GFX_report_event_generic_sign_treaty1
+
+	is_triggered_only = yes
+
+	option = {
+		name = caw_gmb.3.a
+		add_stability = 0.05
+		add_political_power = 10
+	}
+}
+
+# RNG refuses (sent to GMB)
+country_event = {
+	id = caw_gmb.4
+	title = caw_gmb.4.t
+	desc = caw_gmb.4.d
+	picture = GFX_report_event_generic_military_parade
+
+	is_triggered_only = yes
+
+	option = {
+		name = caw_gmb.4.a
+		create_wargoal = {
+			type = annex_everything
+			target = RNG
+		}
+	}
+}
+
+# Ultimatum sent to EMR (fired by GMB_the_emerald_question)
+country_event = {
+	id = caw_gmb.5
+	title = caw_gmb.5.t
+	desc = caw_gmb.5.d
+	picture = GFX_report_event_generic_army
+
+	is_triggered_only = yes
+
+	option = {
+		name = caw_gmb.5.a
+		ai_chance = {
+			base = 80
+		}
+		GMB = {
+			country_event = {
+				id = caw_gmb.6
+				days = 1
+			}
+		}
+	}
+
+	option = {
+		name = caw_gmb.5.b
+		ai_chance = {
+			base = 20
+		}
+		GMB = {
+			annex_country = {
+				target = EMR
+				transfer_troops = no
+			}
+			country_event = {
+				id = caw_gmb.7
+				days = 1
+			}
+		}
+	}
+}
+
+# EMR refuses (sent to GMB)
+country_event = {
+	id = caw_gmb.6
+	title = caw_gmb.6.t
+	desc = caw_gmb.6.d
+	picture = GFX_report_event_generic_military_parade
+
+	is_triggered_only = yes
+
+	option = {
+		name = caw_gmb.6.a
+		add_named_threat = {
+			threat = 5
+			name = GMB_the_emerald_question
+		}
+		create_wargoal = {
+			type = annex_everything
+			target = EMR
+		}
+	}
+}
+
+# EMR submits (sent to GMB)
+country_event = {
+	id = caw_gmb.7
+	title = caw_gmb.7.t
+	desc = caw_gmb.7.d
+	picture = GFX_report_event_generic_sign_treaty1
+
+	is_triggered_only = yes
+
+	option = {
+		name = caw_gmb.7.a
+		add_war_support = 0.05
+		add_named_threat = {
+			threat = 5
+			name = GMB_the_emerald_question
+		}
+	}
+}
+
+# what are you doing here?

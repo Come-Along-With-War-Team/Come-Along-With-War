@@ -18,3 +18,5 @@ set_popularities = {
     traditionalism = 50
     annihilation = 0
 }
+
+recruit_character = GOB_generic_leader

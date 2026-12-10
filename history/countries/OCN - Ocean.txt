@@ -18,3 +18,5 @@ set_popularities = {
     traditionalism = 15
     annihilation = 0
 }
+
+recruit_character = OCN_generic_leader

@@ -18,3 +18,5 @@ set_popularities = {
 	traditionalism = 25
 	annihilation = 55
 }
+
+recruit_character = MTH_generic_leader
