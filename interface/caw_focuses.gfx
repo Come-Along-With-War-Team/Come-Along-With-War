@@ -1,0 +1,6 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_focus_wip_icon"
+        texturefile = "gfx/interface/goals/focus_wip_icon.dds"
+    }
+}
