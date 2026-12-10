@@ -1,0 +1,631 @@
+focus_tree = {
+	id = GENERIC_focus_tree
+	country = {
+		factor = 1
+	}
+	default = yes
+	shared_focus = GENERIC_create_army
+	shared_focus = GENERIC_foundation_of_economy
+	continuous_focus_position = { x = 5 y = 6 }
+	shortcut = {
+		name = GENERIC_left
+		target = GENERIC_left
+		scroll_wheel_factor = 1
+		trigger = {
+			NOT = { has_completed_focus = GENERIC_right }
+		}
+	}
+	shortcut = {
+		name = GENERIC_right
+		target = GENERIC_right
+		scroll_wheel_factor = 1
+		trigger = {
+			NOT = { has_completed_focus = GENERIC_left }
+		}
+	}
+	shortcut = {
+		name = GENERIC_create_army
+		target = GENERIC_create_army
+		scroll_wheel_factor = 1
+	}
+	focus = {
+		id = GENERIC_one_leader
+		icon = GFX_goal_unknown
+		cost = 2
+		mutually_exclusive = {
+			focus = GENERIC_common
+		}
+		x = 10
+		y = 0
+
+	}
+	focus = {
+		id = GENERIC_common
+		icon = GFX_goal_unknown
+		cost = 2
+		mutually_exclusive = {
+			focus = GENERIC_one_leader
+		}
+		x = 8
+		y = 0
+
+	}
+	focus = {
+		id = GENERIC_big_policy
+		icon = GFX_goal_unknown
+		cost = 5
+		x = 15
+		y = 0
+
+	}
+	focus = {
+		id = GENERIC_many_benefits
+		icon = GFX_goal_unknown
+		cost = 2
+		prerequisite = {
+			focus = GENERIC_one_leader
+			focus = GENERIC_common
+		}
+		mutually_exclusive = {
+			focus = GENERIC_many_taxes
+		}
+		x = 8
+		y = 1
+
+	}
+	focus = {
+		id = GENERIC_many_taxes
+		icon = GFX_goal_unknown
+		cost = 2
+		prerequisite = {
+			focus = GENERIC_one_leader
+			focus = GENERIC_common
+		}
+		mutually_exclusive = {
+			focus = GENERIC_many_benefits
+		}
+		x = 10
+		y = 1
+
+	}
+	focus = {
+		id = GENERIC_multiculture
+		icon = GFX_goal_unknown
+		cost = 2
+		prerequisite = {
+			focus = GENERIC_many_taxes
+			focus = GENERIC_many_benefits
+		}
+		mutually_exclusive = {
+			focus = GENERIC_one_nation
+		}
+		x = 8
+		y = 2
+
+	}
+	focus = {
+		id = GENERIC_one_nation
+		icon = GFX_goal_unknown
+		cost = 2
+		prerequisite = {
+			focus = GENERIC_many_taxes
+			focus = GENERIC_many_benefits
+		}
+		mutually_exclusive = {
+			focus = GENERIC_multiculture
+		}
+		x = 10
+		y = 2
+
+	}
+	focus = {
+		id = GENERIC_federalism
+		icon = GFX_goal_unknown
+		cost = 2
+		prerequisite = {
+			focus = GENERIC_one_nation
+			focus = GENERIC_multiculture
+		}
+		mutually_exclusive = {
+			focus = GENERIC_unite_territory
+		}
+		x = 8
+		y = 3
+
+	}
+	focus = {
+		id = GENERIC_unite_territory
+		icon = GFX_goal_unknown
+		cost = 2
+		prerequisite = {
+			focus = GENERIC_one_nation
+			focus = GENERIC_multiculture
+		}
+		mutually_exclusive = {
+			focus = GENERIC_federalism
+		}
+		x = 10
+		y = 3
+
+	}
+	focus = {
+		id = GENERIC_left
+		icon = GFX_goal_unknown
+		cost = 5
+		prerequisite = {
+			focus = GENERIC_federalism
+			focus = GENERIC_unite_territory
+		}
+		mutually_exclusive = {
+			focus = GENERIC_right
+		}
+		x = 3
+		y = 4
+
+	}
+	focus = {
+		id = GENERIC_collectivism
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_left
+		}
+		mutually_exclusive = {
+			focus = GENERIC_rationalism
+		}
+		x = 1
+		y = 5
+
+	}
+	focus = {
+		id = GENERIC_rationalism
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_left
+		}
+		mutually_exclusive = {
+			focus = GENERIC_collectivism
+		}
+		x = 5
+		y = 5
+
+	}
+	focus = {
+		id = GENERIC_state_of_science
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_rationalism
+		}
+		x = 4
+		y = 6
+
+	}
+	focus = {
+		id = GENERIC_constitution_project
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_rationalism
+		}
+		x = 6
+		y = 6
+
+	}
+	focus = {
+		id = GENERIC_neutrality
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_big_policy
+		}
+		mutually_exclusive = {
+			focus = GENERIC_expansionare
+		}
+		x = 14
+		y = 1
+
+	}
+	focus = {
+		id = GENERIC_peaseful_policy
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_neutrality
+		}
+		x = 13
+		y = 2
+
+	}
+	focus = {
+		id = GENERIC_army_neutral
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_peaseful_policy
+		}
+		x = 13
+		y = 3
+
+	}
+	focus = {
+		id = GENERIC_right
+		icon = GFX_goal_unknown
+		cost = 5
+		prerequisite = {
+			focus = GENERIC_federalism
+			focus = GENERIC_unite_territory
+		}
+		mutually_exclusive = {
+			focus = GENERIC_left
+		}
+		x = 15
+		y = 4
+
+	}
+	focus = {
+		id = GENERIC_traditionalism
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_right
+		}
+		mutually_exclusive = {
+			focus = GENERIC_supremacist
+		}
+		x = 13
+		y = 5
+
+	}
+	focus = {
+		id = GENERIC_annihilation
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_left
+			focus = GENERIC_right
+		}
+		x = 9
+		y = 5
+
+	}
+	focus = {
+		id = GENERIC_all_economy_in_our_hands
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_annihilation
+		}
+		mutually_exclusive = {
+			focus = GENERIC_free_economy
+		}
+		x = 8
+		y = 6
+
+	}
+	focus = {
+		id = GENERIC_free_economy
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_annihilation
+		}
+		mutually_exclusive = {
+			focus = GENERIC_all_economy_in_our_hands
+		}
+		x = 10
+		y = 6
+
+	}
+	focus = {
+		id = GENERIC_cult_of_family
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_traditionalism
+		}
+		x = 13
+		y = 6
+
+	}
+	focus = {
+		id = GENERIC_our_history
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_cult_of_family
+		}
+		x = 12
+		y = 7
+
+	}
+	focus = {
+		id = GENERIC_monarch
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_cult_of_family
+		}
+		x = 14
+		y = 7
+
+	}
+	focus = {
+		id = GENERIC_religion
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_monarch
+		}
+		x = 14
+		y = 8
+
+	}
+	focus = {
+		id = GENERIC_expansionare
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_big_policy
+		}
+		mutually_exclusive = {
+			focus = GENERIC_neutrality
+		}
+		x = 16
+		y = 1
+
+	}
+	focus = {
+		id = GENERIC_propaganda
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_neutrality
+			focus = GENERIC_expansionare
+		}
+		x = 15
+		y = 2
+
+	}
+	focus = {
+		id = GENERIC_supremacist
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_right
+		}
+		mutually_exclusive = {
+			focus = GENERIC_traditionalism
+		}
+		x = 17
+		y = 5
+
+	}
+	focus = {
+		id = GENERIC_ierarhiya
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_supremacist
+		}
+		x = 16
+		y = 6
+
+	}
+	focus = {
+		id = GENERIC_coorporativism
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_ierarhiya
+		}
+		x = 16
+		y = 7
+
+	}
+	focus = {
+		id = GENERIC_wargoal
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_expansionare
+		}
+		x = 17
+		y = 2
+
+	}
+	focus = {
+		id = GENERIC_wargoal2
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_wargoal
+		}
+		x = 17
+		y = 3
+
+	}
+	focus = {
+		id = GENERIC_plan_economy
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_collectivism
+		}
+		x = 1
+		y = 6
+
+	}
+	focus = {
+		id = GENERIC_workers_unions
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_plan_economy
+		}
+		x = 0
+		y = 7
+
+	}
+	focus = {
+		id = GENERIC_voluntery
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_plan_economy
+		}
+		x = 2
+		y = 7
+
+	}
+	focus = {
+		id = GENERIC_civil_solidarity
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_workers_unions
+			focus = GENERIC_voluntery
+		}
+		x = 1
+		y = 8
+
+	}
+	focus = {
+		id = GENERIC_support_from_state
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_civil_solidarity
+		}
+		x = 1
+		y = 9
+
+	}
+	focus = {
+		id = GENERIC_generation_of_might
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_state_of_science
+		}
+		x = 4
+		y = 7
+
+	}
+	focus = {
+		id = GENERIC_torth_of_thuth
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_constitution_project
+		}
+		x = 6
+		y = 7
+
+	}
+	focus = {
+		id = GENERIC_liberalism
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_generation_of_might
+		}
+		prerequisite = {
+			focus = GENERIC_torth_of_thuth
+		}
+		x = 5
+		y = 8
+
+	}
+	focus = {
+		id = GENERIC_best_nation
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_supremacist
+		}
+		x = 18
+		y = 6
+
+	}
+	focus = {
+		id = GENERIC_cult_of_heroes
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_best_nation
+		}
+		x = 18
+		y = 7
+
+	}
+	focus = {
+		id = GENERIC_autarky
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_coorporativism
+			focus = GENERIC_cult_of_heroes
+		}
+		x = 17
+		y = 8
+
+	}
+	focus = {
+		id = GENERIC_culture_renesance
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_our_history
+		}
+		x = 12
+		y = 8
+
+	}
+	focus = {
+		id = GENERIC_power_of_single_human
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_all_economy_in_our_hands
+			focus = GENERIC_free_economy
+		}
+		x = 9
+		y = 7
+
+	}
+	focus = {
+		id = GENERIC_anarchism_and_capitalism
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_power_of_single_human
+		}
+		x = 9
+		y = 8
+
+	}
+	focus = {
+		id = GENERIC_militarism
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_anarchism_and_capitalism
+		}
+		x = 9
+		y = 9
+
+	}
+	focus = {
+		id = GENERIC_onstoppoble
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_militarism
+		}
+		x = 9
+		y = 10
+
+	}
+}
