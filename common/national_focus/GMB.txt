@@ -87,6 +87,7 @@ focus_tree = {
 
     ### BRANCH A ###
 
+
     focus = {
         id = GMB_lollys_empire
         icon = GFX_focus_wip_icon
@@ -147,7 +148,10 @@ focus_tree = {
             every_neighbor_country = {
                 limit = {
                     NOT = {
-                        tag = CND
+                        OR = {
+                            tag = CND
+                            tag = NUT
+                        }
                     }
                 }
                 add_opinion_modifier = {
@@ -211,6 +215,7 @@ focus_tree = {
     }
 
     ### BRANCH B ###
+
 
     focus = {
         id = GMB_gumbalds_vengeance
@@ -339,7 +344,8 @@ focus_tree = {
         }
     }
 
-    ### BRANCH C: OUTCASTS, GREEN KNIGHT, & NORTHERN CONQUESTS ###
+    ### BRANCH C ###
+
 
     focus = {
         id = GMB_pay_the_outcasts
@@ -407,6 +413,8 @@ focus_tree = {
         completion_reward = {
             recruit_character = GMB_fern
             # shortcut: infantry shock template until GMB starting armor tech is configured
+
+
             if = {
                 limit = {
                     NOT = {
@@ -474,6 +482,7 @@ focus_tree = {
             CND = {
                 set_country_flag = CND_green_knight_event
                 # shortcut: replace with country_event = { id = caw_cnd.4 } once events/CAW_CND_events.txt exists
+
             }
         }
     }
@@ -610,6 +619,7 @@ focus_tree = {
     }
 
     ### KEYSTONE ###
+
 
     focus = {
         id = GMB_march_on_the_castle
