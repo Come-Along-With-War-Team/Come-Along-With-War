@@ -1,0 +1,771 @@
+characters = {
+	BEE_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	BER_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	BND_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = national_confectionism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	BOX_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	BRK_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = bonnibelianism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	BTH_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = national_confectionism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	CBE_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = bonnibelianism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	CHS_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	CLD_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	CRB_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	CRY_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	FIR_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = bonnibelianism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	FND_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = bonnibelianism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	FRK_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = starchism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	GLS_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	GNM_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = national_confectionism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	GOB_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	GRC_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = bonnibelianism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	GRD_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = bonnibelianism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	HDK_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = bonnibelianism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	HRS_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = bonnibelianism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	HRT_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	HSE_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = bonnibelianism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	HUG_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	JNG_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	LIB_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	LZD_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	MOC_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = bonnibelianism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	MSC_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	MTH_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = golbian_accelerationism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	NAM_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	NWB_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = starchism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	OCN_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = bonnibelianism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	OLD_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = bonnibelianism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	PBR_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = starchism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	PND_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	PNT_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	PPP_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	PRP_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	RAG_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	RCK_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	RMP_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	SFT_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	SHN_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	SKL_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	SLM_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	SPD_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = national_confectionism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	SPK_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	TFO_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = bonnibelianism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	TMK_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	VIL_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	WDC_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	WLD_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	WLF_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = national_confectionism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	WOB_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+}

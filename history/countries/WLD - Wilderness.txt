@@ -14,3 +14,5 @@ set_politics = {
 set_popularities = {
     traditionalism = 100
 }
+
+recruit_character = WLD_generic_leader

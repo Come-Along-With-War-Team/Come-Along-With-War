@@ -18,3 +18,5 @@ set_popularities = {
     traditionalism = 60
     annihilation = 0
 }
+
+recruit_character = LZD_generic_leader

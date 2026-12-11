@@ -18,3 +18,5 @@ set_popularities = {
     traditionalism = 5
     annihilation = 0
 }
+
+recruit_character = MOC_generic_leader
