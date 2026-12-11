@@ -1,0 +1,50 @@
+# GMB Military Industrial Organizations
+
+GMB_zuckerwerk_arsenal = {
+	include = generic_infantry_equipment_organization
+	allowed = {
+		original_tag = GMB
+	}
+}
+
+GMB_essengum_heavy_foundry = {
+	include = generic_artillery_organization
+	allowed = {
+		original_tag = GMB
+	}
+}
+
+GMB_volksgum_motorworks = {
+	include = generic_motorized_mechanized_organization
+	allowed = {
+		original_tag = GMB
+	}
+}
+
+GMB_eisengum_panzerwerke = {
+	include = generic_medium_tank_organization
+	allowed = {
+		original_tag = GMB
+	}
+}
+
+GMB_chicleburg_aeronautics = {
+	include = generic_light_aircraft_organization
+	allowed = {
+		original_tag = GMB
+	}
+}
+
+GMB_peenemint_experimental_works = {
+	include = generic_heavy_aircraft_organization
+	allowed = {
+		original_tag = GMB
+	}
+}
+
+GMB_kraftstadt_railworks = {
+	include = generic_train_organization
+	allowed = {
+		original_tag = GMB
+	}
+}

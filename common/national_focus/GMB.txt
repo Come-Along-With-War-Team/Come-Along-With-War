@@ -369,7 +369,10 @@ focus_tree = {
                 limit = {
                     is_in_faction = no
                 }
-                create_faction = GMB_gumbaldia_pact
+                create_faction_from_template = {
+                    template = faction_template_generic_dominance
+                    name = GMB_gumbaldia_pact
+                }
             }
             if = {
                 limit = {
