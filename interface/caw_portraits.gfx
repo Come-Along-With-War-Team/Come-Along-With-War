@@ -1,0 +1,18 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_portrait_generic_leader"
+		texturefile = "gfx/leaders/generic_leader.dds"
+	}
+	spriteType = {
+		name = "GFX_leader_unknown"
+		texturefile = "gfx/leaders/generic_leader.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_unknown"
+		texturefile = "gfx/leaders/generic_leader.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_unknown_female"
+		texturefile = "gfx/leaders/generic_leader.dds"
+	}
+}

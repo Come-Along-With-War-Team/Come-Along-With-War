@@ -18,3 +18,5 @@ set_popularities = {
 	traditionalism = 35
 	annihilation = 5
 }
+
+recruit_character = NAM_generic_leader

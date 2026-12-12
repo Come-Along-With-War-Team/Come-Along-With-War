@@ -1,16 +1,50 @@
 characters = {
-    GMB_uncle_gumbald = {
-        name = "Gumbald"
-        portraits = {
-            civilian = {
-                large = "gfx/leaders/GMB/Gumbald.dds"
-            }
-        }
-        country_leader = {
-            ideology = national_confectionism
-            traits = { dictator }
-            expire = "1965.1.1"
-            id = -1
-        }
-    }
+	GMB_uncle_gumbald = {
+		name = GMB_uncle_gumbald
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GMB/Gumbald.dds"
+			}
+			army = {
+				large = "gfx/leaders/GMB/Gumbald.dds"
+			}
+		}
+		country_leader = {
+			ideology = national_confectionism
+			traits = { dictator }
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	GMB_aunt_lolly = {
+		name = GMB_aunt_lolly
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = national_confectionism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
+	GMB_fern = {
+		name = GMB_fern
+		portraits = {
+			army = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		corps_commander = {
+			traits = { harsh_leader }
+			skill = 4
+			attack_skill = 5
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
 }

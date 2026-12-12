@@ -1,0 +1,9 @@
+opinion_modifiers = {
+    GMB_rebranded_republic = {
+        value = 25
+    }
+
+    CND_monitor_room_backlash = {
+        value = -25
+    }
+}

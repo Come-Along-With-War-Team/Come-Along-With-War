@@ -1,0 +1,24 @@
+on_actions = {
+	on_declare_war = {
+		effect = {
+			if = {
+				limit = {
+					ROOT = {
+						tag = GMB
+						has_country_flag = GMB_march_on_castle_done
+					}
+					FROM = {
+						tag = CND
+					}
+				}
+				ROOT = {
+					clr_country_flag = GMB_march_on_castle_done
+					add_timed_idea = {
+						idea = GMB_great_gum_war
+						days = 180
+					}
+				}
+			}
+		}
+	}
+}

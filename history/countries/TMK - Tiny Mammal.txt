@@ -18,3 +18,5 @@ set_popularities = {
     traditionalism = 65
     annihilation = 0
 }
+
+recruit_character = TMK_generic_leader

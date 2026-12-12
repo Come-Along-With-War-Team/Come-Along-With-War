@@ -18,3 +18,5 @@ set_popularities = {
     traditionalism = 45
     annihilation = 0
 }
+
+recruit_character = SHN_generic_leader

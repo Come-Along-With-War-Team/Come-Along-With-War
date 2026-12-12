@@ -18,3 +18,5 @@ set_popularities = {
     traditionalism = 40
     annihilation = 5
 }
+
+recruit_character = GLS_generic_leader

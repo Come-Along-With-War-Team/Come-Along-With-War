@@ -18,3 +18,5 @@ set_popularities = {
     traditionalism = 40
     annihilation = 0
 }
+
+recruit_character = CRY_generic_leader

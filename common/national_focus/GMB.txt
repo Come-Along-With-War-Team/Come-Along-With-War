@@ -1,0 +1,664 @@
+search_filter_prios = {
+    FOCUS_FILTER_POLITICAL = 1010
+    FOCUS_FILTER_RESEARCH = 522
+    FOCUS_FILTER_INDUSTRY = 509
+    FOCUS_FILTER_WAR_SUPPORT = 500
+    FOCUS_FILTER_STABILITY = 490
+    FOCUS_FILTER_ANNEXATION = 400
+    FOCUS_FILTER_ARMY_XP = 103
+}
+
+focus_tree = {
+    id = GMB_focus_tree
+
+    country = {
+        factor = 0
+        modifier = {
+            add = 10
+            tag = GMB
+        }
+    }
+
+    default = no
+    reset_on_civilwar = no
+
+    initial_show_position = {
+        focus = GMB_out_of_the_punch_bowl
+    }
+
+    focus = {
+        id = GMB_out_of_the_punch_bowl
+        icon = GFX_focus_wip_icon
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        x = 10
+        y = 0
+        cost = 5
+
+        ai_will_do = {
+            factor = 10
+        }
+
+        completion_reward = {
+            add_political_power = 75
+            country_event = {
+                id = caw_gmb.1
+            }
+        }
+    }
+
+    focus = {
+        id = GMB_northern_blueprint
+        icon = GFX_focus_wip_icon
+        search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_WAR_SUPPORT }
+        prerequisite = {
+            focus = GMB_out_of_the_punch_bowl
+        }
+        relative_position_id = GMB_out_of_the_punch_bowl
+        x = 0
+        y = 1
+        cost = 5
+
+        ai_will_do = {
+            factor = 10
+        }
+
+        completion_reward = {
+            add_war_support = 0.05
+            capital_scope = {
+                add_extra_state_shared_building_slots = 3
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 2
+                    instant_build = yes
+                }
+                add_building_construction = {
+                    type = arms_factory
+                    level = 1
+                    instant_build = yes
+                }
+                add_building_construction = {
+                    type = infrastructure
+                    level = 1
+                    instant_build = yes
+                }
+            }
+        }
+    }
+
+    ### BRANCH A ###
+
+
+    focus = {
+        id = GMB_lollys_empire
+        icon = GFX_focus_wip_icon
+        search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_STABILITY }
+        prerequisite = {
+            focus = GMB_northern_blueprint
+        }
+        mutually_exclusive = {
+            focus = GMB_gumbalds_vengeance
+        }
+        relative_position_id = GMB_northern_blueprint
+        x = -4
+        y = 1
+        cost = 5
+
+        ai_will_do = {
+            factor = 5
+        }
+
+        completion_reward = {
+            add_stability = 0.05
+            add_political_power = 50
+            add_popularity = {
+                ideology = rationalism
+                popularity = 0.10
+            }
+            promote_character = GMB_aunt_lolly
+            add_field_marshal_role = {
+                character = GMB_uncle_gumbald
+                traits = { offensive_doctrine }
+                skill = 3
+                attack_skill = 4
+                defense_skill = 2
+                planning_skill = 3
+                logistics_skill = 2
+            }
+        }
+    }
+
+    focus = {
+        id = GMB_rebrand_the_republic
+        icon = GFX_focus_wip_icon
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        prerequisite = {
+            focus = GMB_lollys_empire
+        }
+        relative_position_id = GMB_lollys_empire
+        x = 0
+        y = 1
+        cost = 5
+
+        ai_will_do = {
+            factor = 10
+        }
+
+        completion_reward = {
+            remove_ideas = GMB_dum_dum_doctrine
+            every_neighbor_country = {
+                limit = {
+                    NOT = {
+                        OR = {
+                            tag = CND
+                            tag = NUT
+                        }
+                    }
+                }
+                add_opinion_modifier = {
+                    target = ROOT
+                    modifier = GMB_rebranded_republic
+                }
+            }
+            CND = {
+                add_war_support = -0.05
+            }
+        }
+    }
+
+    focus = {
+        id = GMB_lollys_ledgers
+        icon = GFX_focus_wip_icon
+        search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_RESEARCH }
+        prerequisite = {
+            focus = GMB_rebrand_the_republic
+        }
+        relative_position_id = GMB_rebrand_the_republic
+        x = 0
+        y = 1
+        cost = 10
+
+        ai_will_do = {
+            factor = 10
+        }
+
+        completion_reward = {
+            swap_ideas = {
+                remove_idea = GMB_overnight_metropolis
+                add_idea = GMB_northern_powerhouse
+            }
+            remove_ideas = GMB_eight_hundred_years_of_spite
+            add_research_slot = 1
+        }
+    }
+
+    focus = {
+        id = GMB_buy_out_chicle
+        icon = GFX_focus_wip_icon
+        search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_STABILITY }
+        prerequisite = {
+            focus = GMB_lollys_ledgers
+        }
+        relative_position_id = GMB_lollys_ledgers
+        x = 0
+        y = 1
+        cost = 5
+
+        ai_will_do = {
+            factor = 10
+        }
+
+        completion_reward = {
+            remove_ideas = GMB_triumvirate_of_candy
+            clr_country_flag = GMB_cousins_resentful
+            add_country_leader_trait = corporate_autocrat
+        }
+    }
+
+    ### BRANCH B ###
+
+
+    focus = {
+        id = GMB_gumbalds_vengeance
+        icon = GFX_focus_wip_icon
+        search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_ARMY_XP }
+        prerequisite = {
+            focus = GMB_northern_blueprint
+        }
+        mutually_exclusive = {
+            focus = GMB_lollys_empire
+        }
+        relative_position_id = GMB_northern_blueprint
+        x = 0
+        y = 1
+        cost = 5
+
+        ai_will_do = {
+            factor = 10
+        }
+
+        completion_reward = {
+            add_war_support = 0.10
+            army_experience = 25
+            add_popularity = {
+                ideology = supremacist
+                popularity = 0.10
+            }
+        }
+    }
+
+    focus = {
+        id = GMB_weaponize_lollyville_vats
+        icon = GFX_focus_wip_icon
+        search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_ARMY_XP }
+        prerequisite = {
+            focus = GMB_gumbalds_vengeance
+        }
+        relative_position_id = GMB_gumbalds_vengeance
+        x = -1
+        y = 1
+        cost = 10
+
+        ai_will_do = {
+            factor = 10
+        }
+
+        completion_reward = {
+            swap_ideas = {
+                remove_idea = GMB_dum_dum_doctrine
+                add_idea = GMB_weaponized_dum_dum
+            }
+            add_research_slot = 1
+        }
+    }
+
+    focus = {
+        id = GMB_no_safety_rails
+        icon = GFX_focus_wip_icon
+        search_filters = { FOCUS_FILTER_INDUSTRY }
+        prerequisite = {
+            focus = GMB_gumbalds_vengeance
+        }
+        relative_position_id = GMB_gumbalds_vengeance
+        x = 1
+        y = 1
+        cost = 10
+
+        ai_will_do = {
+            factor = 10
+        }
+
+        completion_reward = {
+            swap_ideas = {
+                remove_idea = GMB_overnight_metropolis
+                add_idea = GMB_war_foundry_overdrive
+            }
+            if = {
+                limit = {
+                    OR = {
+                        has_idea = war_economy
+                        has_idea = tot_economic_mobilisation
+                    }
+                }
+                add_political_power = 150
+            }
+            else = {
+                add_ideas = war_economy
+            }
+            random_owned_controlled_state = {
+                limit = {
+                    is_core_of = ROOT
+                }
+                add_extra_state_shared_building_slots = 2
+                add_building_construction = {
+                    type = arms_factory
+                    level = 2
+                    instant_build = yes
+                }
+            }
+        }
+    }
+
+    focus = {
+        id = GMB_silence_the_cousins
+        icon = GFX_focus_wip_icon
+        search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_WAR_SUPPORT }
+        prerequisite = {
+            focus = GMB_weaponize_lollyville_vats
+        }
+        prerequisite = {
+            focus = GMB_no_safety_rails
+        }
+        relative_position_id = GMB_gumbalds_vengeance
+        x = 0
+        y = 2
+        cost = 5
+
+        ai_will_do = {
+            factor = 10
+        }
+
+        completion_reward = {
+            remove_ideas = GMB_triumvirate_of_candy
+            set_country_flag = GMB_cousins_resentful
+            add_country_leader_trait = unchecked_revanchist
+        }
+    }
+
+    ### BRANCH C ###
+
+
+    focus = {
+        id = GMB_pay_the_outcasts
+        icon = GFX_focus_wip_icon
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        prerequisite = {
+            focus = GMB_northern_blueprint
+        }
+        relative_position_id = GMB_northern_blueprint
+        x = 6
+        y = 1
+        cost = 5
+
+        ai_will_do = {
+            factor = 8
+        }
+
+        completion_reward = {
+            set_country_flag = GMB_outcasts_unlocked
+            if = {
+                limit = {
+                    is_in_faction = no
+                }
+                create_faction_from_template = {
+                    template = faction_template_generic_dominance
+                    name = GMB_gumbaldia_pact
+                }
+            }
+            if = {
+                limit = {
+                    ASN = {
+                        exists = yes
+                        is_in_faction = no
+                        is_subject = no
+                    }
+                }
+                add_to_faction = ASN
+            }
+            if = {
+                limit = {
+                    BND = {
+                        exists = yes
+                        is_in_faction = no
+                        is_subject = no
+                    }
+                }
+                add_to_faction = BND
+            }
+        }
+    }
+
+    focus = {
+        id = GMB_reforge_the_green_knight
+        icon = GFX_focus_wip_icon
+        search_filters = { FOCUS_FILTER_ARMY_XP }
+        prerequisite = {
+            focus = GMB_pay_the_outcasts
+        }
+        relative_position_id = GMB_pay_the_outcasts
+        x = -2
+        y = 1
+        cost = 5
+
+        ai_will_do = {
+            factor = 8
+        }
+
+        completion_reward = {
+            recruit_character = GMB_fern
+            # shortcut: infantry shock template until GMB starting armor tech is configured
+
+
+            if = {
+                limit = {
+                    NOT = {
+                        has_template = "Green Knight Vanguard"
+                    }
+                }
+                division_template = {
+                    name = "Green Knight Vanguard"
+                    regiments = {
+                        infantry = {
+                            x = 0
+                            y = 0
+                        }
+                        infantry = {
+                            x = 0
+                            y = 1
+                        }
+                        infantry = {
+                            x = 0
+                            y = 2
+                        }
+                        infantry = {
+                            x = 1
+                            y = 0
+                        }
+                        infantry = {
+                            x = 1
+                            y = 1
+                        }
+                        infantry = {
+                            x = 1
+                            y = 2
+                        }
+                    }
+                }
+            }
+            capital_scope = {
+                create_unit = {
+                    division = "name = \"Green Knight's Guard\" division_template = \"Green Knight Vanguard\" start_experience_factor = 0.75"
+                    owner = ROOT
+                }
+            }
+        }
+    }
+
+    focus = {
+        id = GMB_crash_the_party
+        icon = GFX_focus_wip_icon
+        search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_ARMY_XP }
+        prerequisite = {
+            focus = GMB_reforge_the_green_knight
+        }
+        relative_position_id = GMB_reforge_the_green_knight
+        x = 0
+        y = 1
+        cost = 5
+
+        ai_will_do = {
+            factor = 8
+        }
+
+        completion_reward = {
+            add_war_support = 0.05
+            army_experience = 15
+            CND = {
+                set_country_flag = CND_green_knight_event
+                # shortcut: replace with country_event = { id = caw_cnd.4 } once events/CAW_CND_events.txt exists
+
+            }
+        }
+    }
+
+    focus = {
+        id = GMB_demand_the_engagement_ring
+        icon = GFX_focus_wip_icon
+        search_filters = { FOCUS_FILTER_ANNEXATION }
+        prerequisite = {
+            focus = GMB_pay_the_outcasts
+        }
+        relative_position_id = GMB_pay_the_outcasts
+        x = 2
+        y = 1
+        cost = 5
+
+        bypass = {
+            OR = {
+                NOT = {
+                    country_exists = RNG
+                }
+                RNG = {
+                    is_subject_of = ROOT
+                }
+                is_in_faction_with = RNG
+            }
+        }
+
+        ai_will_do = {
+            factor = 8
+        }
+
+        completion_reward = {
+            RNG = {
+                country_event = {
+                    id = caw_gmb.2
+                    days = 1
+                }
+            }
+        }
+    }
+
+    focus = {
+        id = GMB_the_emerald_question
+        icon = GFX_focus_wip_icon
+        search_filters = { FOCUS_FILTER_ANNEXATION }
+        prerequisite = {
+            focus = GMB_demand_the_engagement_ring
+        }
+        relative_position_id = GMB_demand_the_engagement_ring
+        x = 0
+        y = 1
+        cost = 5
+
+        bypass = {
+            OR = {
+                NOT = {
+                    country_exists = EMR
+                }
+                EMR = {
+                    is_subject_of = ROOT
+                }
+                is_in_faction_with = EMR
+            }
+        }
+
+        ai_will_do = {
+            factor = 8
+        }
+
+        completion_reward = {
+            EMR = {
+                country_event = {
+                    id = caw_gmb.5
+                    days = 1
+                }
+            }
+        }
+    }
+
+    focus = {
+        id = GMB_seize_the_jewels
+        icon = GFX_focus_wip_icon
+        search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_ANNEXATION }
+        prerequisite = {
+            focus = GMB_the_emerald_question
+        }
+        relative_position_id = GMB_the_emerald_question
+        x = 0
+        y = 1
+        cost = 5
+
+        available = {
+            any_state = {
+                OR = {
+                    is_core_of = RNG
+                    is_core_of = EMR
+                }
+                controller = {
+                    OR = {
+                        tag = ROOT
+                        is_subject_of = ROOT
+                    }
+                }
+            }
+        }
+
+        ai_will_do = {
+            factor = 10
+        }
+
+        completion_reward = {
+            random_owned_controlled_state = {
+                limit = {
+                    is_core_of = ROOT
+                }
+                add_extra_state_shared_building_slots = 2
+                add_building_construction = {
+                    type = arms_factory
+                    level = 2
+                    instant_build = yes
+                }
+            }
+            every_controlled_state = {
+                limit = {
+                    OR = {
+                        is_core_of = RNG
+                        is_core_of = EMR
+                    }
+                }
+                add_compliance = 15
+            }
+        }
+    }
+
+    ### KEYSTONE ###
+
+
+    focus = {
+        id = GMB_march_on_the_castle
+        icon = GFX_focus_wip_icon
+        search_filters = { FOCUS_FILTER_ANNEXATION FOCUS_FILTER_WAR_SUPPORT }
+        prerequisite = {
+            focus = GMB_buy_out_chicle
+            focus = GMB_silence_the_cousins
+        }
+        prerequisite = {
+            focus = GMB_crash_the_party
+        }
+        relative_position_id = GMB_lollys_empire
+        x = 2
+        y = 4
+        cost = 5
+
+        available = {
+            NOT = {
+                has_war_with = CND
+            }
+            NOT = {
+                is_in_faction_with = CND
+            }
+        }
+
+        ai_will_do = {
+            factor = 10
+        }
+
+        completion_reward = {
+            set_country_flag = GMB_march_on_castle_done
+            create_wargoal = {
+                type = annex_everything
+                target = CND
+            }
+        }
+    }
+}

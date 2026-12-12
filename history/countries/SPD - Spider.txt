@@ -18,3 +18,5 @@ set_popularities = {
     traditionalism = 25
     annihilation = 5
 }
+
+recruit_character = SPD_generic_leader
