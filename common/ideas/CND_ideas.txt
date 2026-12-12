@@ -5,7 +5,9 @@ ideas = {
             allowed = {
                 always = no
             }
-            removal_cost = -1
+            allowed_civil_war = {
+                tag = CND
+            }
             modifier = {
                 stability_factor = 0.10
                 drift_defence_factor = 0.30
@@ -20,7 +22,9 @@ ideas = {
             allowed = {
                 always = no
             }
-            removal_cost = -1
+            allowed_civil_war = {
+                tag = CND
+            }
             modifier = {
                 political_power_gain = -0.35
                 stability_factor = -0.15
@@ -36,7 +40,9 @@ ideas = {
             allowed = {
                 always = no
             }
-            removal_cost = -1
+            allowed_civil_war = {
+                tag = CND
+            }
             modifier = {
                 stability_factor = 0.10
                 war_support_factor = -0.25
@@ -52,7 +58,9 @@ ideas = {
             allowed = {
                 always = no
             }
-            removal_cost = -1
+            allowed_civil_war = {
+                tag = CND
+            }
             modifier = {
                 mobilization_speed = -0.40
                 conscription_factor = -0.35
