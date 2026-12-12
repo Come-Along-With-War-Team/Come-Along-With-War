@@ -10,10 +10,6 @@ on_actions = {
           id = caw_cnd.2 # Something in the North
           days = 122
         } 
-        country_event = { 
-          id = caw_cnd.3 # The Porch at Dusk
-          days = 244
-        } 
       } 
     } 
   } 

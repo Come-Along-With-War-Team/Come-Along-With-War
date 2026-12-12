@@ -14,10 +14,16 @@ country_event = { # The Weight of The Sugar Crown
 
 	option = {
 		name = caw_cnd.1.a
+		ai_chance = {
+			base = 50
+		}
         complete_national_focus = CND_mama_knows_best
 	}
     option = {
         name = caw_cnd.1.b
+		ai_chance = {
+			base = 50
+		}
         complete_national_focus = CND_no_more_secrets
     }
 }
@@ -40,12 +46,18 @@ country_event = { # The Porch at Dusk
 	title = caw_cnd.3.t
 	desc = caw_cnd.3.d
 
-	is_triggered_only = yes #triggered 8 months after game start
+	is_triggered_only = yes
 
 	option = {
 		name = caw_cnd.3.a
+		ai_chance = {
+			base = 50
+		}
 	}
 	option = {
 		name = caw_cnd.3.b
+		ai_chance = {
+			base = 50
+		}
 	}
 }

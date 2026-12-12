@@ -2,10 +2,14 @@ ideas = {
     country = {
         CND_the_monitor_room = {
             picture = CND_the_monitor_room
+
             allowed = {
-                always = no
+                original_tag = CND
             }
-            removal_cost = -1
+            allowed_civil_war = {
+                tag = CND
+            } 
+
             modifier = {
                 stability_factor = 0.10
                 drift_defence_factor = 0.30
@@ -15,12 +19,55 @@ ideas = {
             }
         }
 
+        CND_the_monitor_room_2 = {
+            picture = CND_the_monitor_room
+
+            allowed = {
+                original_tag = CND
+            }
+            allowed_civil_war = {
+                tag = CND
+            } 
+
+            modifier = {
+                stability_factor = 0.10
+                drift_defence_factor = 0.35
+                foreign_subversive_activites = -0.50
+                trade_opinion_factor = -0.20
+                industrial_capacity_factory = 0.05
+                agency_upgrade_time = -0.20
+            }
+        }
+
+        CND_the_monitor_room_2_no_DLC = {
+            picture = CND_the_monitor_room
+
+            allowed = {
+                original_tag = CND
+            }
+            allowed_civil_war = {
+                tag = CND
+            } 
+
+            modifier = {
+                stability_factor = 0.10
+                drift_defence_factor = 0.35
+                foreign_subversive_activites = -0.50
+                trade_opinion_factor = -0.20
+                industrial_capacity_factory = 0.05
+            }
+        }
+
         CND_a_house_divided = {
             picture = CND_a_house_divided
+
             allowed = {
-                always = no
+                original_tag = CND
             }
-            removal_cost = -1
+            allowed_civil_war = {
+                tag = CND
+            } 
+
             modifier = {
                 political_power_gain = -0.35
                 stability_factor = -0.15
@@ -34,10 +81,14 @@ ideas = {
 
         CND_a_house_divided_iron = {
             picture = CND_a_house_divided
+
             allowed = {
-                always = no
+                original_tag = CND
             }
-            removal_cost = -1
+            allowed_civil_war = {
+                tag = CND
+            } 
+
             modifier = {
                 political_power_gain = -0.10
                 stability_factor = -0.10
@@ -49,10 +100,14 @@ ideas = {
 
         CND_a_house_divided_reform = {
             picture = CND_a_house_divided
+
             allowed = {
-                always = no
+                original_tag = CND
             }
-            removal_cost = -1
+            allowed_civil_war = {
+                tag = CND
+            } 
+
             modifier = {
                 political_power_gain = -0.10
                 stability_factor = -0.05
@@ -65,10 +120,14 @@ ideas = {
 
         CND_sugar_and_circuses = {
             picture = CND_sugar_and_circuses
+
             allowed = {
-                always = no
+                original_tag = CND
             }
-            removal_cost = -1
+            allowed_civil_war = {
+                tag = CND
+            } 
+
             modifier = {
                 stability_factor = 0.10
                 war_support_factor = -0.25
@@ -79,12 +138,54 @@ ideas = {
             }
         }
 
+        CND_rationed_festivals = {
+            picture = wip_icon
+
+            allowed = {
+                original_tag = CND
+            }
+            allowed_civil_war = {
+                tag = CND
+            } 
+
+            modifier = {
+                stability_factor = -0.05
+                war_support_factor = 0.05
+                consumer_goods_factor = 0.05
+                production_speed_arms_factory_factor = 0.10
+                industrial_capacity_factory = 0.10
+            }
+        }
+
+        CND_municipal_charters = {
+            picture = wip_icon
+
+            allowed = {
+                original_tag = CND
+            }
+            allowed_civil_war = {
+                tag = CND
+            } 
+
+            modifier = {
+                stability_factor = 0.10
+                consumer_goods_factor = -0.05
+                production_speed_industrial_complex_factor = 0.10
+                production_speed_infrastructure_factor = 0.15
+                production_factory_efficiency_gain_factor = 0.10
+            }
+        }
+
         CND_thin_yellow_line = {
             picture = CND_thin_yellow_line
-            allowed = {
-                always = no
+
+           allowed = {
+                original_tag = CND
             }
-            removal_cost = -1
+            allowed_civil_war = {
+                tag = CND
+            } 
+
             modifier = {
                 mobilization_speed = -0.40
                 conscription_factor = -0.35
@@ -94,5 +195,84 @@ ideas = {
                 mobilization_laws_cost_factor = 0.50
             }
         }
+
+        CND_dirt_beer_drills = {
+            picture = wip_icon
+
+           allowed = {
+                original_tag = CND
+            }
+            allowed_civil_war = {
+                tag = CND
+            } 
+
+            modifier = {
+                army_org_factor = -0.10
+                army_attack_factor = -0.05
+                army_defence_factor = -0.05
+                max_planning = -0.05
+                experience_gain_army_factor = -0.10
+           }
+        }
+
+        CND_gumball_shock_troops = {
+            picture = wip_icon
+
+           allowed = {
+                original_tag = CND
+            }
+            allowed_civil_war = {
+                tag = CND
+            } 
+
+            modifier = {
+                army_org_factor = 0.05
+                army_attack_factor = 0.10
+                breakthrough_factor = 0.10
+                max_planning = 0.10
+                training_time_factor = -0.10
+           }
+        }
+
+        CND_loyal_volunteers = {
+            picture = wip_icon
+
+           allowed = {
+                original_tag = CND
+            }
+            allowed_civil_war = {
+                tag = CND
+            } 
+
+            modifier = {
+                army_org_factor = -0.10
+                army_attack_factor = -0.10
+                army_defence_factor = -0.05
+                experience_gain_army_factor = -0.10
+                mobilization_laws_cost_factor = 0.15
+
+           }
+        }
+
+        CND_free_state_guards = {
+            picture = wip_icon
+
+           allowed = {
+                original_tag = CND
+            }
+            allowed_civil_war = {
+                tag = CND
+            } 
+
+            modifier = {
+                army_org_factor = 0.10
+                army_org_regain = 0.10
+                army_defence_factor = 0.10
+                army_core_defence_factor = 0.05
+
+
+           }
+        }
+
     }
 }
