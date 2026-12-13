@@ -256,11 +256,58 @@ focus_tree = {
             factor = 10
         }
 
+		available = {
+			has_country_flag = CND_party_crashed
+		}
+
 		prerequisite = { focus = CND_ball_blam_ordinance }
 		prerequisite = { focus = CND_reactivate_the_gumball_guards }
 
 		completion_reward = { 
-			
+			army_experience = 10
+			439 = {
+				if = {
+					limit = {
+						is_controlled_by = ROOT
+					}
+					add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+					}
+				}
+			}
+			535 = {
+				if = {
+					limit = {
+						is_controlled_by = ROOT
+					}
+					add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+					}
+				}
+			}
+
+			build_railway = {
+				level = 3
+				build_only_on_allied = yes
+				fallback = yes
+				start_province = 875
+				target_province = 6391
+			}
+
+			if = {
+                limit = {
+                        has_idea = partial_economic_mobilisation
+                }
+                add_political_power = 100
+            }
+            else = {
+                add_ideas = partial_economic_mobilisation
+            }
+			set_country_flag = CND_completed_mama_knows_best
 		}
 	}
 
@@ -458,7 +505,144 @@ focus_tree = {
 		prerequisite = { focus = CND_guards_of_the_free_realm }
 
 		completion_reward = { 
-			
+			if = {
+                limit = {
+                    OR = {
+                        has_idea = limited_conscription
+                        has_idea = extensive_conscription
+                    }
+                }
+                add_manpower = 15000
+            }
+            else = {
+                add_ideas = limited_conscription
+            }
+
+			if = {
+                limit = {
+                    NOT = {
+                        has_template = "Candy Militia"
+                    }
+                }
+                division_template = {
+                    name = "Candy Militia"
+                    regiments = {
+                        militia = {
+                            x = 0
+                            y = 0
+                        }
+                        militia = {
+                            x = 0
+                            y = 1
+                        }
+                        militia = {
+                            x = 0
+                            y = 2
+                        }
+                        militia = {
+                            x = 1
+                            y = 0
+                        }
+                        militia = {
+                            x = 1
+                            y = 1
+                        }
+                        militia = {
+                            x = 1
+                            y = 2
+                        }
+						militia = {
+                            x = 2
+                            y = 0
+                        }
+						militia = {
+                            x = 2
+                            y = 1
+                        }
+						militia = {
+                            x = 2
+                            y = 2
+                        }
+                    }
+                }
+            }
+            capital_scope = {
+                create_unit = {
+                    division = "name = \"Candy Militia\" division_template = \"Candy Militia\" start_experience_factor = 0.75"
+                    owner = ROOT
+                }
+				create_unit = {
+                    division = "name = \"Candy Militia\" division_template = \"Candy Militia\" start_experience_factor = 0.75"
+                    owner = ROOT
+                }
+				create_unit = {
+                    division = "name = \"Candy Militia\" division_template = \"Candy Militia\" start_experience_factor = 0.75"
+                    owner = ROOT
+                }
+            }
+		}
+	}
+
+	focus = {
+		id = CND_beyond_the_pink_wall
+		icon = GFX_focus_wip_icon
+		cost = 5
+
+		relative_position_id = CND_call_of_the_commons
+		x = 0
+		y = 1
+
+		ai_will_do = {
+            factor = 10
+        }
+
+		available = {
+			has_country_flag = CND_party_crashed
+		}
+
+		prerequisite = { focus = CND_call_of_the_commons }
+
+		completion_reward = { 
+			army_experience = 10
+			439 = {
+				if = {
+					limit = {
+						is_controlled_by = ROOT
+					}
+					add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+					}
+				}
+			}
+			535 = {
+				if = {
+					limit = {
+						is_controlled_by = ROOT
+					}
+					add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+					}
+				}
+			}
+			#TODO add forts once we have a finalized version of map provinces 
+
+			add_tech_bonus = {
+				name = engineering_bonus
+				bonus = 0.75
+				uses = 1
+				category = engineers_tech
+			}
+			add_tech_bonus = {
+				name = engineering_bonus
+				bonus = 0.75
+				uses = 1
+				category = cat_fortification
+			}
+			set_country_flag = CND_completed_no_more_secrets
 		}
 	}
 }

@@ -61,3 +61,17 @@ country_event = { # The Porch at Dusk
 		}
 	}
 }
+
+country_event = { # The Green Knight Crashes the Party
+	id = caw_cnd.4
+	title = caw_cnd.4.t
+	desc = caw_cnd.4.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = caw_cnd.4.a
+		custom_effect_tooltip = caw_cnd.4_tt
+		set_country_flag = CND_party_crashed
+	}
+}
