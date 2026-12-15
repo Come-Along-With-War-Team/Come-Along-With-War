@@ -1,7 +1,7 @@
 ﻿l_english:
  GENERIC_one_leader: "[ROOT.GetLeader] has the power here£BoP_right_texticon"
  GENERIC_one_leader_desc: ""
- GENERIC_common: "£BoP_left_texticon [ROOT.GetRulingPartyLong] are gathering council"
+ GENERIC_common: "£BoP_left_texticon [ROOT.GetRulingPartyLong] announces the gathering"
  GENERIC_common_desc: ""
  GENERIC_big_policy: "[ROOT.GetAdjectiveCap] policy"
  GENERIC_big_policy_desc: ""

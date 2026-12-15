@@ -1,7 +1,7 @@
 ﻿l_russian:
  GENERIC_one_leader: "[ROOT.GetLeader] здесь власть£BoP_right_texticon"
  GENERIC_one_leader_desc: ""
- GENERIC_common: "£BoP_left_texticon [ROOT.GetRulingPartyLong] собирают совет"
+ GENERIC_common: "£BoP_left_texticon [ROOT.GetRulingPartyLong] объявляют сбор"
  GENERIC_common_desc: ""
  GENERIC_big_policy: "[ROOT.GetAdjectiveCap]ая политика"
  GENERIC_big_policy_desc: ""
