@@ -20,13 +20,7 @@ can_ROOT_get_wargoal_on_THIS = {
 }
 
 #Country scope
-is_JAP_or_ally_of_JAP = {
-	OR = {
-		tag = JAP
-		is_in_faction_with = JAP
-		is_subject_of = JAP
-	}
-}
+
 
 is_border_conflict_defender_vs_FROM = {
 	has_variable = ROOT.defender_state_vs_@FROM
@@ -484,10 +478,6 @@ has_aat = {
 	has_dlc = "Arms Against Tyranny"
 }
 
-is_aat_sweden = {
-		has_aat = yes
-		original_tag = SWE
-}
 
 is_trotsky_valid_for_mexico = {
 	OR = {
