@@ -37,6 +37,22 @@ focus_tree = {
 		}
 		x = 10
 		y = 0
+		completion_reward = {
+			add_country_leader_trait = absolute_leader
+			custom_effect_tooltip = GENERIC_one_leader_tt
+			custom_effect_tooltip = resuce_right_tt
+			hidden_effect = {
+				reduce_focus_completion_cost = {
+				  focus = { 
+					GENERIC_right GENERIC_traditionalism GENERIC_annihilation GENERIC_supremacist GENERIC_cult_of_family 
+					GENERIC_cult_of_heroes GENERIC_our_history GENERIC_culture_renesance GENERIC_monarch GENERIC_religion GENERIC_best_nation 
+					GENERIC_ierarhiya GENERIC_coorporativism GENERIC_autarky GENERIC_all_economy_in_our_hands GENERIC_free_economy
+					GENERIC_power_of_single_human GENERIC_anarchism_and_capitalism GENERIC_onstoppoble
+				  }
+				  cost = 5
+				}
+			}
+		}
 
 	}
 	focus = {
@@ -48,6 +64,9 @@ focus_tree = {
 		}
 		x = 8
 		y = 0
+		completion_reward = {
+			add_ideas = GENERIC_common
+		}
 
 	}
 	focus = {
