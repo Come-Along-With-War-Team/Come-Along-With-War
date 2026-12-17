@@ -50,4 +50,34 @@ leader_traits = {
 		traditionalism_acceptance = 30
 		supremacist_acceptance = 30
 	}
+	traditionalist = {
+		random = yes
+		sprite = 13
+		traditionalism_drift = 0.1
+		traditionalism_acceptance = 20
+	}
+	collectivist = {
+		random = yes
+		sprite = 13
+		collectivism_drift = 0.1
+		collectivism_acceptance = 20
+	}
+	annihilationist = {
+		random = yes
+		sprite = 13
+		annihilation_drift = 0.1
+		annihilation_acceptance = 20
+	}
+	rationalist = {
+		random = yes
+		sprite = 13
+		rationalism_drift = 0.1
+		rationalism_acceptance = 20
+	}
+	supremacistic = {
+		random = yes
+		sprite = 13
+		supremacist_drift = 0.1
+		supremacist_acceptance = 20
+	}
 }

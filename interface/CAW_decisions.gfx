@@ -1,0 +1,13 @@
+spriteTypes = {	
+
+	### categories
+
+	#################################
+	##### COME ALONG WITH WAR   ##### 
+	#################################
+	
+	spriteType = {
+		name = "GFX_decision_cat_generic_test"
+		texturefile = "gfx/interface/decisions/decision_cat_generic_test.dds"
+	}
+}
