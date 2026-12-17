@@ -1,0 +1,79 @@
+ideas = {
+    country = {
+        GENERIC_common2 = {
+            picture = generic_conference
+            allowed = {
+				original_tag = ROOT
+            }
+			allowed_civil_war {
+				tag = ROOT
+			}
+            modifier = {
+                political_advisor_cost_factor = -0.15
+				trade_laws_cost_factor = -0.15
+				mobilization_laws_cost_factor = -0.15
+				economy_cost_factor = -0.15
+				high_command_cost_factor = -0.15
+				air_chief_cost_factor = -0.15
+				army_chief_cost_factor = -0.15
+				navy_chief_cost_factor = -0.15
+            }
+        }
+		
+		GENERIC_many_taxes2 = {
+			picture = PRC_silver_dollar_promoted
+            allowed = {
+				original_tag = ROOT
+            }
+			allowed_civil_war {
+				tag = ROOT
+			}
+            modifier = {
+                consumer_goods_factor = -0.1
+            }
+		}
+		
+		GENERIC_many_benefits2 = {
+			picture = EST_exploit_the_banks
+            allowed = {
+				original_tag = ROOT
+            }
+			allowed_civil_war {
+				tag = ROOT
+			}
+            modifier = {
+                drift_defence_factor = 0.05
+				party_popularity_stability_factor = 0.15
+            }
+		}
+		
+		GENERIC_multiculture2 = {
+			picture = prc_low_popular_support3
+            allowed = {
+				original_tag = ROOT
+            }
+			allowed_civil_war {
+				tag = ROOT
+			}
+			available = {
+				OR = {
+					has_war = yes
+					any_neighbor_country = { has_military_access_to = ROOT }
+					any_neighbor_country = { 
+						is_puppet = no
+						is_in_faction_with = ROOT
+					}
+				}
+			}
+			on_remove = {
+				add_political_power = 150
+			}
+            modifier = {
+				weekly_manpower = 75 
+                industrial_capacity_factory = 0.05
+				industrial_capacity_dockyard = 0.05
+				custom_modifier_tooltip = GENERIC_multiculture_tt
+            }
+		}
+	}
+}

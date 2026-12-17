@@ -47,7 +47,7 @@ focus_tree = {
 					GENERIC_right GENERIC_traditionalism GENERIC_annihilation GENERIC_supremacist GENERIC_cult_of_family 
 					GENERIC_cult_of_heroes GENERIC_our_history GENERIC_culture_renesance GENERIC_monarch GENERIC_religion GENERIC_best_nation 
 					GENERIC_ierarhiya GENERIC_coorporativism GENERIC_autarky GENERIC_all_economy_in_our_hands GENERIC_free_economy
-					GENERIC_power_of_single_human GENERIC_anarchism_and_capitalism GENERIC_onstoppoble
+					GENERIC_power_of_single_human GENERIC_anarchism_and_capitalism GENERIC_onstoppoble GENERIC_militarism
 				  }
 				  cost = 5
 				}
@@ -65,7 +65,19 @@ focus_tree = {
 		x = 8
 		y = 0
 		completion_reward = {
-			add_ideas = GENERIC_common
+			add_ideas = GENERIC_common2
+			custom_effect_tooltip = resuce_left_tt
+			hidden_effect = {
+				reduce_focus_completion_cost = {
+				  focus = { 
+					GENERIC_left GENERIC_collectivism GENERIC_rationalism GENERIC_plan_economy GENERIC_voluntery GENERIC_workers_unions GENERIC_civil_solidarity GENERIC_support_from_state
+					GENERIC_state_of_science GENERIC_constitution_project GENERIC_generation_of_might GENERIC_torth_of_thuth GENERIC_liberalism
+					GENERIC_annihilation GENERIC_all_economy_in_our_hands GENERIC_free_economy GENERIC_power_of_single_human GENERIC_anarchism_and_capitalism GENERIC_onstoppoble GENERIC_militarism
+					
+				  }
+				  cost = 5
+				}
+			}
 		}
 
 	}
@@ -75,6 +87,9 @@ focus_tree = {
 		cost = 5
 		x = 15
 		y = 0
+		completion_reward = {
+			add_political_power = 250
+		}
 
 	}
 	focus = {
@@ -90,6 +105,22 @@ focus_tree = {
 		}
 		x = 8
 		y = 1
+		completion_reward = {
+			add_political_power = 100
+			add_ideas = GENERIC_many_benefits2
+			custom_effect_tooltip = resuce_left_tt
+			hidden_effect = {
+				reduce_focus_completion_cost = {
+				  focus = { 
+					GENERIC_left GENERIC_collectivism GENERIC_rationalism GENERIC_plan_economy GENERIC_voluntery GENERIC_workers_unions GENERIC_civil_solidarity GENERIC_support_from_state
+					GENERIC_state_of_science GENERIC_constitution_project GENERIC_generation_of_might GENERIC_torth_of_thuth GENERIC_liberalism
+					GENERIC_annihilation GENERIC_all_economy_in_our_hands GENERIC_free_economy GENERIC_power_of_single_human GENERIC_anarchism_and_capitalism GENERIC_onstoppoble GENERIC_militarism
+					
+				  }
+				  cost = 5
+				}
+			}
+		}
 
 	}
 	focus = {
@@ -105,6 +136,21 @@ focus_tree = {
 		}
 		x = 10
 		y = 1
+		completion_reward = {
+			add_ideas = GENERIC_many_taxes2
+			custom_effect_tooltip = resuce_right_tt
+			hidden_effect = {
+				reduce_focus_completion_cost = {
+				  focus = { 
+					GENERIC_right GENERIC_traditionalism GENERIC_annihilation GENERIC_supremacist GENERIC_cult_of_family 
+					GENERIC_cult_of_heroes GENERIC_our_history GENERIC_culture_renesance GENERIC_monarch GENERIC_religion GENERIC_best_nation 
+					GENERIC_ierarhiya GENERIC_coorporativism GENERIC_autarky GENERIC_all_economy_in_our_hands GENERIC_free_economy
+					GENERIC_power_of_single_human GENERIC_anarchism_and_capitalism GENERIC_onstoppoble GENERIC_militarism
+				  }
+				  cost = 5
+				}
+			}
+		}
 
 	}
 	focus = {
@@ -120,6 +166,32 @@ focus_tree = {
 		}
 		x = 8
 		y = 2
+		completion_reward = {
+			every_neighbor_country = {
+				limit = {
+					NOT = {
+						has_war_with = ROOT
+						is_justifying_wargoal_against = ROOT
+						has_wargoal_against = ROOT
+						has_border_war_with = ROOT
+					}
+				}
+				ROOT = { give_military_access = PREV }
+			}
+			add_ideas = GENERIC_multiculture2
+			custom_effect_tooltip = resuce_left_tt
+			hidden_effect = {
+				reduce_focus_completion_cost = {
+				  focus = { 
+					GENERIC_left GENERIC_collectivism GENERIC_rationalism GENERIC_plan_economy GENERIC_voluntery GENERIC_workers_unions GENERIC_civil_solidarity GENERIC_support_from_state
+					GENERIC_state_of_science GENERIC_constitution_project GENERIC_generation_of_might GENERIC_torth_of_thuth GENERIC_liberalism
+					GENERIC_annihilation GENERIC_all_economy_in_our_hands GENERIC_free_economy GENERIC_power_of_single_human GENERIC_anarchism_and_capitalism GENERIC_onstoppoble GENERIC_militarism
+					
+				  }
+				  cost = 5
+				}
+			}
+		}
 
 	}
 	focus = {
