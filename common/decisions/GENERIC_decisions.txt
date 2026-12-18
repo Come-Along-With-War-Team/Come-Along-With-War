@@ -18,3 +18,7 @@ test = {
 		}
 	}
 }
+inside_policy = {
+}
+GENERIC_peaseful_policy = {
+}

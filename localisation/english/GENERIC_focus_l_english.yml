@@ -4,6 +4,8 @@
  GENERIC_one_leader_tt: "This trait will be passed on to our next leader if the right path is chosen £BoP_right_texticon."
  resuce_right_tt: "\nReduces the completion time of all right £BoP_right_texticon focuses by 5 days."
  resuce_left_tt: "\nReduces the completion time of all left £BoP_left_texticon focuses by 5 days."
+ GENERIC_neutrality_tt: "\nIt motivates all other countries to be more willing to accept our diplomatic proposals."
+ GENERIC_army_neutral_tt: "\nThe AI of this country is motivated to support the defending countries"
  GENERIC_common: "£BoP_left_texticon! [ROOT.GetRulingParty] announces a gathering."
  GENERIC_common_desc: "[ROOT.GetLeader] is at the helm for a short time, and everyone who sits in [ROOT.GetRulingParty] is aware of this. Therefore, we will prepare the ground for a coalition government in advance."
  GENERIC_big_policy: "[ROOT.GetAdjectiveCap] policy"

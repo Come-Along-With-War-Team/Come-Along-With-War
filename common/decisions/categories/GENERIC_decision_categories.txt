@@ -10,3 +10,8 @@ inside_policy = {
 	picture = GFX_decision_cat_generic_test
 
 }
+GENERIC_peaseful_policy = {
+	icon = power_struggle
+	priority = 75
+	visible = { has_completed_focus = GENERIC_peaseful_policy }
+}

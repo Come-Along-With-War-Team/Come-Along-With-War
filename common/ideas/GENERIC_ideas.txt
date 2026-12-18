@@ -1,5 +1,59 @@
 ideas = {
     country = {
+		GENERIC_right = {
+			picture = generic_fascist_workers
+            allowed = {
+				original_tag = ROOT
+            }
+			allowed_civil_war {
+				tag = ROOT
+			}
+            modifier = {
+				traditionalism_drift = 0.05
+				supremacist_drift = 0.05
+				mobilization_speed = 0.15
+            }
+		}
+		GENERIC_army_neutral = {
+			picture = yug_all_yugoslavian_regiments
+            allowed = {
+				original_tag = ROOT
+            }
+			allowed_civil_war {
+				tag = ROOT
+			}
+            modifier = {
+				lend_lease_tension = -2
+				send_volunteers_tension = -2
+				send_volunteer_divisions_required = -0.8
+				send_volunteer_size = 5
+				air_volunteer_cap = 100
+				production_speed_arms_factory_factor = 0.2
+				production_speed_bunker_factor = 0.2
+				production_speed_anti_air_building_factor = 0.2
+				custom_modifier_tooltip = GENERIC_army_neutral_tt
+            }
+		}
+		GENERIC_neutrality = {
+			picture = SWI_swiss_neutrality
+            allowed = {
+				original_tag = ROOT
+            }
+			allowed_civil_war {
+				tag = ROOT
+			}
+            modifier = {
+				stability_factor = 0.3
+				opinion_gain_monthly_factor = 0.3
+				enemy_justify_war_goal_time = 0.5
+				guarantee_tension = 1
+				join_faction_tension = 1
+				lend_lease_tension = 1
+				generate_wargoal_tension = 1
+				send_volunteers_tension = 1
+				embargo_cost_factor = 1
+            }
+		}
 		GENERIC_rationalism = {
 			picture = SOV_atomic_bomb_project
             allowed = {
@@ -12,6 +66,20 @@ ideas = {
 				rationalism_drift = 0.05
 				research_speed_factor = 0.05
 				
+            }
+		}
+		GENERIC_traditionalism = {
+			picture = generic_agrarian_reform
+            allowed = {
+				original_tag = ROOT
+            }
+			allowed_civil_war {
+				tag = ROOT
+			}
+            modifier = {
+				traditionalism_drift = 0.05
+				monthly_population = 0.1
+				production_speed_industrial_complex_factor = 0.05 
             }
 		}
 		GENERIC_collectivism = {
@@ -67,7 +135,8 @@ ideas = {
 			}
             modifier = {
 				puppet_cost_factor = -0.1
-				production_speed_buildings_factor = 0.08
+				production_speed_buildings_factor = 0.05
+				non_core_manpower = 0.15
 				global_building_slots = 1
             }
 		}
@@ -82,7 +151,7 @@ ideas = {
             modifier = {
 				stability_factor = 0.05
 				political_power_factor = 0.05
-                monthly_population = 0.05
+				recruitable_population = 0.05
 				training_time_factor = -0.05
             }
 		}

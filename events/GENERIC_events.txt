@@ -1,0 +1,32 @@
+add_namespace = caww
+
+# Intro event (fired by GMB_out_of_the_punch_bowl)
+country_event = {
+	id = caww.1
+	title = caww.1.t
+	desc = caww.1.d
+	picture = GFX_report_event_generic_photo
+
+	is_triggered_only = yes
+
+	option = {
+		name = caww.1.a
+		add_political_power = 25
+		add_war_support = 0.05
+	}
+	option = {
+		name = caww.1.b
+		add_political_power = 25
+		add_war_support = 0.05
+	}
+	option = {
+		name = caww.1.c
+		add_political_power = 25
+		add_war_support = 0.05
+	}
+	option = {
+		name = caww.1.e
+		add_political_power = 25
+		add_war_support = 0.05
+	}
+}

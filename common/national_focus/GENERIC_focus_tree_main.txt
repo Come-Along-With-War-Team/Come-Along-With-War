@@ -371,7 +371,7 @@ focus_tree = {
 			hidden_effect = {
 				reduce_focus_completion_cost = {
 				  focus = { 
-					GENERIC_left GENERIC_collectivism GENERIC_rationalism GENERIC_plan_economy GENERIC_voluntery GENERIC_workers_unions GENERIC_civil_solidarity GENERIC_support_from_state
+					 GENERIC_collectivism GENERIC_rationalism GENERIC_plan_economy GENERIC_voluntery GENERIC_workers_unions GENERIC_civil_solidarity GENERIC_support_from_state
 					GENERIC_state_of_science GENERIC_constitution_project GENERIC_generation_of_might GENERIC_torth_of_thuth GENERIC_liberalism
 					GENERIC_annihilation GENERIC_all_economy_in_our_hands GENERIC_free_economy GENERIC_power_of_single_human GENERIC_anarchism_and_capitalism GENERIC_onstoppoble GENERIC_militarism
 					
@@ -434,6 +434,8 @@ focus_tree = {
 		}
 		x = 4
 		y = 6
+		completion_reward = {
+		}
 
 	}
 	focus = {
@@ -445,6 +447,8 @@ focus_tree = {
 		}
 		x = 6
 		y = 6
+		completion_reward = {
+		}
 
 	}
 	focus = {
@@ -459,6 +463,21 @@ focus_tree = {
 		}
 		x = 14
 		y = 1
+		completion_reward = {
+			add_ideas = GENERIC_neutrality
+			custom_effect_tooltip = GENERIC_neutrality_tt
+			hidden_effect = {
+				every_other_country = {
+					limit = {
+					}
+					add_ai_strategy = {
+						type = befriend
+						id = ROOT
+						value = 50
+					}
+				}
+			}
+		}
 
 	}
 	focus = {
@@ -470,6 +489,9 @@ focus_tree = {
 		}
 		x = 13
 		y = 2
+		completion_reward = {
+			unlock_decision_category_tooltip = GENERIC_peaseful_policy
+		}
 
 	}
 	focus = {
@@ -481,6 +503,12 @@ focus_tree = {
 		}
 		x = 13
 		y = 3
+		completion_reward = {
+			add_ideas = GENERIC_army_neutral
+			set_rule = {
+				can_send_volunteers = yes
+			}
+		}
 
 	}
 	focus = {
@@ -496,6 +524,32 @@ focus_tree = {
 		}
 		x = 15
 		y = 4
+		completion_reward = {
+			add_timed_idea = {
+				idea = GENERIC_right
+				days = 300
+			}
+			add_popularity = {
+				ideology = supremacist
+				popularity = 0.05
+			}
+			add_popularity = {
+				ideology = traditionalism
+				popularity = 0.05
+			}
+			custom_effect_tooltip = resuce_right_tt
+			hidden_effect = {
+				reduce_focus_completion_cost = {
+				  focus = { 
+					 GENERIC_traditionalism GENERIC_annihilation GENERIC_supremacist GENERIC_cult_of_family 
+					GENERIC_cult_of_heroes GENERIC_our_history GENERIC_culture_renesance GENERIC_monarch GENERIC_religion GENERIC_best_nation 
+					GENERIC_ierarhiya GENERIC_coorporativism GENERIC_autarky GENERIC_all_economy_in_our_hands GENERIC_free_economy
+					GENERIC_power_of_single_human GENERIC_anarchism_and_capitalism GENERIC_onstoppoble GENERIC_militarism
+				  }
+				  cost = 5
+				}
+			}
+		}
 
 	}
 	focus = {
@@ -510,6 +564,13 @@ focus_tree = {
 		}
 		x = 13
 		y = 5
+		completion_reward = {
+			add_ideas = GENERIC_traditionalism
+			add_popularity = {
+				ideology = traditionalism
+				popularity = 0.05
+			}
+		}
 
 	}
 	focus = {
