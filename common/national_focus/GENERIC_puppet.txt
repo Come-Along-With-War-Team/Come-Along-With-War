@@ -1,0 +1,244 @@
+
+	shared_focus = {
+		id = GENERIC_puppet_now
+		icon = GFX_goal_unknown
+		cost = 5
+		offset = {
+			x = -20
+			y = 0
+			trigger = {
+				tag = GMB
+			}
+		}
+		x = 48
+		y = 0
+
+	}
+	shared_focus = {
+		id = GENERIC_arms_way
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_puppet_now
+		}
+		mutually_exclusive = {
+			focus = GENERIC_peace_way
+		}
+		offset = {
+			x = -20
+			y = 0
+			trigger = {
+				tag = GMB
+			}
+		}
+		x = 47
+		y = 1
+
+	}
+	shared_focus = {
+		id = GENERIC_allies_offside
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_arms_way
+		}
+		offset = {
+			x = -20
+			y = 0
+			trigger = {
+				tag = GMB
+			}
+		}
+		x = 45
+		y = 2
+
+	}
+	shared_focus = {
+		id = GENERIC_collab
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_allies_offside
+		}
+		offset = {
+			x = -20
+			y = 0
+			trigger = {
+				tag = GMB
+			}
+		}
+		x = 45
+		y = 3
+
+	}
+	shared_focus = {
+		id = GENERIC_raids
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_arms_way
+		}
+		offset = {
+			x = -20
+			y = 0
+			trigger = {
+				tag = GMB
+			}
+		}
+		x = 47
+		y = 3
+
+	}
+	shared_focus = {
+		id = GENERIC_prepare_resistance_army
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_raids
+		}
+		offset = {
+			x = -20
+			y = 0
+			trigger = {
+				tag = GMB
+			}
+		}
+		x = 47
+		y = 4
+
+	}
+	shared_focus = {
+		id = GENERIC_peace_way
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_puppet_now
+		}
+		mutually_exclusive = {
+			focus = GENERIC_arms_way
+		}
+		offset = {
+			x = -20
+			y = 0
+			trigger = {
+				tag = GMB
+			}
+		}
+		x = 49
+		y = 1
+
+	}
+	shared_focus = {
+		id = GENERIC_allies_inside
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_arms_way
+			focus = GENERIC_peace_way
+		}
+		offset = {
+			x = -20
+			y = 0
+			trigger = {
+				tag = GMB
+			}
+		}
+		x = 48
+		y = 2
+
+	}
+	shared_focus = {
+		id = GENERIC_unite_projects
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_peace_way
+		}
+		offset = {
+			x = -20
+			y = 0
+			trigger = {
+				tag = GMB
+			}
+		}
+		x = 50
+		y = 2
+
+	}
+	shared_focus = {
+		id = GENERIC_unite_industri
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_unite_projects
+		}
+		prerequisite = {
+			focus = GENERIC_peace_way
+		}
+		offset = {
+			x = -20
+			y = 0
+			trigger = {
+				tag = GMB
+			}
+		}
+		x = 49
+		y = 3
+
+	}
+	shared_focus = {
+		id = GENERIC_coop_state
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_unite_industri
+		}
+		offset = {
+			x = -20
+			y = 0
+			trigger = {
+				tag = GMB
+			}
+		}
+		x = 49
+		y = 4
+
+	}
+	shared_focus = {
+		id = GENERIC_unite_army
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_unite_projects
+		}
+		offset = {
+			x = -20
+			y = 0
+			trigger = {
+				tag = GMB
+			}
+		}
+		x = 51
+		y = 3
+
+	}
+	shared_focus = {
+		id = GENERIC_its_time
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_prepare_resistance_army
+			focus = GENERIC_coop_state
+		}
+		offset = {
+			x = -20
+			y = 0
+			trigger = {
+				tag = GMB
+			}
+		}
+		x = 48
+		y = 5
+
+	}
+}

@@ -1,0 +1,142 @@
+
+	shared_focus = {
+		id = GENERIC_now_together
+		icon = GFX_goal_unknown
+		cost = 10
+		x = 48
+		y = 7
+
+	}
+	shared_focus = {
+		id = GENERIC_our_spys
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_now_together
+		}
+		x = 45
+		y = 8
+
+	}
+	shared_focus = {
+		id = GENERIC_protect_border
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_now_together
+		}
+		x = 47
+		y = 8
+
+	}
+	shared_focus = {
+		id = GENERIC_obmen_oruzhiem
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_now_together
+		}
+		x = 49
+		y = 8
+
+	}
+	shared_focus = {
+		id = GENERIC_support_allies
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_protect_border
+		}
+		prerequisite = {
+			focus = GENERIC_obmen_oruzhiem
+		}
+		x = 46
+		y = 9
+
+	}
+	shared_focus = {
+		id = GENERIC_support_allies2
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_protect_border
+		}
+		prerequisite = {
+			focus = GENERIC_obmen_oruzhiem
+		}
+		x = 48
+		y = 9
+
+	}
+	shared_focus = {
+		id = GENERIC_support_allies_3
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_protect_border
+		}
+		prerequisite = {
+			focus = GENERIC_obmen_oruzhiem
+		}
+		x = 50
+		y = 9
+
+	}
+	shared_focus = {
+		id = GENERIC_our_doctrine
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_support_allies
+			focus = GENERIC_support_allies2
+			focus = GENERIC_support_allies_3
+		}
+		x = 48
+		y = 10
+
+	}
+	shared_focus = {
+		id = GENERIC_unite_training
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_our_doctrine
+		}
+		x = 47
+		y = 11
+
+	}
+	shared_focus = {
+		id = GENERIC_preventive_strike
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_our_doctrine
+		}
+		x = 49
+		y = 11
+
+	}
+	shared_focus = {
+		id = GENERIC_our_scientists
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_now_together
+		}
+		x = 51
+		y = 8
+
+	}
+	shared_focus = {
+		id = GENERIC_question_of_leadership
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = GENERIC_our_doctrine
+		}
+		x = 48
+		y = 12
+
+	}
+}

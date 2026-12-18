@@ -6,6 +6,8 @@ focus_tree = {
 	default = yes
 	shared_focus = GENERIC_create_army
 	shared_focus = GENERIC_foundation_of_economy
+	shared_focus = GENERIC_puppet_now
+	shared_focus = GENERIC_now_together
 	continuous_focus_position = { x = 5 y = 6 }
 	shortcut = {
 		name = GENERIC_left
