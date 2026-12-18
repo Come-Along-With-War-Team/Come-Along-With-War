@@ -1,7 +1,93 @@
 ideas = {
     country = {
+		GENERIC_rationalism = {
+			picture = SOV_atomic_bomb_project
+            allowed = {
+				original_tag = ROOT
+            }
+			allowed_civil_war {
+				tag = ROOT
+			}
+            modifier = {
+				rationalism_drift = 0.05
+				research_speed_factor = 0.05
+				
+            }
+		}
+		GENERIC_collectivism = {
+			picture = SPR_the_maximum_concession
+            allowed = {
+				original_tag = ROOT
+            }
+			allowed_civil_war {
+				tag = ROOT
+			}
+            modifier = {
+				collectivism_drift = 0.05
+				collectivism_acceptance = 25
+				opinion_gain_monthly_same_ideology_factor = 0.15
+				production_factory_max_efficiency_factor = 0.05
+            }
+		}
+		GENERIC_left = {
+			picture = por_iberian_workers_united
+            allowed = {
+				original_tag = ROOT
+            }
+			allowed_civil_war {
+				tag = ROOT
+			}
+            modifier = {
+				collectivism_drift = 0.05
+				rationalism_drift = 0.05
+				drift_defence_factor = -0.15
+            }
+		}
+		GENERIC_unite_territory2 = {
+			picture = PER_unification_initiative_idea
+            allowed = {
+				original_tag = ROOT
+            }
+			allowed_civil_war {
+				tag = ROOT
+			}
+            modifier = {
+				annex_cost_factor = -0.1
+				stability_factor = 0.05
+				consumer_goods_factor = -0.05
+            }
+		}
+		GENERIC_federalism2 = {
+			picture = PER_unification_initiative_idea
+            allowed = {
+				original_tag = ROOT
+            }
+			allowed_civil_war {
+				tag = ROOT
+			}
+            modifier = {
+				puppet_cost_factor = -0.1
+				production_speed_buildings_factor = 0.08
+				global_building_slots = 1
+            }
+		}
+		GENERIC_one_nation1 = {
+			picture = SPA_la_division_azul
+            allowed = {
+				original_tag = ROOT
+            }
+			allowed_civil_war {
+				tag = ROOT
+			}
+            modifier = {
+				stability_factor = 0.05
+				political_power_factor = 0.05
+                monthly_population = 0.05
+				training_time_factor = -0.05
+            }
+		}
         GENERIC_common2 = {
-            picture = generic_conference
+            picture = AST_cabinet_trust5
             allowed = {
 				original_tag = ROOT
             }
@@ -21,7 +107,7 @@ ideas = {
         }
 		
 		GENERIC_many_taxes2 = {
-			picture = PRC_silver_dollar_promoted
+			picture = ARG_civilian_economy_boost
             allowed = {
 				original_tag = ROOT
             }

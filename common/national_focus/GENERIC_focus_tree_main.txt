@@ -30,6 +30,22 @@ focus_tree = {
 		target = GENERIC_create_army
 		scroll_wheel_factor = 1
 	}
+	shortcut = {
+		name = GENERIC_puppet_now
+		target = GENERIC_puppet_now
+		scroll_wheel_factor = 1
+		trigger = {
+			is_puppet = yes
+		}
+	}
+	shortcut = {
+		name = GENERIC_now_together
+		target = GENERIC_now_together
+		scroll_wheel_factor = 1
+		trigger = {
+			is_in_faction = yes
+		}
+	}
 	focus = {
 		id = GENERIC_one_leader
 		icon = GFX_focus_rom_royal_dictatorship
@@ -210,6 +226,22 @@ focus_tree = {
 		}
 		x = 10
 		y = 2
+		completion_reward = {
+			add_ideas = GENERIC_one_nation1
+			upgrade_conscription_law = yes
+			custom_effect_tooltip = resuce_right_tt
+			hidden_effect = {
+				reduce_focus_completion_cost = {
+				  focus = { 
+					GENERIC_right GENERIC_traditionalism GENERIC_annihilation GENERIC_supremacist GENERIC_cult_of_family 
+					GENERIC_cult_of_heroes GENERIC_our_history GENERIC_culture_renesance GENERIC_monarch GENERIC_religion GENERIC_best_nation 
+					GENERIC_ierarhiya GENERIC_coorporativism GENERIC_autarky GENERIC_all_economy_in_our_hands GENERIC_free_economy
+					GENERIC_power_of_single_human GENERIC_anarchism_and_capitalism GENERIC_onstoppoble GENERIC_militarism
+				  }
+				  cost = 5
+				}
+			}
+		}
 
 	}
 	focus = {
@@ -225,6 +257,33 @@ focus_tree = {
 		}
 		x = 8
 		y = 3
+		completion_reward = {
+			add_ideas = GENERIC_federalism2
+			every_controlled_state = {
+				limit = {
+					NOT = { is_core_of = ROOT }
+				}
+				add_compliance = 25
+			}
+			every_subject_country = {
+				add_autonomy_score = {
+					value = 150
+					localization = GENERIC_federalism2
+				}
+			}
+			custom_effect_tooltip = resuce_left_tt
+			hidden_effect = {
+				reduce_focus_completion_cost = {
+				  focus = { 
+					GENERIC_left GENERIC_collectivism GENERIC_rationalism GENERIC_plan_economy GENERIC_voluntery GENERIC_workers_unions GENERIC_civil_solidarity GENERIC_support_from_state
+					GENERIC_state_of_science GENERIC_constitution_project GENERIC_generation_of_might GENERIC_torth_of_thuth GENERIC_liberalism
+					GENERIC_annihilation GENERIC_all_economy_in_our_hands GENERIC_free_economy GENERIC_power_of_single_human GENERIC_anarchism_and_capitalism GENERIC_onstoppoble GENERIC_militarism
+					
+				  }
+				  cost = 5
+				}
+			}
+		}
 
 	}
 	focus = {
@@ -240,6 +299,46 @@ focus_tree = {
 		}
 		x = 10
 		y = 3
+		completion_reward = {
+			add_ideas = GENERIC_unite_territory2
+			every_controlled_state = {
+				limit = {
+					NOT = { is_capital = yes }
+				}
+				ROOT = {
+					build_railway = {
+						level = 2
+						build_only_on_allied = yes
+						start_state = capital
+						target_state = PREV
+					}
+				}
+			}
+			every_controlled_state = {
+				limit = {
+					NOT = { is_core_of = ROOT }
+				}
+				add_resistance = 35
+			}
+			every_subject_country = {
+				add_autonomy_score = {
+					value = -150
+					localization = GENERIC_unite_territory2
+				}
+			}
+			custom_effect_tooltip = resuce_right_tt
+			hidden_effect = {
+				reduce_focus_completion_cost = {
+				  focus = { 
+					GENERIC_right GENERIC_traditionalism GENERIC_annihilation GENERIC_supremacist GENERIC_cult_of_family 
+					GENERIC_cult_of_heroes GENERIC_our_history GENERIC_culture_renesance GENERIC_monarch GENERIC_religion GENERIC_best_nation 
+					GENERIC_ierarhiya GENERIC_coorporativism GENERIC_autarky GENERIC_all_economy_in_our_hands GENERIC_free_economy
+					GENERIC_power_of_single_human GENERIC_anarchism_and_capitalism GENERIC_onstoppoble GENERIC_militarism
+				  }
+				  cost = 5
+				}
+			}
+		}
 
 	}
 	focus = {
@@ -255,6 +354,32 @@ focus_tree = {
 		}
 		x = 3
 		y = 4
+		completion_reward = {
+			add_timed_idea = {
+				idea = GENERIC_left
+				days = 300
+			}
+			add_popularity = {
+				ideology = collectivism
+				popularity = 0.05
+			}
+			add_popularity = {
+				ideology = rationalism
+				popularity = 0.05
+			}
+			custom_effect_tooltip = resuce_left_tt
+			hidden_effect = {
+				reduce_focus_completion_cost = {
+				  focus = { 
+					GENERIC_left GENERIC_collectivism GENERIC_rationalism GENERIC_plan_economy GENERIC_voluntery GENERIC_workers_unions GENERIC_civil_solidarity GENERIC_support_from_state
+					GENERIC_state_of_science GENERIC_constitution_project GENERIC_generation_of_might GENERIC_torth_of_thuth GENERIC_liberalism
+					GENERIC_annihilation GENERIC_all_economy_in_our_hands GENERIC_free_economy GENERIC_power_of_single_human GENERIC_anarchism_and_capitalism GENERIC_onstoppoble GENERIC_militarism
+					
+				  }
+				  cost = 5
+				}
+			}
+		}
 
 	}
 	focus = {
@@ -269,6 +394,13 @@ focus_tree = {
 		}
 		x = 1
 		y = 5
+		completion_reward = {
+			add_ideas = GENERIC_collectivism
+			add_popularity = {
+				ideology = collectivism
+				popularity = 0.15
+			}
+		}
 
 	}
 	focus = {
@@ -283,6 +415,14 @@ focus_tree = {
 		}
 		x = 5
 		y = 5
+		completion_reward = {
+			add_ideas = GENERIC_rationalism
+			add_popularity = {
+				ideology = rationalism
+				popularity = 0.05
+			}
+			add_to_tech_sharing_group = GENERIC_rationalism_group
+		}
 
 	}
 	focus = {
@@ -374,7 +514,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GENERIC_annihilation
-		icon = GFX_goal_unknown
+		icon = GFX_focus_HABSBURG_the_modern_hussar
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_left
@@ -414,7 +554,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GENERIC_cult_of_family
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_population_growth
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_traditionalism
@@ -425,7 +565,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GENERIC_our_history
-		icon = GFX_goal_unknown
+		icon = GFX_focus_RAJ_kingmaker
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_cult_of_family
@@ -436,7 +576,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GENERIC_monarch
-		icon = GFX_goal_unknown
+		icon = GFX_focus_CHL_crown_antoine_as_sovereign_king
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_cult_of_family
@@ -447,7 +587,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GENERIC_religion
-		icon = GFX_goal_unknown
+		icon = GFX_focus_BEL_order_of_the_golden_lion
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_monarch
@@ -458,7 +598,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GENERIC_expansionare
-		icon = GFX_goal_unknown
+		icon = GFX_focus_RAJ_circuvment_demobilization_restrictions
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_big_policy
@@ -472,7 +612,7 @@ focus_tree = {
 	}
 	focus = { 
 		id = GENERIC_propaganda
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_radar
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_neutrality
@@ -484,7 +624,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GENERIC_supremacist
-		icon = GFX_goal_unknown
+		icon = GFX_focus_eng_move_to_secure_the_dominions
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_right
@@ -498,7 +638,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GENERIC_ierarhiya
-		icon = GFX_goal_unknown
+		icon = GFX_focus_CZE_german_puppet
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_supremacist
@@ -509,7 +649,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GENERIC_coorporativism
-		icon = GFX_goal_unknown
+		icon = GFX_focus_SWI_embrace_panoramaheim
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_ierarhiya
@@ -520,7 +660,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GENERIC_wargoal
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_subjugation
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_expansionare
@@ -531,7 +671,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GENERIC_wargoal2
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_total_war
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_wargoal
@@ -542,7 +682,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GENERIC_plan_economy
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_communist_industry
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_collectivism
@@ -553,7 +693,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GENERIC_workers_unions
-		icon = GFX_goal_unknown
+		icon = GFX_focus_ICE_embrace_the_workers_revolution
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_plan_economy
@@ -564,7 +704,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GENERIC_voluntery
-		icon = GFX_goal_unknown
+		icon = GFX_focus_AUS_union_of_danubian_socialist_republics
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_plan_economy
@@ -574,8 +714,8 @@ focus_tree = {
 
 	}
 	focus = {
-		id = GENERIC_civil_solidarity
-		icon = GFX_goal_unknown
+		id = GENERIC_civil_solidarity 
+		icon = GFX_focus_SWE_socialist_reforms
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_workers_unions
@@ -587,7 +727,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GENERIC_support_from_state
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_soviet_politics
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_civil_solidarity
@@ -598,7 +738,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GENERIC_generation_of_might
-		icon = GFX_goal_unknown
+		icon = GFX_focus_AFG_education_reform
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_state_of_science
@@ -609,7 +749,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GENERIC_torth_of_thuth
-		icon = GFX_goal_unknown
+		icon = GFX_focus_spr_torchbearers_of_tomorrow
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_constitution_project
@@ -620,7 +760,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GENERIC_liberalism
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_the_giant_wakes
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_generation_of_might
@@ -634,7 +774,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GENERIC_best_nation
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_fascist_troops
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_supremacist
@@ -645,7 +785,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GENERIC_cult_of_heroes
-		icon = GFX_goal_unknown
+		icon = GFX_focus_HABSBURG_offensive_hussars
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_best_nation
@@ -656,7 +796,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GENERIC_autarky
-		icon = GFX_goal_unknown
+		icon = GFX_focus_GER_autarky_achieved
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_coorporativism
@@ -668,7 +808,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GENERIC_culture_renesance
-		icon = GFX_goal_unknown
+		icon = GFX_focus_AFG_curtail_pashtunwali_primacy
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_our_history
@@ -679,7 +819,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GENERIC_power_of_single_human
-		icon = GFX_goal_unknown
+		icon = GFX_focus_ROM_focus_on_engineering
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_all_economy_in_our_hands
@@ -691,7 +831,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GENERIC_anarchism_and_capitalism
-		icon = GFX_goal_unknown
+		icon = GFX_focus_NOR_empower_sivorg
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_power_of_single_human
@@ -702,7 +842,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GENERIC_militarism
-		icon = GFX_goal_unknown
+		icon = GFX_focus_AFG_against_kabul
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_anarchism_and_capitalism
@@ -713,7 +853,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GENERIC_onstoppoble
-		icon = GFX_goal_unknown
+		icon = GFX_focus_ITA_corpo_volontari_della_liberta
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_militarism

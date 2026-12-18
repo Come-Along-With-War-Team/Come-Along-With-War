@@ -6,3 +6,12 @@
  GENERIC_many_taxes2: "Высокие налоги"
  GENERIC_many_taxes2_desc: ""
  GENERIC_multiculture_tt: "\nНациональный дух остаётся до тех пор, пока хотя бы один наш сосед имеет право прохода по нашей территории или является независимым союзником. На время войны национальный дух сохраняется при любых условиях.\n\nВ случае удаления страна получит 150 политической власти."
+ GENERIC_one_nation1: "Единство нации"
+ GENERIC_one_nation1_desc: ""
+ GENERIC_federalism2: "Федерация"
+ GENERIC_federalism2_desc: ""
+ GENERIC_unite_territory2: "Унитарное государство"
+ GENERIC_unite_territory2_desc: ""
+ ####
+ GENERIC_rationalism_group: "Свет науки"
+ GENERIC_rationalism_group_desc: "Научная группа, основанная ботанами, чтобы ботанить вместе."
