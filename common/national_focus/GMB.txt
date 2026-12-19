@@ -99,6 +99,33 @@ focus_tree = {
         mutually_exclusive = {
             focus = GMB_gumbalds_vengeance
         }
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = -1
+				is_historical_focus_on = yes
+				NOT = {
+					has_game_rule = {
+						rule = GUM_ai_behavior
+						option = LOLLY
+					}
+				}
+			}
+			modifier = {
+				factor = -1
+				has_game_rule = {
+					rule = GUM_ai_behavior
+					option = HIST
+				}
+			}
+			modifier = {
+				factor = 100
+				has_game_rule = {
+					rule = GUM_ai_behavior
+					option = LOLLY
+				}
+			}
+		}
         relative_position_id = GMB_northern_blueprint
         x = -4
         y = 1
@@ -228,6 +255,26 @@ focus_tree = {
         mutually_exclusive = {
             focus = GMB_lollys_empire
         }
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = -1
+				has_game_rule = {
+					rule = GUM_ai_behavior
+					option = LOLLY
+				}
+			}
+			modifier = {
+				factor = 100
+				OR = {
+					has_game_rule = {
+						rule = GUM_ai_behavior
+						option = HIST
+					}
+					is_historical_focus_on = yes
+				}
+			}
+		}
         relative_position_id = GMB_northern_blueprint
         x = 0
         y = 1

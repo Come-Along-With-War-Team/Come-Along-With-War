@@ -30,3 +30,19 @@ country_event = {
 		add_war_support = 0.05
 	}
 }
+country_event = {
+	id = caww.2
+	title = caww.1.t
+	desc = caww.1.d
+	picture = GFX_report_event_generic_photo
+	hidden = yes
+    is_triggered_only = yes
+
+    immediate = {
+		load_focus_tree = {
+			tree = GENERIC_focus_tree
+			keep_completed = yes
+		}
+        mark_focus_tree_layout_dirty = yes
+    }
+}

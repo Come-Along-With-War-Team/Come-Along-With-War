@@ -352,9 +352,30 @@ focus_tree = {
 		mutually_exclusive = {
 			focus = GENERIC_right
 		}
+		offset = {
+			x = 6
+			y = 0
+			trigger = {
+				has_completed_focus = GENERIC_left
+			}
+		}
+		allow_branch = {
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = obsolete_focus_branches_visibility
+						option = HIDE
+					}
+				}
+				NOT = {
+					has_completed_focus = GENERIC_right
+				}
+			}
+		}
 		x = 3
 		y = 4
 		completion_reward = {
+			#crutch = yes
 			add_timed_idea = {
 				idea = GENERIC_left
 				days = 300
@@ -378,6 +399,17 @@ focus_tree = {
 				  }
 				  cost = 5
 				}
+				hidden_effect = {
+					if = {
+						limit = {
+							has_game_rule = {
+								rule = obsolete_focus_branches_visibility
+								option = HIDE
+							}
+						}
+						mark_focus_tree_layout_dirty = yes
+					}
+				}
 			}
 		}
 
@@ -392,6 +424,52 @@ focus_tree = {
 		mutually_exclusive = {
 			focus = GENERIC_rationalism
 		}
+		offset = {
+			x = 8
+			y = 0
+			trigger = {
+				has_completed_focus = GENERIC_collectivism
+			}
+		}
+		allow_branch = {
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = obsolete_focus_branches_visibility
+						option = HIDE
+					}
+				}
+				NOT = {
+					has_completed_focus = GENERIC_rationalism
+				}
+			}
+		}
+		allow_branch = {
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = obsolete_focus_branches_visibility
+						option = HIDE
+					}
+				}
+				NOT = {
+					has_completed_focus = GENERIC_annihilation
+				}
+			}
+		}
+		allow_branch = {
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = obsolete_focus_branches_visibility
+						option = HIDE
+					}
+				}
+				NOT = {
+					has_completed_focus = GENERIC_right
+				}
+			}
+		}
 		x = 1
 		y = 5
 		completion_reward = {
@@ -399,6 +477,17 @@ focus_tree = {
 			add_popularity = {
 				ideology = collectivism
 				popularity = 0.15
+			}
+			hidden_effect = {
+				if = {
+					limit = {
+						has_game_rule = {
+							rule = obsolete_focus_branches_visibility
+							option = HIDE
+						}
+					}
+					mark_focus_tree_layout_dirty = yes
+				}
 			}
 		}
 
@@ -413,6 +502,52 @@ focus_tree = {
 		mutually_exclusive = {
 			focus = GENERIC_collectivism
 		}
+		offset = {
+			x = 4
+			y = 0
+			trigger = {
+				has_completed_focus = GENERIC_rationalism
+			}
+		}
+		allow_branch = {
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = obsolete_focus_branches_visibility
+						option = HIDE
+					}
+				}
+				NOT = {
+					has_completed_focus = GENERIC_collectivism
+				}
+			}
+		}
+		allow_branch = {
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = obsolete_focus_branches_visibility
+						option = HIDE
+					}
+				}
+				NOT = {
+					has_completed_focus = GENERIC_annihilation
+				}
+			}
+		}
+		allow_branch = {
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = obsolete_focus_branches_visibility
+						option = HIDE
+					}
+				}
+				NOT = {
+					has_completed_focus = GENERIC_right
+				}
+			}
+		}
 		x = 5
 		y = 5
 		completion_reward = {
@@ -422,6 +557,17 @@ focus_tree = {
 				popularity = 0.05
 			}
 			add_to_tech_sharing_group = GENERIC_rationalism_group
+			hidden_effect = {
+				if = {
+					limit = {
+						has_game_rule = {
+							rule = obsolete_focus_branches_visibility
+							option = HIDE
+						}
+					}
+					mark_focus_tree_layout_dirty = yes
+				}
+			}
 		}
 
 	}
@@ -431,6 +577,13 @@ focus_tree = {
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_rationalism
+		}
+		offset = {
+			x = 4
+			y = 0
+			trigger = {
+				has_completed_focus = GENERIC_rationalism
+			}
 		}
 		x = 4
 		y = 6
@@ -444,6 +597,13 @@ focus_tree = {
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_rationalism
+		}
+		offset = {
+			x = 4
+			y = 0
+			trigger = {
+				has_completed_focus = GENERIC_rationalism
+			}
 		}
 		x = 6
 		y = 6
@@ -522,9 +682,30 @@ focus_tree = {
 		mutually_exclusive = {
 			focus = GENERIC_left
 		}
+		offset = {
+			x = -6
+			y = 0
+			trigger = {
+				has_completed_focus = GENERIC_right
+			}
+		}
+		allow_branch = {
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = obsolete_focus_branches_visibility
+						option = HIDE
+					}
+				}
+				NOT = {
+					has_completed_focus = GENERIC_left
+				}
+			}
+		}
 		x = 15
 		y = 4
 		completion_reward = {
+			#crutch = yes
 			add_timed_idea = {
 				idea = GENERIC_right
 				days = 300
@@ -548,6 +729,17 @@ focus_tree = {
 				  }
 				  cost = 5
 				}
+				hidden_effect = {
+					if = {
+						limit = {
+							has_game_rule = {
+								rule = obsolete_focus_branches_visibility
+								option = HIDE
+							}
+						}
+						mark_focus_tree_layout_dirty = yes
+					}
+				}
 			}
 		}
 
@@ -562,6 +754,52 @@ focus_tree = {
 		mutually_exclusive = {
 			focus = GENERIC_supremacist
 		}
+		offset = {
+			x = -4
+			y = 0
+			trigger = {
+				has_completed_focus = GENERIC_traditionalism
+			}
+		}
+		allow_branch = {
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = obsolete_focus_branches_visibility
+						option = HIDE
+					}
+				}
+				NOT = {
+					has_completed_focus = GENERIC_supremacist
+				}
+			}
+		}
+		allow_branch = {
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = obsolete_focus_branches_visibility
+						option = HIDE
+					}
+				}
+				NOT = {
+					has_completed_focus = GENERIC_annihilation
+				}
+			}
+		}
+		allow_branch = {
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = obsolete_focus_branches_visibility
+						option = HIDE
+					}
+				}
+				NOT = {
+					has_completed_focus = GENERIC_left
+				}
+			}
+		}
 		x = 13
 		y = 5
 		completion_reward = {
@@ -569,6 +807,17 @@ focus_tree = {
 			add_popularity = {
 				ideology = traditionalism
 				popularity = 0.05
+			}
+			hidden_effect = {
+				if = {
+					limit = {
+						has_game_rule = {
+							rule = obsolete_focus_branches_visibility
+							option = HIDE
+						}
+					}
+					mark_focus_tree_layout_dirty = yes
+				}
 			}
 		}
 
@@ -581,8 +830,60 @@ focus_tree = {
 			focus = GENERIC_left
 			focus = GENERIC_right
 		}
+		available = {
+			NOT = {
+				has_completed_focus = GENERIC_supremacist
+				has_completed_focus = GENERIC_collectivism
+				has_completed_focus = GENERIC_traditionalism
+				has_completed_focus = GENERIC_rationalism
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = -1
+				is_historical_focus_on = yes
+				NOT = { has_government = annihilation }
+			}
+		}
+		allow_branch = {
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = obsolete_focus_branches_visibility
+						option = HIDE
+					}
+				}
+				NOT = {
+					has_completed_focus = GENERIC_supremacist
+					has_completed_focus = GENERIC_collectivism
+					has_completed_focus = GENERIC_traditionalism
+					has_completed_focus = GENERIC_rationalism
+				}
+			}
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
 		x = 9
 		y = 5
+		completion_reward = {
+			add_ideas = GENERIC_annihilation
+			add_popularity = {
+				ideology = annihilation
+				popularity = 0.05
+			}
+			hidden_effect = {
+				if = {
+					limit = {
+						has_game_rule = {
+							rule = obsolete_focus_branches_visibility
+							option = HIDE
+						}
+					}
+					mark_focus_tree_layout_dirty = yes
+				}
+			}
+		}
 
 	}
 	focus = {
@@ -620,6 +921,13 @@ focus_tree = {
 		prerequisite = {
 			focus = GENERIC_traditionalism
 		}
+		offset = {
+			x = -4
+			y = 0
+			trigger = {
+				has_completed_focus = GENERIC_traditionalism
+			}
+		}
 		x = 13
 		y = 6
 
@@ -630,6 +938,13 @@ focus_tree = {
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_cult_of_family
+		}
+		offset = {
+			x = -4
+			y = 0
+			trigger = {
+				has_completed_focus = GENERIC_traditionalism
+			}
 		}
 		x = 12
 		y = 7
@@ -642,6 +957,13 @@ focus_tree = {
 		prerequisite = {
 			focus = GENERIC_cult_of_family
 		}
+		offset = {
+			x = -4
+			y = 0
+			trigger = {
+				has_completed_focus = GENERIC_traditionalism
+			}
+		}
 		x = 14
 		y = 7
 
@@ -652,6 +974,13 @@ focus_tree = {
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_monarch
+		}
+		offset = {
+			x = -4
+			y = 0
+			trigger = {
+				has_completed_focus = GENERIC_traditionalism
+			}
 		}
 		x = 14
 		y = 8
@@ -690,11 +1019,70 @@ focus_tree = {
 		prerequisite = {
 			focus = GENERIC_right
 		}
+		offset = {
+			x = -8
+			y = 0
+			trigger = {
+				has_completed_focus = GENERIC_supremacist
+			}
+		}
+		allow_branch = {
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = obsolete_focus_branches_visibility
+						option = HIDE
+					}
+				}
+				NOT = {
+					has_completed_focus = GENERIC_traditionalism
+				}
+			}
+		}
+		allow_branch = {
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = obsolete_focus_branches_visibility
+						option = HIDE
+					}
+				}
+				NOT = {
+					has_completed_focus = GENERIC_annihilation
+				}
+			}
+		}
+		allow_branch = {
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = obsolete_focus_branches_visibility
+						option = HIDE
+					}
+				}
+				NOT = {
+					has_completed_focus = GENERIC_left
+				}
+			}
+		}
 		mutually_exclusive = {
 			focus = GENERIC_traditionalism
 		}
 		x = 17
 		y = 5
+		completion_reward = {
+			hidden_effect = {
+				if = {
+					limit = {
+						has_game_rule = {
+							rule = obsolete_focus_branches_visibility
+							option = HIDE
+						}
+					}
+					mark_focus_tree_layout_dirty = yes
+				}
+			}
+		}
 
 	}
 	focus = {
@@ -703,6 +1091,13 @@ focus_tree = {
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_supremacist
+		}
+		offset = {
+			x = -8
+			y = 0
+			trigger = {
+				has_completed_focus = GENERIC_supremacist
+			}
 		}
 		x = 16
 		y = 6
@@ -714,6 +1109,13 @@ focus_tree = {
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_ierarhiya
+		}
+		offset = {
+			x = -8
+			y = 0
+			trigger = {
+				has_completed_focus = GENERIC_supremacist
+			}
 		}
 		x = 16
 		y = 7
@@ -748,6 +1150,13 @@ focus_tree = {
 		prerequisite = {
 			focus = GENERIC_collectivism
 		}
+		offset = {
+			x = 8
+			y = 0
+			trigger = {
+				has_completed_focus = GENERIC_collectivism
+			}
+		}
 		x = 1
 		y = 6
 
@@ -759,6 +1168,13 @@ focus_tree = {
 		prerequisite = {
 			focus = GENERIC_plan_economy
 		}
+		offset = {
+			x = 8
+			y = 0
+			trigger = {
+				has_completed_focus = GENERIC_collectivism
+			}
+		}
 		x = 0
 		y = 7
 
@@ -769,6 +1185,13 @@ focus_tree = {
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_plan_economy
+		}
+		offset = {
+			x = 8
+			y = 0
+			trigger = {
+				has_completed_focus = GENERIC_collectivism
+			}
 		}
 		x = 2
 		y = 7
@@ -782,6 +1205,13 @@ focus_tree = {
 			focus = GENERIC_workers_unions
 			focus = GENERIC_voluntery
 		}
+		offset = {
+			x = 8
+			y = 0
+			trigger = {
+				has_completed_focus = GENERIC_collectivism
+			}
+		}
 		x = 1
 		y = 8
 
@@ -792,6 +1222,13 @@ focus_tree = {
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_civil_solidarity
+		}
+		offset = {
+			x = 8
+			y = 0
+			trigger = {
+				has_completed_focus = GENERIC_collectivism
+			}
 		}
 		x = 1
 		y = 9
@@ -804,6 +1241,13 @@ focus_tree = {
 		prerequisite = {
 			focus = GENERIC_state_of_science
 		}
+		offset = {
+			x = 4
+			y = 0
+			trigger = {
+				has_completed_focus = GENERIC_rationalism
+			}
+		}
 		x = 4
 		y = 7
 
@@ -814,6 +1258,13 @@ focus_tree = {
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_constitution_project
+		}
+		offset = {
+			x = 4
+			y = 0
+			trigger = {
+				has_completed_focus = GENERIC_rationalism
+			}
 		}
 		x = 6
 		y = 7
@@ -829,6 +1280,13 @@ focus_tree = {
 		prerequisite = {
 			focus = GENERIC_torth_of_thuth
 		}
+		offset = {
+			x = 4
+			y = 0
+			trigger = {
+				has_completed_focus = GENERIC_rationalism
+			}
+		}
 		x = 5
 		y = 8
 
@@ -840,6 +1298,13 @@ focus_tree = {
 		prerequisite = {
 			focus = GENERIC_supremacist
 		}
+		offset = {
+			x = -8
+			y = 0
+			trigger = {
+				has_completed_focus = GENERIC_supremacist
+			}
+		}
 		x = 18
 		y = 6
 
@@ -850,6 +1315,13 @@ focus_tree = {
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_best_nation
+		}
+		offset = {
+			x = -8
+			y = 0
+			trigger = {
+				has_completed_focus = GENERIC_supremacist
+			}
 		}
 		x = 18
 		y = 7
@@ -863,6 +1335,13 @@ focus_tree = {
 			focus = GENERIC_coorporativism
 			focus = GENERIC_cult_of_heroes
 		}
+		offset = {
+			x = -8
+			y = 0
+			trigger = {
+				has_completed_focus = GENERIC_supremacist
+			}
+		}
 		x = 17
 		y = 8
 
@@ -873,6 +1352,13 @@ focus_tree = {
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_our_history
+		}
+		offset = {
+			x = -4
+			y = 0
+			trigger = {
+				has_completed_focus = GENERIC_traditionalism
+			}
 		}
 		x = 12
 		y = 8
