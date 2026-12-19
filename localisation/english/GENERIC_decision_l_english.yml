@@ -1,8 +1,8 @@
 ﻿l_english:
- test: "Debug category"
- test_desc: "This category of decisions is displayed only with the launch parameters §Y-debug§!. Use this decision to check the functionality of your triggers or effects, which are recorded somewhere far and deep, without having to fulfill all the country’s plot conditions.\nTo update the decision, you just need to wait one day.\n\nThe decision is recorded §Yfirst in the GENERIC_decisions file§!, It’s impossible to miss.."
- test_decision: "Test decision"
+ test: "Debug Category"
+ test_desc: "This decision category only appears when launched with §Y-debug§!. Use it to test triggers or effects directly without playing through a country's full setup.\nWait one in-game day for the decision to refresh.\n\nIt is defined §Yat the top of GENERIC_decisions.txt§!."
+ test_decision: "Test Decision"
  test_decision_desc: ""
  #######
  inside_policy: "Internal Policy"
- inside_policy_desc: "Temporary description simply so that the image can appear. They do not appear without a description in the decisions category."
+ inside_policy_desc: "Placeholder description so the category picture renders in-game."

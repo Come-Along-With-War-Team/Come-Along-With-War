@@ -52,14 +52,14 @@ leader_traits = {
 	######ДЕБАФЫ######
 	##################
 	
-	strongest_fool = {
+	reckless_fool = {
 		random = yes
 		research_speed_factor = -0.03
 		political_power_factor = -0.03
 		breakthrough_factor = 0.03
 		initiative_factor = 0.03
 	}
-	hands_no_hands = {
+	butterfingers = {
 		random = yes
 		equipment_bonus = {
 			infantry_equipment = {
@@ -70,7 +70,7 @@ leader_traits = {
 			support_equipment = {
 				instant = yes
 				reliability = -0.05
-				uild_cost_ic = 0.05
+				build_cost_ic = 0.05
 			}
 			artillery_equipment = {
 				instant = yes
@@ -80,37 +80,37 @@ leader_traits = {
 		}
 	}
 	
-	brainless = {
+	dim_witted = {
 		random = yes
-		stability_factor = -0.5
-		political_power_gain = -0.5
+		stability_factor = -0.10
+		political_power_gain = -0.15
 	}
 	
-	homeguy = {
+	homebody = {
 		random = yes
 		generate_wargoal_tension = 0.3
 		guarantee_tension = 0.3
 		join_faction_tension = 0.3
 	}
 
-	Sclerosis = {
+	forgetful = {
 		random = yes
 		research_speed_factor = -0.15
 	}
 
-	Allergy = {
+	allergic = {
 		random = yes
 		political_power_gain = -0.15
 	}
 
-	Ignorant = {
+	ill_mannered = {
 		random = yes
 		improve_relations_maintain_cost_factor = 0.25
 		opinion_gain_monthly_factor = -0.3
 		trade_opinion_factor = -0.25
 	}
 
-	Ignorance = {
+	ignorant = {
 		random = yes
 		research_speed_factor = -0.05
 	}
@@ -126,27 +126,27 @@ leader_traits = {
 		puppet_cost_factor = 0.25
 	}
 
-	Greed = {
+	greedy = {
 		random = yes
 		political_power_cost = 0.2
 		consumer_goods_factor = 0.1
 	}
 
 	
-	social_phobia = {
+	socially_anxious = {
 		random = yes
 		improve_relations_maintain_cost_factor = 0.3
 		opinion_gain_monthly_factor = -0.35
 		trade_opinion_factor = -0.3
 	}	
 	
-	cannibal = {
+	ruthless_glutton = {
 		random = yes
 		weekly_manpower = -2
 		monthly_population = -0.2
 	}
 	
-	treplo = {
+	chatterbox = {
 		random = yes
 		civilian_intel_to_others = 50
 		airforce_intel_to_others = 50
@@ -154,14 +154,14 @@ leader_traits = {
 		navy_intel_to_others = 50
 	}
 
-	crazy1 = {
+	unhinged = {
 		random = yes
 		political_power_gain = -0.25
 		stability_factor = -0.2
 		war_support_factor = -0.2
 	}
 	
-	enemy_of_people = {
+	enemy_of_the_people = {
 		random = yes
 		political_power_factor = -0.05
 		stability_factor = -0.05
@@ -169,7 +169,7 @@ leader_traits = {
 		drift_defence_factor = -0.5
 	}
 	
-	tugodum = {
+	slow_witted = {
 		random = yes
 		planning_speed = -0.2
 		max_planning_factor = -0.05
@@ -182,29 +182,29 @@ leader_traits = {
 		political_power_gain = 0.1
 	}
 	
-	MUDRILA = {
+	wiseacre = {
 		random = yes
 		training_time_factor = 0.15
 		coordination_bonus = -0.05
 	}
 	
-	panic_man = {
+	alarmist = {
 		random = yes
 		land_night_attack = -0.15
 		org_loss_when_moving = 0.1
 	}
 	
-	aaa_men = {
+	loudmouth = {
 		random = yes
 		army_morale_factor = -0.1
 	}
 	
-	rasteryaha = {
+	scatterbrained = {
 		random = yes
 		local_resources_factor = -0.15
 	}
 	
-	twofaces = {
+	two_faced = {
 		random = yes
 		join_faction_tension = 0.5
 		improve_relations_maintain_cost_factor = 0.1
@@ -216,38 +216,38 @@ leader_traits = {
 		industrial_capacity_dockyard = -0.15
 	}
 	
-	very_stupid = {
+	incompetent = {
 		random = yes
 		max_command_power -50
 		political_power_cost = 0.1
 		join_faction_tension = 0.25
 	}
 	
-	idealist = {
+	naive_idealist = {
 		random = yes
 		minimum_training_level = 0.5
 	}
 	
-	puppet_leader = {
+	puppet = {
 		random = yes
 		political_power_factor = -0.2
 		consumer_goods_factor = 0.1
 		subjects_autonomy_gain = 1
 	}
 	
-	corruption_man = {
+	corrupt = {
 		random = yes
 		consumer_goods_factor = 0.25
 		production_factory_max_efficiency_factor = -0.15
 	}
 	
-	focusing = {
+	obsessed = {
 		random = yes
 		justify_war_goal_time = -0.1
 		enemy_justify_war_goal_time = -0.2
 	}
 	
-	ya_samaya_pizdataya_blyat = {
+	overconfident = {
 		random = yes
 		max_planning_factor = -0.1
 		political_advisor_cost_factor = 0.35
@@ -256,7 +256,7 @@ leader_traits = {
 		army_advisor_cost_factor = 0.35
 	}
 	
-	drinky = {
+	drunkard = {
 		random = yes
 		consumer_goods_factor = 0.05
 		stability_factor = -0.05
@@ -267,14 +267,14 @@ leader_traits = {
 
 	#################
 	
-	blr_trait = {
+	strong_manager = {
 		random = yes
 		political_power_factor = 0.05
 		consumer_goods_factor = -0.05
 		production_factory_max_efficiency_factor = 0.05
 	}
 	
-	fruct_dictator = {
+	fruit_tycoon = {
 		random = yes
 		political_power_gain = 0.5
 		recruitable_population_factor = 0.25
@@ -283,14 +283,9 @@ leader_traits = {
 		war_support_factor = -0.05
 	}
 
-	expert_code_cracker = {
-		random = no
-		#sprite = 15
-		decryption_power = 10
-	}
 	
-	agitation = {
-		random = yes
+	agitator = {
+		random = no
 		political_power_factor = 0.15
 		annihilation_drift = 0.02
 		annihilation_acceptance = 10
@@ -299,8 +294,8 @@ leader_traits = {
 		}
 	}
 	
-	morale_plus = {
-		random = yes
+	bard = {
+		random = no
 		stability_factor = 0.1
 		annihilation_drift = 0.02
 		annihilation_acceptance = 10
@@ -309,8 +304,8 @@ leader_traits = {
 		}
 	}
 	
-	morale_plus2 = {
-		random = yes
+	propagandist = {
+		random = no
 		war_support_factor = 0.1
 		annihilation_drift = 0.02
 		annihilation_acceptance = 10
@@ -321,8 +316,8 @@ leader_traits = {
 		}
 	}
 	
-	partyman = {
-		random = yes
+	party_boss = {
+		random = no
 		join_faction_tension = -0.1
 		party_popularity_stability_factor = 0.15
 		traditionalism_drift = 0.02
@@ -331,8 +326,8 @@ leader_traits = {
 			factor = 1
 		}
 	}
-	partyman2 = {
-		random = yes
+	town_crier = {
+		random = no
 		non_core_manpower = 0.35
 		traditionalism_drift = 0.02
 		traditionalism_acceptance = 10
@@ -340,8 +335,8 @@ leader_traits = {
 			factor = 1
 		}
 	}
-	partyman3 = {
-		random = yes
+	warehouse_supervisor = {
+		random = no
 		consumer_goods_factor = -0.15
 		rationalism_drift = 0.02
 		rationalism_acceptance = 10
@@ -350,7 +345,7 @@ leader_traits = {
 		}
 	}
 	
-	GENERIC_people_need_it_trait = {
+	knows_the_public = {
 		random = yes
 		party_popularity_stability_factor = 0.15
 		war_stability_factor = 0.2
@@ -359,14 +354,14 @@ leader_traits = {
 			factor = 1
 		}
 	}
-	cult_of_person_trait_1 = {
+	peace_prize_laureate = {
 		random = yes
 		political_power_factor = 0.05
 		ai_will_do = {
 			factor = 1
 		}
 	}
-	cult_of_person_trait_2 = {
+	military_merit_recipient = {
 		random = yes
 		experience_gain_army_factor = 0.03
 		experience_gain_navy_factor = 0.03
@@ -375,14 +370,14 @@ leader_traits = {
 			factor = 1
 		}
 	}
-	cult_of_person_trait_3 = {
+	order_of_the_explorer = {
 		random = yes
 		local_resources_factor = 0.05
 		ai_will_do = {
 			factor = 1
 		}
 	}
-	cult_of_person_trait_4 = {
+	shock_worker = {
 		random = yes
 		production_speed_buildings_factor = 0.05
 		ai_will_do = {
@@ -390,143 +385,134 @@ leader_traits = {
 		}
 	}
 	
-	dictator = {
-		random = yes
-		political_power_gain = 0.5
-		resistance_damage_to_garrison = 0.15
-		resistance_decay = 0.1
-		ai_will_do = {
-			factor = 1
-		}
-	}
 	
-	populate_chel = {
+	agriculturist = {
 		random = yes
 		monthly_population = 0.1
 		ai_will_do = {
 			factor = 1
 		}
 	}
-	sharing_research_chel = {
+	team_player = {
 		random = yes
 		research_sharing_per_country_bonus_factor = 0.08
 		ai_will_do = {
 			factor = 1
 		}
 	}
-	scientist_chel = {
+	smug_know_it_all = {
 		random = yes
 		research_speed_factor = 0.05
 		ai_will_do = {
 			factor = 1
 		}
 	}
-	taker_chel = {
+	procurement_broker = {
 		random = yes
 		local_resources_factor = 0.08
 		ai_will_do = {
 			factor = 1
 		}
 	}
-	ne_upal = {
+	unbroken = {
 		random = yes
 		surrender_limit = 0.1
 		ai_will_do = {
 			factor = 1
 		}
 	}
-	rock_and_stone = {
+	steadfast = {
 		random = yes
 		max_surrender_limit_offset = 0.1
 		ai_will_do = {
 			factor = 1
 		}
 	}
-	rock_and_stone2 = {
+	sturdy = {
 		random = yes
 		forced_surrender_limit = 0.1
 		ai_will_do = {
 			factor = 1
 		}
 	}
-	have_money = {
+	deep_pockets_1 = {
 		random = yes
 		country_resource_oil = 1
 		ai_will_do = {
 			factor = 1
 		}
 	}
-	have_money2 = {
+	deep_pockets_2 = {
 		random = yes
 		country_resource_rubber = 1
 		ai_will_do = {
 			factor = 1
 		}
 	}
-	have_money3 = {
+	deep_pockets_3 = {
 		random = yes
 		country_resource_aluminium = 1
 		ai_will_do = {
 			factor = 1
 		}
 	}
-	have_money4 = {
+	deep_pockets_4 = {
 		random = yes
 		country_resource_steel = 1
 		ai_will_do = {
 			factor = 1
 		}
 	}
-	have_money5 = {
+	deep_pockets_5 = {
 		random = yes
 		country_resource_chromium = 1
 		ai_will_do = {
 			factor = 1
 		}
 	}
-	zhadina = {
+	miserly = {
 		random = yes
 		min_export = -0.1
 		ai_will_do = {
 			factor = 1
 		}
 	}
-	talker = {
+	silver_tongued = {
 		random = yes
 		trade_opinion_factor = 0.15
 		ai_will_do = {
 			factor = 1
 		}
 	}
-	homelander = {
+	homeland_defender = {
 		random = yes
 		defensive_war_stability_factor = 0.15
 		ai_will_do = {
 			factor = 1
 		}
 	}
-	knows_good_people = {
+	well_connected = {
 		random = yes
 		political_advisor_cost_factor = -0.25
 		ai_will_do = {
 			factor = 1
 		}
 	}
-	air_advisor_chel = {
+	sky_dreamer = {
 		random = yes
 		air_advisor_cost_factor = -0.25
 		ai_will_do = {
 			factor = 1
 		}
 	}
-	war_chel = {
+	career_serviceman = {
 		random = yes
 		unit_leader_as_advisor_cp_cost_factor = -0.5
 		ai_will_do = {
 			factor = 1
 		}
 	}
-	podliza = {
+	sycophant = {
 		random = yes
 		improve_relations_maintain_cost_factor = -0.5
 		ai_will_do = {
@@ -554,21 +540,21 @@ leader_traits = {
 			factor = 1
 		}
 	}
-	orator = {
+	natural_orator = {
 		random = yes
 		political_power_factor = 0.2
 		ai_will_do = {
 			factor = 1
 		}
 	}
-	likes_by_all = {
+	beloved_by_all = {
 		random = yes
 		stability_factor = 0.1
 		ai_will_do = {
 			factor = 1
 		}
 	}
-	gunius = {
+	genius = {
 		random = yes
 		stability_weekly = 0.001
 		ai_will_do = {
@@ -582,35 +568,35 @@ leader_traits = {
 			factor = 1
 		}
 	}
-	military_man = {
+	martial_law_officer = {
 		random = yes
 		war_support_weekly = 0.001
 		ai_will_do = {
 			factor = 1
 		}
 	}
-	patriot = {
+	military_statistician = {
 		random = yes
 		weekly_casualties_war_support = 0.003
 		ai_will_do = {
 			factor = 1
 		}
 	}
-	justice_man = {
+	crusader_for_justice = {
 		random = yes
 		weekly_convoys_war_support = 0.003
 		ai_will_do = {
 			factor = 1
 		}
 	}
-	newspaper_man = {
+	war_correspondent = {
 		random = yes
 		weekly_bombing_war_support = 0.003
 		ai_will_do = {
 			factor = 1
 		}
 	}
-	stateman = {
+	statesman = {
 		random = yes
 		drift_defence_factor = 0.15
 		ai_will_do = {
@@ -618,7 +604,7 @@ leader_traits = {
 		}
 	}
 	
-	RECONSTRUCTOR = {
+	empire_builder = {
 		random = yes
 		enemy_justify_war_goal_time = 0.15
 		enemy_declare_war_tension = 0.25
@@ -627,7 +613,7 @@ leader_traits = {
 		}
 	}
 	
-	land_taker = {
+	land_collector = {
 		random = yes
 		generate_wargoal_tension = -0.35
 		justify_war_goal_time = -0.15
@@ -636,8 +622,8 @@ leader_traits = {
 		}
 	}
 	
-	industryman = {
-		random = yes
+	major_industrialist = {
+		random = no
 		production_speed_industrial_complex_factor = 0.15
 		industry_air_damage_factor = -0.1
 		collectivism_drift = 0.02
@@ -648,8 +634,8 @@ leader_traits = {
 			factor = 1
 		}
 	}
-	industrymilitaryman = {
-		random = yes
+	defense_contractor = {
+		random = no
 		production_speed_arms_factory_factor = 0.15
 		industrial_capacity_factory = 0.1
 		collectivism_drift = 0.02
@@ -660,8 +646,8 @@ leader_traits = {
 			factor = 1
 		}
 	}
-	industrydockyardman = {
-		random = yes
+	shipping_magnate = {
+		random = no
 		production_speed_dockyard_factor = 0.15
 		industrial_capacity_dockyard = 0.1
 		collectivism_drift = 0.02
@@ -673,8 +659,8 @@ leader_traits = {
 		}
 	}
 	
-	newginius = {
-		random = yes
+	innovator = {
+		random = no
 		production_factory_efficiency_gain_factor = 0.1 
 		rationalism_drift = 0.02
 		rationalism_acceptance = 10
@@ -682,8 +668,8 @@ leader_traits = {
 			factor = 1
 		}
 	}
-	exploer = {
-		random = yes
+	field_explorer = {
+		random = no
 		local_resources_factor = 0.1
 		global_building_slots = 1
 		rationalism_drift = 0.02
@@ -692,8 +678,8 @@ leader_traits = {
 			factor = 1
 		}
 	}
-	economicman = {
-		random = yes
+	thrifty_collector = {
+		random = no
 		equipment_capture = 0.2
 		annihilation_drift = 0.02
 		annihilation_acceptance = 10
@@ -702,8 +688,8 @@ leader_traits = {
 		}
 	}
 	
-	line_change = {
-		random = yes
+	adaptable = {
+		random = no
 		line_change_production_efficiency_factor = 0.1 
 		annihilation_drift = 0.02
 		annihilation_acceptance = 10
@@ -712,8 +698,8 @@ leader_traits = {
 		}
 	}
 	
-	ICE_builder = {
-		random = yes
+	architect = {
+		random = no
 		production_speed_buildings_factor = 0.1
 		land_bunker_effectiveness_factor = 0.1
 		coastal_bunker_effectiveness_factor = 0.1
@@ -724,8 +710,8 @@ leader_traits = {
 		}
 	}
 	
-	NEUTRAL_hunter = {
-		random = yes
+	hunter = {
+		random = no
 		max_fuel_factor = 0.05
 		out_of_supply_factor = -0.1
 		annihilation_drift = 0.02
@@ -735,12 +721,12 @@ leader_traits = {
 		}
 	}
 	
-	FIRE_blacksmit = {
-		random = yes
+	blacksmith = {
+		random = no
 		equipment_bonus = {
 			infantry_equipment = {
 				instant = yes
-				build_cost_ic = -0.05
+				bbuild_cost_ic = -0.05
 				reliability = 0.03
 			}
 		}
@@ -751,8 +737,8 @@ leader_traits = {
 		}
 	}
 	
-	CANDY_candyman = {
-		random = yes
+	pastry_chef = {
+		random = no
 		monthly_population = 0.05
 		political_power_factor = 0.05
 		rationalism_drift = 0.02
@@ -762,8 +748,8 @@ leader_traits = {
 		}
 	}
 		
-	SLIME_farmer = {
-		random = yes
+	farmer = {
+		random = no
 		monthly_population = 0.15
 		stability_factor = 0.02
 		traditionalism_drift = 0.02
@@ -773,7 +759,7 @@ leader_traits = {
 		}
 	}
 	
-	crazy = {
+	madman = {
 		random = yes
 		stability_weekly = -0.001
 		improve_relations_maintain_cost_factor = 0.3
