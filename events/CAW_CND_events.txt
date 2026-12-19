@@ -53,12 +53,26 @@ country_event = { # The Porch at Dusk
 		ai_chance = {
 			base = 50
 		}
+		air_experience = 10
+    	add_tech_bonus = {
+        	name = fighter_bonus
+        	bonus = 0.5
+        	uses = 1
+        	category = light_fighter
+    	}
 	}
 	option = {
 		name = caw_cnd.3.b
 		ai_chance = {
 			base = 50
 		}
+		air_experience = 10
+    	add_tech_bonus = {
+        	name = heavy_fighter_bonus
+     		bonus = 0.50
+        	uses = 1
+        	category = heavy_air
+    	}
 	}
 }
 

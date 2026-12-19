@@ -84,19 +84,19 @@ focus_tree = {
 
 			reverse_add_opinion_modifier = {
             	target = VRT
-            	modifier = small_decrease
+            	modifier = CND_monitor_room_backlash
         	}
 			reverse_add_opinion_modifier = {
             	target = LEM
-            	modifier = small_decrease
+            	modifier = CND_monitor_room_backlash
         	}
 			reverse_add_opinion_modifier = {
             	target = SLM
-            	modifier = small_decrease
+            	modifier = CND_monitor_room_backlash
         	}
 			reverse_add_opinion_modifier = {
             	target = FIR
-            	modifier = small_decrease
+            	modifier = CND_monitor_room_backlash
         	}
 		}
 	}
@@ -121,7 +121,7 @@ focus_tree = {
 			remove_idea = CND_a_house_divided_iron
 			reverse_add_opinion_modifier = {
             	target = VRT
-            	modifier = medium_decrease
+            	modifier = CND_graveyard_shift_backlash
         	}
 		}
 	}
@@ -317,7 +317,7 @@ focus_tree = {
 		cost = 0
 
 		relative_position_id = CND_mama_knows_best
-		x = 5
+		x = 6
 		y = 0
 
 		available = {
@@ -643,6 +643,45 @@ focus_tree = {
 				category = cat_fortification
 			}
 			set_country_flag = CND_completed_no_more_secrets
+		}
+	}
+
+	focus = {
+		id = CND_grand_candy_coalition
+		icon = GFX_focus_wip_icon
+		cost = 5
+
+		relative_position_id = CND_the_pink_line
+		x = 3
+		y = 1
+
+		ai_will_do = {
+            factor = 10
+        }
+
+		prerequisite = { focus = CND_the_pink_line focus = CND_beyond_the_pink_wall }
+
+
+		completion_reward = { 
+			if = {
+                limit = {
+                    is_in_faction = no
+                }
+                create_faction_from_template = {
+                    template = faction_template_defensive_democratic
+                    name = CND_faction_candy_coalition
+                }
+            }
+            if = {
+                limit = {
+                    NUT = {
+                        exists = yes
+                        is_in_faction = no
+                        is_subject = no
+                    }
+                }
+                add_to_faction = NUT
+            }
 		}
 	}
 }
