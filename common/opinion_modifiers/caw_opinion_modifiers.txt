@@ -6,4 +6,8 @@ opinion_modifiers = {
     CND_monitor_room_backlash = {
         value = -25
     }
+
+    CND_graveyard_shift_backlash = {
+        value = -25
+    }
 }

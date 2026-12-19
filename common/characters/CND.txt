@@ -13,4 +13,77 @@ characters = {
             id = -1
         }
     }
+
+    CND_finn_mertens = {
+        name = CND_finn_mertens
+        portraits = {
+            army = {
+				large = "GFX_portrait_generic_leader"
+			}
+        }
+        corps_commander = {
+            traits = { trait_reckless infantry_officer  }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 5
+			planning_skill = 3
+			logistics_skill = 3
+		}
+    }
+
+    CND_marceline = {
+        name = CND_marceline
+        portraits = {
+            civilian = {
+			    army = {
+				    small="GFX_idea_generic_army_europe_2"
+			    }
+		    }
+        }
+        advisor = {
+		    slot = air_chief 
+		    idea_token = CND_air_chief_marceline
+		    cost = 100
+		    traits = { air_chief_night_operations_2 }
+
+            available = {
+                has_completed_focus = CND_favor_for_bonnie
+            }
+
+            ai_will_do = {
+				factor = 1.0
+			}
+	    }
+        advisor = {
+		    slot = high_command
+            ledger = air
+		    idea_token = CND_high_command_marceline
+		    cost = 100
+		    traits = { air_close_air_support_2}
+
+            available = {
+                has_completed_focus = CND_favor_for_bonnie
+            }
+
+            ai_will_do = {
+				factor = 1.0
+			}
+	    }
+    }
+
+    CND_rattleballs = {
+        name = CND_rattleballs
+        portraits = {
+            army = {
+				large = "GFX_portrait_generic_leader"
+			}
+        }
+        corps_commander = {
+			skill = 4
+			attack_skill = 5
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+    }
 }
