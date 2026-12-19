@@ -22,3 +22,9 @@ inside_policy = {
 }
 GENERIC_peaseful_policy = {
 }
+GENERIC_expansionare_category = {
+	GENERIC_expansionare_decision = {
+	}
+}
+GENERIC_propaganda = {
+}

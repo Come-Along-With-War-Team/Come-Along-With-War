@@ -12,6 +12,8 @@
  GENERIC_federalism2_desc: ""
  GENERIC_unite_territory2: "Унитарное государство"
  GENERIC_unite_territory2_desc: ""
- ####
+ GENERIC_religion_tt: "\nПозволяет в кратчайшие сроки начинать священные войны против тех стран, которые вторгунтся на территорию верующих, даже если они сами принадлежат к той же вере"
+ #
  GENERIC_rationalism_group: "Свет науки"
  GENERIC_rationalism_group_desc: "Научная группа, основанная ботанами, чтобы ботанить вместе."
+ 

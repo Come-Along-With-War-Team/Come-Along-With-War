@@ -1,0 +1,9 @@
+﻿l_russian:
+ thirty_popularity_tt: "§Y[THIS.GetRulingIdeology]§! поддерживает хотя бы §Y35%§! населения"
+ thirty_popularity_tt_NOT: "§Y[THIS.GetRulingIdeology]§! поддерживает менее §Y35%§! населения"
+ popularity_50_tt: "§Y[THIS.GetRulingIdeology]§! поддерживает хотя бы §Y50%§! населения"
+ popularity_50_tt_NOT: "§Y[THIS.GetRulingIdeology]§! поддерживает менее §Y50%§! населения"
+ popularity_25_tt: "§Y[THIS.GetRulingIdeology]§! поддерживает хотя бы §Y25%§! населения"
+ popularity_25_tt_NOT: "§Y[THIS.GetRulingIdeology]§! поддерживает менее §Y25%§! населения"
+ opposition_winning_tt: "Поддержка оппозиции выше §Y50%§!"
+ opposition_winning_tt_NOT: "Поддержка оппозиции ниже §Y50%§!"

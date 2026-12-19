@@ -15,3 +15,18 @@ GENERIC_peaseful_policy = {
 	priority = 75
 	visible = { has_completed_focus = GENERIC_peaseful_policy }
 }
+GENERIC_expansionare_category = {
+	icon = SOV_propaganda
+	priority = 85
+	visible = { has_completed_focus = GENERIC_expansionare }
+}
+GENERIC_propaganda = {
+	icon = generic_propaganda
+	priority = 70
+	allowed = {
+		NOT = { has_dlc = "La Resistance" }
+	}
+	visible = { 
+	has_completed_focus = GENERIC_propaganda 
+	}
+}

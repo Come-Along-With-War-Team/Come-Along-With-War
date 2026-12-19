@@ -898,6 +898,14 @@ focus_tree = {
 		}
 		x = 8
 		y = 6
+		completion_reward = {
+			add_popularity = {
+				ideology = annihilation
+				popularity = 0.06
+			}
+			add_ideas = closed_economy
+			add_ideas = GENERIC_all_economy_in_our_hands
+		}
 
 	}
 	focus = {
@@ -912,6 +920,14 @@ focus_tree = {
 		}
 		x = 10
 		y = 6
+		completion_reward = {
+			add_popularity = {
+				ideology = annihilation
+				popularity = 0.12
+			}
+			add_ideas = free_trade
+			add_ideas = GENERIC_free_economy
+		}
 
 	}
 	focus = {
@@ -930,6 +946,13 @@ focus_tree = {
 		}
 		x = 13
 		y = 6
+		completion_reward = {
+			add_popularity = {
+				ideology = traditionalism
+				popularity = 0.1
+			}
+			add_ideas = GENERIC_cult_of_family
+		}
 
 	}
 	focus = {
@@ -948,6 +971,13 @@ focus_tree = {
 		}
 		x = 12
 		y = 7
+		completion_reward = {
+			add_popularity = {
+				ideology = traditionalism
+				popularity = 0.1
+			}
+			add_ideas = GENERIC_our_history
+		}
 
 	}
 	focus = {
@@ -966,6 +996,14 @@ focus_tree = {
 		}
 		x = 14
 		y = 7
+		completion_reward = {
+			add_popularity = {
+				ideology = traditionalism
+				popularity = 0.25
+			}
+			add_country_leader_trait = GENERIC_monarch
+			custom_effect_tooltip = GENERIC_one_leader_tt
+		}
 
 	}
 	focus = {
@@ -984,6 +1022,13 @@ focus_tree = {
 		}
 		x = 14
 		y = 8
+		completion_reward = {
+			add_popularity = {
+				ideology = traditionalism
+				popularity = 0.25
+			}
+			add_ideas = GENERIC_religion
+		}
 
 	}
 	focus = {
@@ -998,6 +1043,10 @@ focus_tree = {
 		}
 		x = 16
 		y = 1
+		completion_reward = {
+			add_ideas = GENERIC_expansionare
+			unlock_decision_tooltip = GENERIC_expansionare_decision
+		}
 
 	}
 	focus = { 
@@ -1010,6 +1059,52 @@ focus_tree = {
 		}
 		x = 15
 		y = 2
+		completion_reward = {
+			if = {
+				limit = {
+					has_dlc = "La Resistance"
+					has_intelligence_agency = no
+				}
+				create_intelligence_agency = yes
+				upgrade_intelligence_agency = upgrade_blueprint_stealing
+				upgrade_intelligence_agency = upgrade_portable_radios
+				upgrade_intelligence_agency = upgrade_invisible_ink
+				upgrade_intelligence_agency = upgrade_plastic_explosives
+			}
+			else_if = {
+				limit = {
+					has_dlc = "La Resistance"
+					has_intelligence_agency = yes
+					NOT = {
+						has_done_agency_upgrade = upgrade_blueprint_stealing
+						has_done_agency_upgrade = upgrade_portable_radios
+						has_done_agency_upgrade = upgrade_invisible_ink
+						has_done_agency_upgrade = upgrade_plastic_explosives
+						has_done_agency_upgrade = upgrade_suicide_pills
+					}
+				}
+				upgrade_intelligence_agency = upgrade_blueprint_stealing
+				upgrade_intelligence_agency = upgrade_portable_radios
+				upgrade_intelligence_agency = upgrade_invisible_ink
+				upgrade_intelligence_agency = upgrade_plastic_explosives
+				upgrade_intelligence_agency = upgrade_suicide_pills
+			}
+			else_if = {
+				limit = {
+					has_dlc = "La Resistance"
+					has_intelligence_agency = yes
+					has_done_agency_upgrade = upgrade_blueprint_stealing
+					has_done_agency_upgrade = upgrade_portable_radios
+					has_done_agency_upgrade = upgrade_invisible_ink
+					has_done_agency_upgrade = upgrade_plastic_explosives
+					has_done_agency_upgrade = upgrade_suicide_pills
+				}
+				add_political_power = 400
+			}
+			else = {
+				unlock_decision_category_tooltip = GENERIC_propaganda
+			}
+		}
 
 	}
 	focus = {

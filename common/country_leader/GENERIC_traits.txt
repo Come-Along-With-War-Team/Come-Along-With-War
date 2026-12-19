@@ -50,6 +50,13 @@ leader_traits = {
 		traditionalism_acceptance = 30
 		supremacist_acceptance = 30
 	}
+	GENERIC_monarch = {
+		random = no
+		stability_factor = 0.15
+		political_power_factor = 0.15
+		army_breakthrough_against_minor_factor = 0.2
+		max_planning_factor = 0.2
+	}
 	traditionalist = {
 		random = no
 		sprite = 13

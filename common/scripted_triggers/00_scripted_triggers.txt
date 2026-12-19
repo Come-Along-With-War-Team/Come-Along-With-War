@@ -21,6 +21,120 @@ can_ROOT_get_wargoal_on_THIS = {
 
 #Country scope
 
+opposition_winning = {
+	custom_trigger_tooltip = {
+		tooltip = opposition_winning_tt
+		OR = {
+			AND = {
+				NOT = { has_government = annihilation }
+				annihilation > 0.5
+			}
+			AND = {
+				NOT = { has_government = collectivism }
+				collectivism > 0.5
+			}
+			AND = {
+				NOT = { has_government = rationalism }
+				rationalism > 0.5
+			}
+			AND = {
+				NOT = { has_government = traditionalism }
+				traditionalism > 0.5
+			}
+			AND = {
+				NOT = { has_government = supremacist }
+				supremacist > 0.5
+			}
+		}
+	}
+}
+thirty_popularity = {
+	custom_trigger_tooltip = {
+		tooltip = thirty_popularity_tt
+		hidden_trigger = {
+			OR = {
+				AND = {
+					has_government = traditionalism
+					traditionalism > 0.34
+				}
+				AND = {
+					has_government = rationalism
+					rationalism > 0.34
+				}
+				AND = {
+					has_government = supremacist
+					supremacist > 0.34
+				}
+				AND = {
+					has_government = collectivism
+					collectivism > 0.34
+				}
+				AND = {
+					has_government = annihilation
+					annihilation > 0.34
+				}
+			}
+		}
+	}
+}
+popularity_50 = {
+	custom_trigger_tooltip = {
+		tooltip = popularity_50_tt
+		hidden_trigger = {
+			OR = {
+				AND = {
+					has_government = traditionalism
+					traditionalism > 0.49
+				}
+				AND = {
+					has_government = rationalism
+					rationalism > 0.49
+				}
+				AND = {
+					has_government = supremacist
+					supremacist > 0.49
+				}
+				AND = {
+					has_government = collectivism
+					collectivism > 0.49
+				}
+				AND = {
+					has_government = annihilation
+					annihilation > 0.49
+				}
+			}
+		}
+	}
+}
+popularity_25 = {
+	custom_trigger_tooltip = {
+		tooltip = popularity_25_tt
+		hidden_trigger = {
+			OR = {
+				AND = {
+					has_government = traditionalism
+					traditionalism > 0.24
+				}
+				AND = {
+					has_government = rationalism
+					rationalism > 0.24
+				}
+				AND = {
+					has_government = supremacist
+					supremacist > 0.24
+				}
+				AND = {
+					has_government = collectivism
+					collectivism > 0.24
+				}
+				AND = {
+					has_government = annihilation
+					annihilation > 0.24
+				}
+			}
+		}
+	}
+}
 
 is_border_conflict_defender_vs_FROM = {
 	has_variable = ROOT.defender_state_vs_@FROM
@@ -600,7 +714,7 @@ FROM_is_stronger = {
 	}
 }
 
-FROM_is_twice_as_strong = {
+FROM_is_twcollectivism_as_strong = {
 	strength_ratio = {
 		tag = FROM 
 		ratio < 0.5
@@ -614,7 +728,7 @@ FROM_is_weaker = {
 	}
 }
 
-FROM_is_twice_as_weak = {
+FROM_is_twcollectivism_as_weak = {
 	strength_ratio = {
 		tag = FROM 
 		ratio > 2
@@ -677,7 +791,7 @@ check_allow_alternate_political_events = {
 
 ### Countries that a designer has written a deliberate wholesale puppet plan for in common/peace_conference/ai_peace.
 ### dont_even_try_to_puppet_large_states exists to stop the AI fragmenting a big loser by accident, but its
-### num_owned_states > 30 test also fires on the countries whose authored plan is precisely to puppet them whole,
+### num_owned_states > 30 test also supremacists on the countries whose authored plan is precisely to puppet them whole,
 ### which silently cancels that plan. Exempt those, and the rule keeps working for the incidental cases.
 ### Scoped in the loser, ROOT is the winner doing the bidding. Paired where only one winner has a plan, so the
 ### -200 still protects the loser from every other winner carving a second puppet out of it.
