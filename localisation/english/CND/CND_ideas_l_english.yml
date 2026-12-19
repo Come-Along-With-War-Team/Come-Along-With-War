@@ -5,11 +5,35 @@
  CND_the_monitor_room:0 "The Monitor Room"
  CND_the_monitor_room_desc:0 "Despite the loud protests from Flame Princess, thousands of hidden cameras are still wired into every citizen's household, feeding straight to a locked basement under the castle. Most of the screens are supposed to be turned off, but the Princess still keeps a quiet eye on everyone... just in case."
 
+ CND_the_monitor_room_2:0 "The Improved Room"
+
  CND_thin_yellow_line:0 "The Thin Yellow Line"
  CND_thin_yellow_line_desc:0 "For centuries, the towering Gumball Guardians have protected the Candy Kingdom, providing its only "serious" manpower. However, with Gumbald's industrial army building up in the north, the kingdom faces a new found threat. The Banana Guards are loyal, but they are completely unprepared for a real war. Giving them rifles won't solve the problem overnight. The entire guard corps needs to be disciplined before they can face a real army."
 
+ CND_rationed_festivals:0 "Rationed Festivals"
+ CND_rationed_festivals_desc:0 "The parades still run on weekends just so nobody panics, though the cakes are half their old size. Most of the mills have been stripped down and retooled to stamp out rifle receivers and shell casings instead."
+
+ CND_municipal_charters:0 "Municipal Charters"
+ CND_municipal_charters_desc:0 "Town councils across the kingdom now collect their own taxes, repair their own roads, and vote on local factory quotas. Without castle clerks micromanaging every bakery and workshop, civilian output has climbed on its own."
+
+ CND_loyal_volunteers:0 "Loyal Volunteers"
+ CND_loyal_volunteers_desc:0 "Word of Gumbald's buildup has sent clerks, bakers, and farmhands lining up outside the recruiting halls. They lack formal training and still need proper officers, though they know what they are defending."
+
+ CND_free_state_guards:0 "Free State Guards"
+ CND_free_state_guards_desc:0 "The citizen militias have settled into a disciplined defensive force built around local garrisons and rapid reinforcement. Every town along the border knows its fallback line and refuses to give up ground cheaply."
+
+ CND_dirt_beer_drills:0 "Dirt Beer Guy’s Drills"
+ CND_dirt_beer_drills_desc:0 "Dirt Beer Guy dragged the Banana Guards out of the courtyard and into the mud before sunrise. Half the recruits still drop their rifle when a whistle blows, yet for the first time in centuries they can march in a straight line and hold a trench."
+
+ CND_gumball_shock_troops:0 "Gumball Shock Troops"
+ CND_gumball_shock_troops_desc:0 "Under Rattleballs' training, the old police automatons have been rebuilt as heavy assault squads. They move faster than any Banana Guard and hit hard enough to crack Gumbaldian armor before the line can buckle."
+
  CND_a_house_divided:0 "A House Divided"
  CND_a_house_divided_desc:0 "The Candy People aren't as unquestioning as they used to be. Between labor unions grumbling in the Candy factories, lingering royalist con-men, and Gumbaldian spies slipping through the castle walls, the Crown's grip on the kingdom is starting to slip."
+
+ CND_a_house_divided_iron:0 "A House Divided"
+
+ CND_a_house_divided_reform:0 "A House Divided"
 
  CND_sugar_and_circuses:0 "Sugar and Circuses"
  CND_sugar_and_circuses_desc:0 "Because Candy People explode when they get too scared, Princess Bubblegum had to keep the public calm with non-stop street festivals, and entertainment. It keeps everyone smiling, but it ties up huge amounts of sugar and factory space that should've gone to making weapons."

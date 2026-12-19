@@ -1,0 +1,687 @@
+﻿search_filter_prios = {
+	FOCUS_FILTER_POLITICAL = 1010
+	FOCUS_FILTER_RESEARCH = 522
+	FOCUS_FILTER_INDUSTRY = 509
+	FOCUS_FILTER_ARMY_XP = 103
+	FOCUS_FILTER_NAVY_XP = 102
+	FOCUS_FILTER_AIR_XP = 101
+}
+
+focus_tree = {
+	id = candy_focus
+
+	country = {
+		base = 0
+		modifier = {
+			add = 10
+			tag = CND
+		}
+	}
+
+	default = no
+	reset_on_civilwar = no
+
+	initial_show_position = {
+		focus = CND_mama_knows_best
+	}
+
+	focus = {
+		id = CND_mama_knows_best
+		icon = GFX_focus_wip_icon
+		cost = 0
+
+		x = 10
+		y = 0
+
+		available = {
+			always = no
+		}
+
+		mutually_exclusive = { focus = CND_no_more_secrets }
+
+		completion_reward = { 
+			add_political_power = 50
+			add_popularity = {
+				ideology = rationalism
+				popularity = 0.1
+			}
+			swap_ideas = {
+				remove_idea = CND_a_house_divided
+				add_idea = CND_a_house_divided_iron
+			}
+		}
+	}
+
+	focus = {
+		id = CND_the_cooler_monitor_room
+		icon = GFX_focus_wip_icon
+		cost = 5
+
+		relative_position_id = CND_mama_knows_best
+		x = 0
+		y = 1
+
+		prerequisite = { focus = CND_mama_knows_best }
+
+		completion_reward = { 
+			if = {
+				limit = {
+					has_dlc = "La Resistance"
+				}
+				create_intelligence_agency = yes
+				swap_ideas = {
+					remove_idea = CND_the_monitor_room
+					add_idea = CND_the_monitor_room_2
+				}
+			}
+			else = {
+				decryption = 1
+				swap_ideas = {
+					remove_idea = CND_the_monitor_room
+					add_idea = CND_the_monitor_room_2_no_DLC
+				}
+			}
+
+			reverse_add_opinion_modifier = {
+            	target = VRT
+            	modifier = CND_monitor_room_backlash
+        	}
+			reverse_add_opinion_modifier = {
+            	target = LEM
+            	modifier = CND_monitor_room_backlash
+        	}
+			reverse_add_opinion_modifier = {
+            	target = SLM
+            	modifier = CND_monitor_room_backlash
+        	}
+			reverse_add_opinion_modifier = {
+            	target = FIR
+            	modifier = CND_monitor_room_backlash
+        	}
+		}
+	}
+
+	focus = {
+		id = CND_silence_the_graveyard_shift
+		icon = GFX_focus_wip_icon
+		cost = 5
+
+		relative_position_id = CND_the_cooler_monitor_room
+		x = 0
+		y = 1
+
+		ai_will_do = {
+            factor = 10
+        }
+
+		prerequisite = { focus = CND_the_cooler_monitor_room }
+
+		completion_reward = { 
+			add_stability = 0.1
+			remove_idea = CND_a_house_divided_iron
+			reverse_add_opinion_modifier = {
+            	target = VRT
+            	modifier = CND_graveyard_shift_backlash
+        	}
+		}
+	}
+
+	focus = {
+		id = CND_o_captain_my_captain
+		icon = GFX_focus_wip_icon
+		cost = 5
+
+		relative_position_id = CND_silence_the_graveyard_shift
+		x = -1
+		y = 1
+
+		ai_will_do = {
+            factor = 10
+        }
+
+		prerequisite = { focus = CND_silence_the_graveyard_shift }
+
+		completion_reward = { 
+			army_experience = 15
+			swap_ideas = {
+				remove_idea = CND_thin_yellow_line
+				add_idea = CND_dirt_beer_drills
+			}
+		}
+	}
+
+	focus = {
+		id = CND_reactivate_the_gumball_guards
+		icon = GFX_focus_wip_icon
+		cost = 5
+
+		relative_position_id = CND_o_captain_my_captain
+		x = 0
+		y = 1
+
+		ai_will_do = {
+            factor = 10
+        }
+
+		prerequisite = { focus = CND_o_captain_my_captain }
+
+		completion_reward = { 
+			army_experience = 25
+			recruit_character = CND_rattleballs
+			swap_ideas = {
+				remove_idea = CND_dirt_beer_drills
+				add_idea = CND_gumball_shock_troops
+			}
+			#TODO add special support company “Gumball Guards”
+		}
+	}
+
+	focus = {
+		id = CND_royal_confectionary_armory
+		icon = GFX_focus_wip_icon
+		cost = 5
+
+		relative_position_id = CND_silence_the_graveyard_shift
+		x = 1
+		y = 1
+
+		ai_will_do = {
+            factor = 10
+        }
+
+		prerequisite = { focus = CND_silence_the_graveyard_shift }
+
+		completion_reward = { 
+			add_equipment = {
+        		type = infantry_equipment_1
+        		amount = 2000
+       			producer = CND
+    		}
+			swap_ideas = {
+				remove_idea = CND_sugar_and_circuses
+				add_idea = CND_rationed_festivals
+			}
+		}
+	}
+
+	focus = {
+		id = CND_ball_blam_ordinance
+		icon = GFX_focus_wip_icon
+		cost = 5
+
+		relative_position_id = CND_royal_confectionary_armory
+		x = 0
+		y = 1
+
+		ai_will_do = {
+            factor = 10
+        }
+
+		prerequisite = { focus = CND_royal_confectionary_armory }
+
+		completion_reward = { 
+			 capital_scope = {
+                add_extra_state_shared_building_slots = 2
+                add_building_construction = {
+                    type = arms_factory
+                    level = 2
+                    instant_build = yes
+                }
+           	 }
+			 add_tech_bonus = {
+				name = at_bonus
+				bonus = 1
+				uses = 1
+				category = cat_anti_tank
+			}
+			add_equipment = {
+        		type = anti_tank_equipment
+        		amount = 300
+       			producer = CND
+    		}
+			#TODO add MIO funds for Ball Blam Works
+		}
+	}
+
+	focus = {
+		id = CND_the_pink_line
+		icon = GFX_focus_wip_icon
+		cost = 5
+
+		relative_position_id = CND_ball_blam_ordinance
+		x = -1
+		y = 1
+
+		ai_will_do = {
+            factor = 10
+        }
+
+		available = {
+			has_country_flag = CND_party_crashed
+		}
+
+		prerequisite = { focus = CND_ball_blam_ordinance }
+		prerequisite = { focus = CND_reactivate_the_gumball_guards }
+
+		completion_reward = { 
+			army_experience = 10
+			439 = {
+				if = {
+					limit = {
+						is_controlled_by = ROOT
+					}
+					add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+					}
+				}
+			}
+			535 = {
+				if = {
+					limit = {
+						is_controlled_by = ROOT
+					}
+					add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+					}
+				}
+			}
+
+			build_railway = {
+				level = 3
+				build_only_on_allied = yes
+				fallback = yes
+				start_province = 875
+				target_province = 6391
+			}
+
+			if = {
+                limit = {
+                        has_idea = partial_economic_mobilisation
+                }
+                add_political_power = 100
+            }
+            else = {
+                add_ideas = partial_economic_mobilisation
+            }
+			set_country_flag = CND_completed_mama_knows_best
+		}
+	}
+
+	focus = {
+		id = CND_no_more_secrets
+		icon = GFX_focus_wip_icon
+		cost = 0
+
+		relative_position_id = CND_mama_knows_best
+		x = 6
+		y = 0
+
+		available = {
+			always = no
+		}
+
+		mutually_exclusive = { focus = CND_mama_knows_best }
+
+		completion_reward = { 
+			add_stability = 0.05
+			add_popularity = {
+				ideology = traditionalism
+				popularity = 0.1
+			}
+			add_popularity = {
+				ideology = collectivism
+				popularity = 0.1
+			}
+			swap_ideas = {
+				remove_idea = CND_a_house_divided
+				add_idea = CND_a_house_divided_reform
+			}
+			remove_idea = CND_the_monitor_room
+		}
+	}
+
+	focus = {
+		id = CND_open_the_dungeon
+		icon = GFX_focus_wip_icon
+		cost = 5
+
+		relative_position_id = CND_no_more_secrets
+		x = 0
+		y = 1
+
+		ai_will_do = {
+            factor = 10
+        }
+
+		prerequisite = { focus = CND_no_more_secrets }
+
+		completion_reward = { 
+			add_stability = 0.1
+			add_political_power = 50
+			remove_idea = CND_a_house_divided_reform
+		}
+	}
+
+	focus = {
+		id = CND_royal_knight_errant
+		icon = GFX_focus_wip_icon
+		cost = 5
+
+		relative_position_id = CND_open_the_dungeon
+		x = -2
+		y = 1
+
+		ai_will_do = {
+            factor = 10
+        }
+
+		prerequisite = { focus = CND_open_the_dungeon }
+
+		completion_reward = { 
+			army_experience = 25
+			CND_finn_mertens = {
+				promote_leader = yes
+			}
+			swap_ideas = {
+				remove_idea = CND_thin_yellow_line
+				add_idea = CND_loyal_volunteers
+			}
+		}
+	}
+
+	focus = {
+		id = CND_sugar_carta
+		icon = GFX_focus_wip_icon
+		cost = 5
+
+		relative_position_id = CND_open_the_dungeon
+		x = 0
+		y = 1
+
+		ai_will_do = {
+            factor = 10
+        }
+
+		prerequisite = { focus = CND_open_the_dungeon }
+
+		completion_reward = { 
+			add_political_power = 50
+			swap_ideas = {
+				remove_idea = CND_sugar_and_circuses
+				add_idea = CND_municipal_charters
+			}
+			random_owned_controlled_state = {
+                limit = {
+                    is_core_of = CND
+                }
+                add_extra_state_shared_building_slots = 2
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 2
+                    instant_build = yes
+                }
+            }
+			random_owned_controlled_state = {
+                limit = {
+                    is_core_of = CND
+                }
+                add_extra_state_shared_building_slots = 2
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 2
+                    instant_build = yes
+                }
+            }
+		}
+	}
+
+	focus = {
+		id = CND_favor_for_bonnie
+		icon = GFX_focus_wip_icon
+		cost = 5
+
+		relative_position_id = CND_open_the_dungeon
+		x = 2
+		y = 1
+
+		ai_will_do = {
+            factor = 10
+        }
+
+		prerequisite = { focus = CND_open_the_dungeon }
+
+		completion_reward = { 
+			add_war_support = 0.1
+			country_event = {
+        		id = caw_cnd.3
+    		}
+		}
+	}
+
+	focus = {
+		id = CND_guards_of_the_free_realm
+		icon = GFX_focus_wip_icon
+		cost = 5
+
+		relative_position_id = CND_sugar_carta
+		x = 0
+		y = 1
+
+		ai_will_do = {
+            factor = 10
+        }
+
+		prerequisite = { focus = CND_royal_knight_errant }
+		prerequisite = { focus = CND_sugar_carta }
+		prerequisite = { focus = CND_favor_for_bonnie }
+
+
+		completion_reward = { 
+			army_experience = 15
+			swap_ideas = {
+				remove_idea = CND_loyal_volunteers
+				add_idea = CND_free_state_guards
+			}
+		}
+	}
+
+	focus = {
+		id = CND_call_of_the_commons
+		icon = GFX_focus_wip_icon
+		cost = 5
+
+		relative_position_id = CND_guards_of_the_free_realm
+		x = 0
+		y = 1
+
+		ai_will_do = {
+            factor = 10
+        }
+
+		prerequisite = { focus = CND_guards_of_the_free_realm }
+
+		completion_reward = { 
+			if = {
+                limit = {
+                    OR = {
+                        has_idea = limited_conscription
+                        has_idea = extensive_conscription
+                    }
+                }
+                add_manpower = 15000
+            }
+            else = {
+                add_ideas = limited_conscription
+            }
+
+			if = {
+                limit = {
+                    NOT = {
+                        has_template = "Candy Militia"
+                    }
+                }
+                division_template = {
+                    name = "Candy Militia"
+                    regiments = {
+                        militia = {
+                            x = 0
+                            y = 0
+                        }
+                        militia = {
+                            x = 0
+                            y = 1
+                        }
+                        militia = {
+                            x = 0
+                            y = 2
+                        }
+                        militia = {
+                            x = 1
+                            y = 0
+                        }
+                        militia = {
+                            x = 1
+                            y = 1
+                        }
+                        militia = {
+                            x = 1
+                            y = 2
+                        }
+						militia = {
+                            x = 2
+                            y = 0
+                        }
+						militia = {
+                            x = 2
+                            y = 1
+                        }
+						militia = {
+                            x = 2
+                            y = 2
+                        }
+                    }
+                }
+            }
+            capital_scope = {
+                create_unit = {
+                    division = "name = \"Candy Militia\" division_template = \"Candy Militia\" start_experience_factor = 0.75"
+                    owner = ROOT
+                }
+				create_unit = {
+                    division = "name = \"Candy Militia\" division_template = \"Candy Militia\" start_experience_factor = 0.75"
+                    owner = ROOT
+                }
+				create_unit = {
+                    division = "name = \"Candy Militia\" division_template = \"Candy Militia\" start_experience_factor = 0.75"
+                    owner = ROOT
+                }
+            }
+		}
+	}
+
+	focus = {
+		id = CND_beyond_the_pink_wall
+		icon = GFX_focus_wip_icon
+		cost = 5
+
+		relative_position_id = CND_call_of_the_commons
+		x = 0
+		y = 1
+
+		ai_will_do = {
+            factor = 10
+        }
+
+		available = {
+			has_country_flag = CND_party_crashed
+		}
+
+		prerequisite = { focus = CND_call_of_the_commons }
+
+		completion_reward = { 
+			army_experience = 10
+			439 = {
+				if = {
+					limit = {
+						is_controlled_by = ROOT
+					}
+					add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+					}
+				}
+			}
+			535 = {
+				if = {
+					limit = {
+						is_controlled_by = ROOT
+					}
+					add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+					}
+				}
+			}
+			#TODO add forts once we have a finalized version of map provinces 
+
+			add_tech_bonus = {
+				name = engineering_bonus
+				bonus = 0.75
+				uses = 1
+				category = engineers_tech
+			}
+			add_tech_bonus = {
+				name = engineering_bonus
+				bonus = 0.75
+				uses = 1
+				category = cat_fortification
+			}
+			set_country_flag = CND_completed_no_more_secrets
+		}
+	}
+
+	focus = {
+		id = CND_grand_candy_coalition
+		icon = GFX_focus_wip_icon
+		cost = 5
+
+		relative_position_id = CND_the_pink_line
+		x = 3
+		y = 1
+
+		ai_will_do = {
+            factor = 10
+        }
+
+		prerequisite = { focus = CND_the_pink_line focus = CND_beyond_the_pink_wall }
+
+
+		completion_reward = { 
+			if = {
+                limit = {
+                    is_in_faction = no
+                }
+                create_faction_from_template = {
+                    template = faction_template_defensive_democratic
+                    name = CND_faction_candy_coalition
+                }
+            }
+            if = {
+                limit = {
+                    NUT = {
+                        exists = yes
+                        is_in_faction = no
+                        is_subject = no
+                    }
+                }
+                add_to_faction = NUT
+            }
+		}
+	}
+}

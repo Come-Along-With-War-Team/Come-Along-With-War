@@ -485,8 +485,9 @@ focus_tree = {
             army_experience = 15
             CND = {
                 set_country_flag = CND_green_knight_event
-                # shortcut: replace with country_event = { id = caw_cnd.4 } once events/CAW_CND_events.txt exists
-
+                country_event = {
+                        id = caw_cnd.4
+                }
             }
         }
     }
