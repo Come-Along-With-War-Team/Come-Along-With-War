@@ -5,7 +5,9 @@ ideas = {
             allowed = {
                 always = no
             }
-            removal_cost = -1
+            allowed_civil_war = {
+                tag = GMB
+            }
             modifier = {
                 political_power_gain = -0.15
                 stability_factor = -0.05
@@ -18,7 +20,9 @@ ideas = {
             allowed = {
                 always = no
             }
-            removal_cost = -1
+            allowed_civil_war = {
+                tag = GMB
+            }
             modifier = {
                 production_speed_arms_factory_factor = 0.15
                 industrial_capacity_factory = 0.10
@@ -33,7 +37,9 @@ ideas = {
             allowed = {
                 always = no
             }
-            removal_cost = -1
+            allowed_civil_war = {
+                tag = GMB
+            }
             modifier = {
                 trade_opinion_factor = -0.50
                 opinion_gain_monthly_factor = -0.35
@@ -48,7 +54,9 @@ ideas = {
             allowed = {
                 always = no
             }
-            removal_cost = -1
+            allowed_civil_war = {
+                tag = GMB
+            }
             modifier = {
                 war_support_factor = 0.15
                 justify_war_goal_time = -0.25
@@ -62,7 +70,9 @@ ideas = {
             allowed = {
                 always = no
             }
-            removal_cost = -1
+            allowed_civil_war = {
+                tag = GMB
+            }
             modifier = {
                 production_speed_industrial_complex_factor = 0.15
                 production_speed_arms_factory_factor = 0.10
@@ -77,7 +87,9 @@ ideas = {
             allowed = {
                 always = no
             }
-            removal_cost = -1
+            allowed_civil_war = {
+                tag = GMB
+            }
             modifier = {
                 trade_opinion_factor = -0.50
                 opinion_gain_monthly_factor = -0.35
@@ -93,7 +105,9 @@ ideas = {
             allowed = {
                 always = no
             }
-            removal_cost = -1
+            allowed_civil_war = {
+                tag = GMB
+            }
             modifier = {
                 production_speed_arms_factory_factor = 0.25
                 industrial_capacity_factory = 0.20
@@ -108,7 +122,9 @@ ideas = {
             allowed = {
                 always = no
             }
-            removal_cost = -1
+            allowed_civil_war = {
+                tag = GMB
+            }
             modifier = {
                 army_speed_factor = 0.10
                 supply_consumption_factor = -0.15

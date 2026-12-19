@@ -1,0 +1,24 @@
+test = {
+	test_decision = { #Write anything you like here, and you can erase it later.
+		priority = 100
+		visible = { #If you need to check whether your complex conditions are met.
+		}
+		available = {
+			
+		}
+		complete_effect = { #If you need to check whether your complex effects are working. Or if you just need to change the situation in the country with a snap of your fingers.
+			kill_country_leader = yes
+		}
+		remove_effect = {
+		}
+		modifier = {
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
+}
+inside_policy = {
+}
+GENERIC_peaseful_policy = {
+}

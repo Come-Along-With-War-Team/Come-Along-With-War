@@ -1,0 +1,8 @@
+﻿l_english:
+ test: "Debug Category"
+ test_desc: "This decision category only appears when launched with §Y-debug§!. Use it to test triggers or effects directly without playing through a country's full setup.\nWait one in-game day for the decision to refresh.\n\nIt is defined §Yat the top of GENERIC_decisions.txt§!."
+ test_decision: "Test Decision"
+ test_decision_desc: ""
+ #######
+ inside_policy: "Internal Policy"
+ inside_policy_desc: "Placeholder description so the category picture renders in-game."

@@ -1,0 +1,6 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_report_event_generic_photo"
+		texturefile = "gfx/event_pictures/report_event_generic_photo.dds"
+	}
+}

@@ -1,0 +1,14 @@
+technology_sharing_group = {
+
+	id = GENERIC_rationalism_group
+	name = GENERIC_rationalism_group
+	desc = GENERIC_rationalism_group_desc
+	picture = GFX_commonwealth_research
+    
+	research_sharing_per_country_bonus = 0.1
+
+    available = {
+       
+    }
+
+}

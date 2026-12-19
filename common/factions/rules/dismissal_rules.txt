@@ -1,0 +1,112 @@
+
+ ##   ##  ### ###  ##  #  #  ## 
+#  # #  #  #   #  #  # ## # #   
+#### #     #   #  #  # # ##  #  
+#  # #  #  #   #  #  # #  #   # 
+#  #  ##   #  ###  ##  #  # ##  
+
+
+dismissal_rule_world_tension = {
+	type = dismissal_rules
+	ai_will_do = {
+		base = 0
+		modifier = {  
+			add = 1
+			has_government = rationalism
+			is_faction_leader = yes 
+		}
+	}
+	dismiss_member_trigger = {
+		has_added_tension_amount > 0.1
+	}
+}
+
+dismissal_rule_offensive_war = {
+	type = dismissal_rules
+	ai_will_do = {
+		base = 0
+		modifier = {  
+			add = 1
+			has_government = traditionalism
+			is_faction_leader = yes 
+		}
+	}
+	dismiss_member_trigger = {
+		has_offensive_war_without_friend = FROM
+	}
+	ai_will_do = {
+		base = 0
+	}
+}
+
+
+### ###  ###  ##  #    ##   ##  #   # 
+ #  #  # #   #  # #   #  # #     # #  
+ #  #  # ##  #  # #   #  # # ##   #   
+ #  #  # #   #  # #   #  # #  #   #   
+### ###  ###  ##  ###  ##   ##    #   
+
+
+dismissal_rule_ideology_not_democratic = {
+	type = dismissal_rules
+	visible = { has_government = rationalism }
+	ai_will_do = {
+		base = 0
+	}
+
+	dismiss_member_trigger = {
+		NOT = {
+			has_government = rationalism 
+		}
+	}
+}
+
+dismissal_rule_ideology_not_communism = {
+	type = dismissal_rules
+	visible = { has_government = collectivism }
+	ai_will_do = {
+		base = 0
+	}
+
+	dismiss_member_trigger = {
+		NOT = {
+			has_government = collectivism 
+		}
+	}
+}
+
+dismissal_rule_ideology_communist = {
+	type = dismissal_rules
+	visible = { NOT = { has_government = collectivism } }
+	ai_will_do = {
+		base = 0
+	}
+
+	dismiss_member_trigger = {
+		has_government = collectivism
+	}
+}
+
+dismissal_rule_ideology_fascist = {
+	type = dismissal_rules
+	visible = { NOT = { has_government = supremacist } }
+	ai_will_do = {
+		base = 0
+	}
+
+	dismiss_member_trigger = {
+		has_government = supremacist
+	}
+}
+
+dismissal_rule_ideology_democratic = {
+	type = dismissal_rules
+	visible = { NOT = { has_government = rationalism } }
+	ai_will_do = {
+		base = 0
+	}
+
+	dismiss_member_trigger = {
+		has_government = rationalism
+	}
+}

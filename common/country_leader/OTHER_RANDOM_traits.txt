@@ -1,0 +1,771 @@
+@tier1_cp_cap_increase = 10
+@tier2_cp_cap_increase = 20
+@tier3_cp_cap_increase = 30
+
+@tier1_cp_cost = 0
+@tier2_cp_cost = 0
+@tier3_cp_cost = 0
+
+@experience_gain_low = 0.03
+@experience_gain_medium = 0.06
+@experience_gain_high = 0.08
+
+@chief_experience_gain_low = 0.20
+@chief_experience_gain_medium = 0.30
+@chief_experience_gain_high = 0.40
+
+@army_chief_factor_1 = 0.42
+@army_chief_factor_2 = 0.68
+@army_chief_factor_3 = 0.84
+
+@navy_chief_factor_1 = 0.31
+@navy_chief_factor_2 = 0.57
+@navy_chief_factor_3 = 0.73
+
+@air_chief_factor_1 = 0.10
+@air_chief_factor_2 = 0.13
+@air_chief_factor_3 = 0.16
+
+@army_command_factor_1 = 0.42
+@army_command_factor_2 = 0.64
+@army_command_factor_3 = 0.86
+
+@navy_command_factor_1 = 0.41
+@navy_command_factor_2 = 0.62
+@navy_command_factor_3 = 0.83
+
+@air_command_factor_1 = 0.40
+@air_command_factor_2 = 0.60
+@air_command_factor_3 = 0.80
+
+
+###Todo remove commented advisor experience gains
+
+leader_traits = {
+
+	andr_trait = {
+		random = no
+		custom_modifier_tooltip = leader_modifier
+	}
+	
+	##################
+	######ДЕБАФЫ######
+	##################
+	
+	reckless_fool = {
+		random = yes
+		research_speed_factor = -0.03
+		political_power_factor = -0.03
+		breakthrough_factor = 0.03
+		initiative_factor = 0.03
+	}
+	butterfingers = {
+		random = yes
+		equipment_bonus = {
+			infantry_equipment = {
+				instant = yes
+				maximum_speed = -0.05
+				hardness = -0.05
+			}
+			support_equipment = {
+				instant = yes
+				reliability = -0.05
+				build_cost_ic = 0.05
+			}
+			artillery_equipment = {
+				instant = yes
+				reliability = -0.05
+				hardness = -0.05
+			}
+		}
+	}
+	
+	dim_witted = {
+		random = yes
+		stability_factor = -0.10
+		political_power_gain = -0.15
+	}
+	
+	homebody = {
+		random = yes
+		generate_wargoal_tension = 0.3
+		guarantee_tension = 0.3
+		join_faction_tension = 0.3
+	}
+
+	forgetful = {
+		random = yes
+		research_speed_factor = -0.15
+	}
+
+	allergic = {
+		random = yes
+		political_power_gain = -0.15
+	}
+
+	ill_mannered = {
+		random = yes
+		improve_relations_maintain_cost_factor = 0.25
+		opinion_gain_monthly_factor = -0.3
+		trade_opinion_factor = -0.25
+	}
+
+	ignorant = {
+		random = yes
+		research_speed_factor = -0.05
+	}
+
+	weak_willed = {
+		random = yes
+		political_power_gain = -0.1
+		research_speed_factor = -0.05
+		justify_war_goal_time = 0.15
+		justify_war_goal_when_in_major_war_time = 0.15
+		generate_wargoal_tension = 0.2
+		annex_cost_factor = 0.25
+		puppet_cost_factor = 0.25
+	}
+
+	greedy = {
+		random = yes
+		political_power_cost = 0.2
+		consumer_goods_factor = 0.1
+	}
+
+	
+	socially_anxious = {
+		random = yes
+		improve_relations_maintain_cost_factor = 0.3
+		opinion_gain_monthly_factor = -0.35
+		trade_opinion_factor = -0.3
+	}	
+	
+	ruthless_glutton = {
+		random = yes
+		weekly_manpower = -2
+		monthly_population = -0.2
+	}
+	
+	chatterbox = {
+		random = yes
+		civilian_intel_to_others = 50
+		airforce_intel_to_others = 50
+		army_intel_to_others = 50
+		navy_intel_to_others = 50
+	}
+
+	unhinged = {
+		random = yes
+		political_power_gain = -0.25
+		stability_factor = -0.2
+		war_support_factor = -0.2
+	}
+	
+	enemy_of_the_people = {
+		random = yes
+		political_power_factor = -0.05
+		stability_factor = -0.05
+		war_support_factor = -0.05
+		drift_defence_factor = -0.5
+	}
+	
+	slow_witted = {
+		random = yes
+		planning_speed = -0.2
+		max_planning_factor = -0.05
+		
+	}
+	
+	traitor = {
+		random = yes
+		subversive_activites_upkeep = 0.35
+		political_power_gain = 0.1
+	}
+	
+	wiseacre = {
+		random = yes
+		training_time_factor = 0.15
+		coordination_bonus = -0.05
+	}
+	
+	alarmist = {
+		random = yes
+		land_night_attack = -0.15
+		org_loss_when_moving = 0.1
+	}
+	
+	loudmouth = {
+		random = yes
+		army_morale_factor = -0.1
+	}
+	
+	scatterbrained = {
+		random = yes
+		local_resources_factor = -0.15
+	}
+	
+	two_faced = {
+		random = yes
+		join_faction_tension = 0.5
+		improve_relations_maintain_cost_factor = 0.1
+	}
+	
+	lazy = {
+		random = yes
+		industrial_capacity_factory = -0.15
+		industrial_capacity_dockyard = -0.15
+	}
+	
+	incompetent = {
+		random = yes
+		max_command_power -50
+		political_power_cost = 0.1
+		join_faction_tension = 0.25
+	}
+	
+	naive_idealist = {
+		random = yes
+		minimum_training_level = 0.5
+	}
+	
+	puppet = {
+		random = yes
+		political_power_factor = -0.2
+		consumer_goods_factor = 0.1
+		subjects_autonomy_gain = 1
+	}
+	
+	corrupt = {
+		random = yes
+		consumer_goods_factor = 0.25
+		production_factory_max_efficiency_factor = -0.15
+	}
+	
+	obsessed = {
+		random = yes
+		justify_war_goal_time = -0.1
+		enemy_justify_war_goal_time = -0.2
+	}
+	
+	overconfident = {
+		random = yes
+		max_planning_factor = -0.1
+		political_advisor_cost_factor = 0.35
+		air_advisor_cost_factor = 0.35
+		navy_advisor_cost_factor = 0.35
+		army_advisor_cost_factor = 0.35
+	}
+	
+	drunkard = {
+		random = yes
+		consumer_goods_factor = 0.05
+		stability_factor = -0.05
+		political_power_factor = -0.05
+		industrial_capacity_factory = -0.05
+		opinion_gain_monthly_factor = -0.05
+	}
+
+	#################
+	
+	strong_manager = {
+		random = yes
+		political_power_factor = 0.05
+		consumer_goods_factor = -0.05
+		production_factory_max_efficiency_factor = 0.05
+	}
+	
+	fruit_tycoon = {
+		random = yes
+		political_power_gain = 0.5
+		recruitable_population_factor = 0.25
+		consumer_goods_factor = -0.05
+		stability_factor = -0.05
+		war_support_factor = -0.05
+	}
+
+	
+	agitator = {
+		random = no
+		political_power_factor = 0.15
+		annihilation_drift = 0.02
+		annihilation_acceptance = 10
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	bard = {
+		random = no
+		stability_factor = 0.1
+		annihilation_drift = 0.02
+		annihilation_acceptance = 10
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	propagandist = {
+		random = no
+		war_support_factor = 0.1
+		annihilation_drift = 0.02
+		annihilation_acceptance = 10
+		supremacist_drift = 0.02
+		supremacist_acceptance = 10
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	party_boss = {
+		random = no
+		join_faction_tension = -0.1
+		party_popularity_stability_factor = 0.15
+		traditionalism_drift = 0.02
+		traditionalism_acceptance = 10
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	town_crier = {
+		random = no
+		non_core_manpower = 0.35
+		traditionalism_drift = 0.02
+		traditionalism_acceptance = 10
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	warehouse_supervisor = {
+		random = no
+		consumer_goods_factor = -0.15
+		rationalism_drift = 0.02
+		rationalism_acceptance = 10
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	knows_the_public = {
+		random = yes
+		party_popularity_stability_factor = 0.15
+		war_stability_factor = 0.2
+		political_power_gain = 0.1
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	peace_prize_laureate = {
+		random = yes
+		political_power_factor = 0.05
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	military_merit_recipient = {
+		random = yes
+		experience_gain_army_factor = 0.03
+		experience_gain_navy_factor = 0.03
+		experience_gain_air_factor = 0.03
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	order_of_the_explorer = {
+		random = yes
+		local_resources_factor = 0.05
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	shock_worker = {
+		random = yes
+		production_speed_buildings_factor = 0.05
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	agriculturist = {
+		random = yes
+		monthly_population = 0.1
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	team_player = {
+		random = yes
+		research_sharing_per_country_bonus_factor = 0.08
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	smug_know_it_all = {
+		random = yes
+		research_speed_factor = 0.05
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	procurement_broker = {
+		random = yes
+		local_resources_factor = 0.08
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	unbroken = {
+		random = yes
+		surrender_limit = 0.1
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	steadfast = {
+		random = yes
+		max_surrender_limit_offset = 0.1
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	sturdy = {
+		random = yes
+		forced_surrender_limit = 0.1
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	deep_pockets_1 = {
+		random = yes
+		country_resource_oil = 1
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	deep_pockets_2 = {
+		random = yes
+		country_resource_rubber = 1
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	deep_pockets_3 = {
+		random = yes
+		country_resource_aluminium = 1
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	deep_pockets_4 = {
+		random = yes
+		country_resource_steel = 1
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	deep_pockets_5 = {
+		random = yes
+		country_resource_chromium = 1
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	miserly = {
+		random = yes
+		min_export = -0.1
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	silver_tongued = {
+		random = yes
+		trade_opinion_factor = 0.15
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	homeland_defender = {
+		random = yes
+		defensive_war_stability_factor = 0.15
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	well_connected = {
+		random = yes
+		political_advisor_cost_factor = -0.25
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	sky_dreamer = {
+		random = yes
+		air_advisor_cost_factor = -0.25
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	career_serviceman = {
+		random = yes
+		unit_leader_as_advisor_cp_cost_factor = -0.5
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	sycophant = {
+		random = yes
+		improve_relations_maintain_cost_factor = -0.5
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	engineer_aviator = {
+		random = yes
+		air_spirit_category_type_cost_factor = -0.5
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	warrior = {
+		random = yes
+		offensive_war_stability_factor = 0.15
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	populist = {
+		random = yes
+		party_popularity_stability_factor = 0.15
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	natural_orator = {
+		random = yes
+		political_power_factor = 0.2
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	beloved_by_all = {
+		random = yes
+		stability_factor = 0.1
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	genius = {
+		random = yes
+		stability_weekly = 0.001
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	front_hero = {
+		random = yes
+		war_stability_factor = 0.15
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	martial_law_officer = {
+		random = yes
+		war_support_weekly = 0.001
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	military_statistician = {
+		random = yes
+		weekly_casualties_war_support = 0.003
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	crusader_for_justice = {
+		random = yes
+		weekly_convoys_war_support = 0.003
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	war_correspondent = {
+		random = yes
+		weekly_bombing_war_support = 0.003
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	statesman = {
+		random = yes
+		drift_defence_factor = 0.15
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	empire_builder = {
+		random = yes
+		enemy_justify_war_goal_time = 0.15
+		enemy_declare_war_tension = 0.25
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	land_collector = {
+		random = yes
+		generate_wargoal_tension = -0.35
+		justify_war_goal_time = -0.15
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	major_industrialist = {
+		random = no
+		production_speed_industrial_complex_factor = 0.15
+		industry_air_damage_factor = -0.1
+		collectivism_drift = 0.02
+		collectivism_acceptance = 10
+		rationalism_drift = 0.02
+		rationalism_acceptance = 10
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	defense_contractor = {
+		random = no
+		production_speed_arms_factory_factor = 0.15
+		industrial_capacity_factory = 0.1
+		collectivism_drift = 0.02
+		collectivism_acceptance = 10
+		supremacist_drift = 0.02
+		supremacist_acceptance = 10
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	shipping_magnate = {
+		random = no
+		production_speed_dockyard_factor = 0.15
+		industrial_capacity_dockyard = 0.1
+		collectivism_drift = 0.02
+		collectivism_acceptance = 10
+		annihilation_drift = 0.02
+		annihilation_acceptance = 10
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	innovator = {
+		random = no
+		production_factory_efficiency_gain_factor = 0.1 
+		rationalism_drift = 0.02
+		rationalism_acceptance = 10
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	field_explorer = {
+		random = no
+		local_resources_factor = 0.1
+		global_building_slots = 1
+		rationalism_drift = 0.02
+		rationalism_acceptance = 10
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	thrifty_collector = {
+		random = no
+		equipment_capture = 0.2
+		annihilation_drift = 0.02
+		annihilation_acceptance = 10
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	adaptable = {
+		random = no
+		line_change_production_efficiency_factor = 0.1 
+		annihilation_drift = 0.02
+		annihilation_acceptance = 10
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	architect = {
+		random = no
+		production_speed_buildings_factor = 0.1
+		land_bunker_effectiveness_factor = 0.1
+		coastal_bunker_effectiveness_factor = 0.1
+		collectivism_drift = 0.02
+		collectivism_acceptance = 10
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	hunter = {
+		random = no
+		max_fuel_factor = 0.05
+		out_of_supply_factor = -0.1
+		annihilation_drift = 0.02
+		annihilation_acceptance = 10
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	blacksmith = {
+		random = no
+		equipment_bonus = {
+			infantry_equipment = {
+				instant = yes
+				bbuild_cost_ic = -0.05
+				reliability = 0.03
+			}
+		}
+		supremacist_drift = 0.02
+		supremacist_acceptance = 10
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	pastry_chef = {
+		random = no
+		monthly_population = 0.05
+		political_power_factor = 0.05
+		rationalism_drift = 0.02
+		rationalism_acceptance = 10
+		ai_will_do = {
+			factor = 1
+		}
+	}
+		
+	farmer = {
+		random = no
+		monthly_population = 0.15
+		stability_factor = 0.02
+		traditionalism_drift = 0.02
+		traditionalism_acceptance = 10
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	madman = {
+		random = yes
+		stability_weekly = -0.001
+		improve_relations_maintain_cost_factor = 0.3
+		political_power_gain = 0.1
+		ai_will_do = {
+			factor = 1
+		}
+	}
+}

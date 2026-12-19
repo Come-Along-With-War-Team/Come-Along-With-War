@@ -1,0 +1,36 @@
+on_actions = {
+	on_declare_war = {
+		effect = {
+			if = {
+				limit = {
+					any_country = {
+						NOT = {
+							tag = FROM
+							tag = ROOT
+						}
+						has_idea = GENERIC_army_neutral
+					}
+				}
+				every_country = {
+					limit = {
+						NOT = {
+							tag = FROM
+							tag = ROOT
+						}
+						has_idea = GENERIC_army_neutral
+					}
+					add_ai_strategy = {
+						type = support
+						id = FROM
+						value = 155
+					}
+					add_ai_strategy = {
+						type = support
+						id = ROOT
+						value = -155
+					}
+				}
+			}
+		}
+	}
+}
