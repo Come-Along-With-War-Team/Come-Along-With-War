@@ -42,11 +42,6 @@
 ###Todo remove commented advisor experience gains
 
 leader_traits = {
-
-	andr_trait = {
-		random = no
-		custom_modifier_tooltip = leader_modifier
-	}
 	
 	##################
 	######ДЕБАФЫ######
@@ -285,39 +280,35 @@ leader_traits = {
 
 	
 	agitator = {
-		random = no
+		random = yes
 		political_power_factor = 0.15
-		annihilation_drift = 0.02
-		annihilation_acceptance = 10
+		annihilation_drift = 0.01
 		ai_will_do = {
 			factor = 1
 		}
 	}
 	
 	bard = {
-		random = no
+		random = yes
 		stability_factor = 0.1
-		annihilation_drift = 0.02
-		annihilation_acceptance = 10
+		annihilation_drift = 0.01
 		ai_will_do = {
 			factor = 1
 		}
 	}
 	
 	propagandist = {
-		random = no
+		random = yes
 		war_support_factor = 0.1
-		annihilation_drift = 0.02
-		annihilation_acceptance = 10
-		supremacist_drift = 0.02
-		supremacist_acceptance = 10
+		annihilation_drift = 0.01
+		supremacist_drift = 0.01
 		ai_will_do = {
 			factor = 1
 		}
 	}
 	
 	party_boss = {
-		random = no
+		random = yes
 		join_faction_tension = -0.1
 		party_popularity_stability_factor = 0.15
 		traditionalism_drift = 0.02
@@ -327,19 +318,17 @@ leader_traits = {
 		}
 	}
 	town_crier = {
-		random = no
+		random = yes
 		non_core_manpower = 0.35
-		traditionalism_drift = 0.02
-		traditionalism_acceptance = 10
+		traditionalism_drift = 0.01
 		ai_will_do = {
 			factor = 1
 		}
 	}
 	warehouse_supervisor = {
-		random = no
+		random = yes
 		consumer_goods_factor = -0.15
-		rationalism_drift = 0.02
-		rationalism_acceptance = 10
+		rationalism_drift = 0.01
 		ai_will_do = {
 			factor = 1
 		}
@@ -623,63 +612,55 @@ leader_traits = {
 	}
 	
 	major_industrialist = {
-		random = no
+		random = yes
 		production_speed_industrial_complex_factor = 0.15
 		industry_air_damage_factor = -0.1
-		collectivism_drift = 0.02
-		collectivism_acceptance = 10
-		rationalism_drift = 0.02
-		rationalism_acceptance = 10
+		collectivism_drift = 0.01
+		rationalism_drift = 0.01
 		ai_will_do = {
 			factor = 1
 		}
 	}
 	defense_contractor = {
-		random = no
+		random = yes
 		production_speed_arms_factory_factor = 0.15
 		industrial_capacity_factory = 0.1
-		collectivism_drift = 0.02
-		collectivism_acceptance = 10
-		supremacist_drift = 0.02
-		supremacist_acceptance = 10
+		collectivism_drift = 0.01
+		supremacist_drift = 0.01
 		ai_will_do = {
 			factor = 1
 		}
 	}
 	shipping_magnate = {
-		random = no
+		random = yes
 		production_speed_dockyard_factor = 0.15
 		industrial_capacity_dockyard = 0.1
-		collectivism_drift = 0.02
-		collectivism_acceptance = 10
-		annihilation_drift = 0.02
-		annihilation_acceptance = 10
+		collectivism_drift = 0.01
+		annihilation_drift = 0.01
 		ai_will_do = {
 			factor = 1
 		}
 	}
 	
 	innovator = {
-		random = no
+		random = yes
 		production_factory_efficiency_gain_factor = 0.1 
-		rationalism_drift = 0.02
-		rationalism_acceptance = 10
+		rationalism_drift = 0.01
 		ai_will_do = {
 			factor = 1
 		}
 	}
 	field_explorer = {
-		random = no
+		random = yes
 		local_resources_factor = 0.1
 		global_building_slots = 1
-		rationalism_drift = 0.02
-		rationalism_acceptance = 10
+		rationalism_drift = 0.01
 		ai_will_do = {
 			factor = 1
 		}
 	}
 	thrifty_collector = {
-		random = no
+		random = yes
 		equipment_capture = 0.2
 		annihilation_drift = 0.02
 		annihilation_acceptance = 10
@@ -689,7 +670,7 @@ leader_traits = {
 	}
 	
 	adaptable = {
-		random = no
+		random = yes
 		line_change_production_efficiency_factor = 0.1 
 		annihilation_drift = 0.02
 		annihilation_acceptance = 10
@@ -699,61 +680,56 @@ leader_traits = {
 	}
 	
 	architect = {
-		random = no
+		random = yes
 		production_speed_buildings_factor = 0.1
 		land_bunker_effectiveness_factor = 0.1
 		coastal_bunker_effectiveness_factor = 0.1
-		collectivism_drift = 0.02
-		collectivism_acceptance = 10
+		collectivism_drift = 0.01
 		ai_will_do = {
 			factor = 1
 		}
 	}
 	
 	hunter = {
-		random = no
+		random = yes
 		max_fuel_factor = 0.05
 		out_of_supply_factor = -0.1
-		annihilation_drift = 0.02
-		annihilation_acceptance = 10
+		annihilation_drift = 0.01
 		ai_will_do = {
 			factor = 1
 		}
 	}
 	
 	blacksmith = {
-		random = no
+		random = yes
 		equipment_bonus = {
 			infantry_equipment = {
 				instant = yes
-				bbuild_cost_ic = -0.05
+				build_cost_ic = -0.05
 				reliability = 0.03
 			}
 		}
-		supremacist_drift = 0.02
-		supremacist_acceptance = 10
+		supremacist_drift = 0.01
 		ai_will_do = {
 			factor = 1
 		}
 	}
 	
 	pastry_chef = {
-		random = no
+		random = yes
 		monthly_population = 0.05
 		political_power_factor = 0.05
-		rationalism_drift = 0.02
-		rationalism_acceptance = 10
+		rationalism_drift = 0.01
 		ai_will_do = {
 			factor = 1
 		}
 	}
 		
 	farmer = {
-		random = no
+		random = yes
 		monthly_population = 0.15
 		stability_factor = 0.02
-		traditionalism_drift = 0.02
-		traditionalism_acceptance = 10
+		traditionalism_drift = 0.01
 		ai_will_do = {
 			factor = 1
 		}
