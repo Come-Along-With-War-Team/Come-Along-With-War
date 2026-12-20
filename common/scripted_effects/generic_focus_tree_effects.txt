@@ -1,0 +1,86 @@
+ierar_level = {
+	if = {
+				limit = {
+					amount_taken_ideas = {
+						amount > 8
+						slots = { political_advisor army_chief navy_chief air_chief high_command theorist }
+					}
+				}
+				add_ideas = GENERIC_ierarhiya10
+			}
+			else_if = {
+				limit = {
+					amount_taken_ideas = {
+						amount = 8
+						slots = { political_advisor army_chief navy_chief air_chief high_command theorist }
+					}
+				}
+				add_ideas = GENERIC_ierarhiya9
+			}
+			else_if = {
+				limit = {
+					amount_taken_ideas = {
+						amount = 7
+						slots = { political_advisor army_chief navy_chief air_chief high_command theorist }
+					}
+				}
+				add_ideas = GENERIC_ierarhiya8
+			}
+			else_if = {
+				limit = {
+					amount_taken_ideas = {
+						amount = 6
+						slots = { political_advisor army_chief navy_chief air_chief high_command theorist }
+					}
+				}
+				add_ideas = GENERIC_ierarhiya7
+			}
+			else_if = {
+				limit = {
+					amount_taken_ideas = {
+						amount = 5
+						slots = { political_advisor army_chief navy_chief air_chief high_command theorist }
+					}
+				}
+				add_ideas = GENERIC_ierarhiya6
+			}
+			else_if = {
+				limit = {
+					amount_taken_ideas = {
+						amount = 4
+						slots = { political_advisor army_chief navy_chief air_chief high_command theorist }
+					}
+				}
+				add_ideas = GENERIC_ierarhiya5
+			}
+			else_if = {
+				limit = {
+					amount_taken_ideas = {
+						amount = 3
+						slots = { political_advisor army_chief navy_chief air_chief high_command theorist }
+					}
+				}
+				add_ideas = GENERIC_ierarhiya4
+			}
+			else_if = {
+				limit = {
+					amount_taken_ideas = {
+						amount = 2
+						slots = { political_advisor army_chief navy_chief air_chief high_command theorist }
+					}
+				}
+				add_ideas = GENERIC_ierarhiya3
+			}
+			else_if = {
+				limit = {
+					amount_taken_ideas = {
+						amount = 1
+						slots = { political_advisor army_chief navy_chief air_chief high_command theorist }
+					}
+				}
+				add_ideas = GENERIC_ierarhiya2
+			}
+			else = {
+				add_ideas = GENERIC_ierarhiya
+			}
+}

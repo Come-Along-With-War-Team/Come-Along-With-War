@@ -1,5 +1,223 @@
 ideas = {
     country = {
+		GENERIC_ierarhiya = {
+			picture = SIA_sacred_hierarchy
+			available = {
+				amount_taken_ideas = {
+					amount = 0
+					slots = { political_advisor army_chief navy_chief air_chief high_command theorist }
+				}
+			}
+			on_remove = {
+				ierar_level = yes
+			}
+            modifier = {
+				political_advisor_cost_factor = -0.1
+				high_command_cost_factor = -0.1
+				air_chief_cost_factor = -0.1
+				army_chief_cost_factor = -0.1
+				navy_chief_cost_factor = -0.1
+				custom_modifier_tooltip = GENERIC_ierarhiya_tt
+			}
+		}
+		GENERIC_ierarhiya2 = {
+			picture = SIA_sacred_hierarchy
+			available = {
+				amount_taken_ideas = {
+					amount = 1
+					slots = { political_advisor army_chief navy_chief air_chief high_command theorist }
+				}
+			}
+			on_remove = {
+				ierar_level = yes
+			}
+            modifier = {
+				political_advisor_cost_factor = -0.2
+				high_command_cost_factor = -0.2
+				air_chief_cost_factor = -0.2
+				army_chief_cost_factor = -0.2
+				navy_chief_cost_factor = -0.2
+				custom_modifier_tooltip = GENERIC_ierarhiya_tt
+			}
+		}
+		GENERIC_ierarhiya3 = {
+			picture = SIA_sacred_hierarchy
+			available = {
+				amount_taken_ideas = {
+					amount = 2
+					slots = { political_advisor army_chief navy_chief air_chief high_command theorist }
+				}
+			}
+			on_remove = {
+				ierar_level = yes
+			}
+            modifier = {
+				political_advisor_cost_factor = -0.3
+				high_command_cost_factor = -0.3
+				air_chief_cost_factor = -0.3
+				army_chief_cost_factor = -0.3
+				navy_chief_cost_factor = -0.3
+				custom_modifier_tooltip = GENERIC_ierarhiya_tt
+			}
+		}
+		GENERIC_ierarhiya4 = {
+			picture = SIA_sacred_hierarchy
+			available = {
+				amount_taken_ideas = {
+					amount = 3
+					slots = { political_advisor army_chief navy_chief air_chief high_command theorist }
+				}
+			}
+			on_remove = {
+				ierar_level = yes
+			}
+            modifier = {
+				political_advisor_cost_factor = -0.4
+				high_command_cost_factor = -0.4
+				air_chief_cost_factor = -0.4
+				army_chief_cost_factor = -0.4
+				navy_chief_cost_factor = -0.4
+				custom_modifier_tooltip = GENERIC_ierarhiya_tt
+			}
+		}
+		GENERIC_ierarhiya5 = {
+			picture = SIA_sacred_hierarchy
+			available = {
+				amount_taken_ideas = {
+					amount = 4
+					slots = { political_advisor army_chief navy_chief air_chief high_command theorist }
+				}
+			}
+			on_remove = {
+				ierar_level = yes
+			}
+            modifier = {
+				political_advisor_cost_factor = -0.5
+				high_command_cost_factor = -0.5
+				air_chief_cost_factor = -0.5
+				army_chief_cost_factor = -0.5
+				navy_chief_cost_factor = -0.5
+				custom_modifier_tooltip = GENERIC_ierarhiya_tt
+			}
+		}
+		GENERIC_ierarhiya6 = {
+			picture = SIA_sacred_hierarchy
+			available = {
+				amount_taken_ideas = {
+					amount = 5
+					slots = { political_advisor army_chief navy_chief air_chief high_command theorist }
+				}
+			}
+			on_remove = {
+				ierar_level = yes
+			}
+            modifier = {
+				political_advisor_cost_factor = -0.6
+				high_command_cost_factor = -0.6
+				air_chief_cost_factor = -0.6
+				army_chief_cost_factor = -0.6
+				navy_chief_cost_factor = -0.6
+				custom_modifier_tooltip = GENERIC_ierarhiya_tt
+			}
+		}
+		GENERIC_ierarhiya7 = {
+			picture = SIA_sacred_hierarchy
+			available = {
+				amount_taken_ideas = {
+					amount = 6
+					slots = { political_advisor army_chief navy_chief air_chief high_command theorist }
+				}
+			}
+			on_remove = {
+				ierar_level = yes
+			}
+            modifier = {
+				political_advisor_cost_factor = -0.7
+				high_command_cost_factor = -0.7
+				air_chief_cost_factor = -0.7
+				army_chief_cost_factor = -0.7
+				navy_chief_cost_factor = -0.7
+				custom_modifier_tooltip = GENERIC_ierarhiya_tt
+			}
+		}
+		GENERIC_ierarhiya8 = {
+			picture = SIA_sacred_hierarchy
+			available = {
+				amount_taken_ideas = {
+					amount = 7
+					slots = { political_advisor army_chief navy_chief air_chief high_command theorist }
+				}
+			}
+			on_remove = {
+				ierar_level = yes
+			}
+            modifier = {
+				political_advisor_cost_factor = -0.8
+				high_command_cost_factor = -0.8
+				air_chief_cost_factor = -0.8
+				army_chief_cost_factor = -0.8
+				navy_chief_cost_factor = -0.8
+				custom_modifier_tooltip = GENERIC_ierarhiya_tt
+			}
+		}
+		GENERIC_ierarhiya9 = {
+			picture = SIA_sacred_hierarchy
+			available = {
+				amount_taken_ideas = {
+					amount = 8
+					slots = { political_advisor army_chief navy_chief air_chief high_command theorist }
+				}
+			}
+			on_remove = {
+				ierar_level = yes
+			}
+            modifier = {
+				political_advisor_cost_factor = -0.9
+				high_command_cost_factor = -0.9
+				air_chief_cost_factor = -0.9
+				army_chief_cost_factor = -0.9
+				navy_chief_cost_factor = -0.9
+				custom_modifier_tooltip = GENERIC_ierarhiya_tt
+			}
+		}
+		GENERIC_ierarhiya10 = {
+			picture = SIA_sacred_hierarchy
+			available = {
+				amount_taken_ideas = {
+					amount > 8
+					slots = { political_advisor army_chief navy_chief air_chief high_command theorist }
+				}
+			}
+			on_remove = {
+				ierar_level = yes
+			}
+            modifier = {
+				political_advisor_cost_factor = -0.99
+				high_command_cost_factor = -0.99
+				air_chief_cost_factor = -0.99
+				army_chief_cost_factor = -0.99
+				navy_chief_cost_factor = -0.99
+				custom_modifier_tooltip = GENERIC_ierarhiya_tt
+			}
+		}
+		GENERIC_coorporativism = {
+			picture = NOR_kretsen_ns
+			modifier = {
+				supremacist_drift = 0.08
+				production_speed_arms_factory_factor = 0.15
+				consumer_goods_factor = -0.15
+				factory_energy_consumption = -0.15
+				conversion_cost_civ_to_mil_factor = -0.5
+            }
+		}
+		GENERIC_supremacist = {
+			picture = ARG_anti_soviet
+            modifier = {
+				supremacist_drift = 0.1
+				army_morale_factor = 0.05
+				army_org_regain = 0.05
+            }
+		}
 		GENERIC_expansionare = {
 			picture = SWI_spirit_of_helvetia_aggressive_peace
             modifier = {

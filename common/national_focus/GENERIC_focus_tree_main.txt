@@ -183,6 +183,9 @@ focus_tree = {
 		mutually_exclusive = {
 			focus = GENERIC_one_nation
 		}
+		available = {
+			any_other_country = { is_neighbor_of = ROOT }
+		}
 		x = 8
 		y = 2
 		completion_reward = {
@@ -1166,6 +1169,11 @@ focus_tree = {
 		x = 17
 		y = 5
 		completion_reward = {
+			add_ideas = GENERIC_supremacist
+			add_popularity = {
+				ideology = supremacist
+				popularity = 0.05
+			}
 			hidden_effect = {
 				if = {
 					limit = {
@@ -1196,6 +1204,13 @@ focus_tree = {
 		}
 		x = 16
 		y = 6
+		completion_reward = {
+			add_popularity = {
+				ideology = supremacist
+				popularity = 0.05
+			}
+			ierar_level = yes
+		}
 
 	}
 	focus = {
@@ -1214,6 +1229,14 @@ focus_tree = {
 		}
 		x = 16
 		y = 7
+		completion_reward = {
+			add_popularity = {
+				ideology = supremacist
+				popularity = 0.05
+			}
+			add_ideas = GENERIC_coorporativism
+			capital_scope = { add_extra_state_shared_building_slots = 4 }
+		}
 
 	}
 	focus = {
@@ -1223,8 +1246,36 @@ focus_tree = {
 		prerequisite = {
 			focus = GENERIC_expansionare
 		}
+		available = {
+			any_neighbor_country = {
+				NOT = {
+					is_in_faction_with = ROOT
+					is_puppet_of = ROOT
+					has_war_with = ROOT
+				}
+			}
+		}
 		x = 17
 		y = 2
+		completion_reward = {
+			random_other_country = {
+				limit = {
+					is_neighbor_of = ROOT
+					NOT = {
+						is_in_faction_with = ROOT
+						is_puppet_of = ROOT
+						has_war_with = ROOT
+					}
+				}
+				every_owned_state = { add_core_of = ROOT }
+				ROOT = {
+					create_wargoal = {
+						type = puppet_wargoal_focus
+						target = ROOT
+					}
+				}
+			}
+		}
 
 	}
 	focus = {
