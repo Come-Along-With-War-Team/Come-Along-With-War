@@ -2,12 +2,6 @@ ideas = {
     country = {
 		GENERIC_expansionare = {
 			picture = SWI_spirit_of_helvetia_aggressive_peace
-            allowed = {
-				original_tag = ROOT
-            }
-			allowed_civil_war {
-				tag = ROOT
-			}
             modifier = {
 				justify_war_goal_time = -0.15
 				generate_wargoal_tension = -0.5
@@ -20,12 +14,6 @@ ideas = {
 		}
 		GENERIC_religion = {
 			picture = SOV_church_and_mosque
-            allowed = {
-				original_tag = ROOT
-            }
-			allowed_civil_war {
-				tag = ROOT
-			}
             modifier = {
 				drift_defence_factor = 0.35
 				surrender_limit = 0.1
@@ -36,12 +24,6 @@ ideas = {
 		}
 		GENERIC_our_history = {
 			picture = PER_war_plan_cambyses_idea
-            allowed = {
-				original_tag = ROOT
-            }
-			allowed_civil_war {
-				tag = ROOT
-			}
             modifier = {
 				political_power_factor = 0.05
 				drift_defence_factor = 0.05
@@ -52,12 +34,6 @@ ideas = {
 		}
 		GENERIC_cult_of_family = {
 			picture = ITA_battaglie_per_la_nascite
-            allowed = {
-				original_tag = ROOT
-            }
-			allowed_civil_war {
-				tag = ROOT
-			}
             modifier = {
 				monthly_population = 0.15	
 				heat_attrition_factor = -0.05
@@ -67,12 +43,6 @@ ideas = {
 		}
 		GENERIC_all_economy_in_our_hands = {
 			picture = generic_free_trade
-            allowed = {
-				original_tag = ROOT
-            }
-			allowed_civil_war {
-				tag = ROOT
-			}
             modifier = {
 				local_resources_factor = 0.1
 				consumer_goods_factor = -0.1
@@ -83,12 +53,6 @@ ideas = {
 		}
 		GENERIC_free_economy = {
 			picture = generic_free_trade
-            allowed = {
-				original_tag = ROOT
-            }
-			allowed_civil_war {
-				tag = ROOT
-			}
             modifier = {
 				trade_opinion_factor = 0.15
 				improve_relations_maintain_cost_factor = -0.5
@@ -98,12 +62,6 @@ ideas = {
 		}
 		GENERIC_right = {
 			picture = generic_fascist_workers
-            allowed = {
-				original_tag = ROOT
-            }
-			allowed_civil_war {
-				tag = ROOT
-			}
             modifier = {
 				traditionalism_drift = 0.05
 				supremacist_drift = 0.05
@@ -112,12 +70,6 @@ ideas = {
 		}
 		GENERIC_army_neutral = {
 			picture = yug_all_yugoslavian_regiments
-            allowed = {
-				original_tag = ROOT
-            }
-			allowed_civil_war {
-				tag = ROOT
-			}
             modifier = {
 				lend_lease_tension = -2
 				send_volunteers_tension = -2
@@ -132,12 +84,6 @@ ideas = {
 		}
 		GENERIC_neutrality = {
 			picture = hol_aloof_neutrality
-            allowed = {
-				original_tag = ROOT
-            }
-			allowed_civil_war {
-				tag = ROOT
-			}
             modifier = {
 				stability_factor = 0.3
 				opinion_gain_monthly_factor = 0.3
@@ -152,12 +98,6 @@ ideas = {
 		}
 		GENERIC_rationalism = {
 			picture = SOV_atomic_bomb_project
-            allowed = {
-				original_tag = ROOT
-            }
-			allowed_civil_war {
-				tag = ROOT
-			}
             modifier = {
 				rationalism_drift = 0.05
 				research_speed_factor = 0.05
@@ -166,12 +106,6 @@ ideas = {
 		}
 		GENERIC_annihilation = {
 			picture = SWI_spirit_of_helvetia_aggressive_war
-            allowed = {
-				original_tag = ROOT
-            }
-			allowed_civil_war {
-				tag = ROOT
-			}
             modifier = {
 				annihilation_drift = 0.05
 				military_industrial_organization_funds_gain = 0.1
@@ -196,12 +130,6 @@ ideas = {
 		}
 		GENERIC_traditionalism = {
 			picture = generic_agrarian_reform
-            allowed = {
-				original_tag = ROOT
-            }
-			allowed_civil_war {
-				tag = ROOT
-			}
             modifier = {
 				traditionalism_drift = 0.05
 				monthly_population = 0.1
@@ -210,12 +138,6 @@ ideas = {
 		}
 		GENERIC_collectivism = {
 			picture = SPR_the_maximum_concession
-            allowed = {
-				original_tag = ROOT
-            }
-			allowed_civil_war {
-				tag = ROOT
-			}
             modifier = {
 				collectivism_drift = 0.05
 				collectivism_acceptance = 25
@@ -225,12 +147,6 @@ ideas = {
 		}
 		GENERIC_left = {
 			picture = por_iberian_workers_united
-            allowed = {
-				original_tag = ROOT
-            }
-			allowed_civil_war {
-				tag = ROOT
-			}
             modifier = {
 				collectivism_drift = 0.05
 				rationalism_drift = 0.05
@@ -239,12 +155,6 @@ ideas = {
 		}
 		GENERIC_unite_territory2 = {
 			picture = PER_unification_initiative_idea
-            allowed = {
-				original_tag = ROOT
-            }
-			allowed_civil_war {
-				tag = ROOT
-			}
             modifier = {
 				annex_cost_factor = -0.1
 				stability_factor = 0.05
@@ -253,12 +163,6 @@ ideas = {
 		}
 		GENERIC_federalism2 = {
 			picture = PER_unification_initiative_idea
-            allowed = {
-				original_tag = ROOT
-            }
-			allowed_civil_war {
-				tag = ROOT
-			}
             modifier = {
 				puppet_cost_factor = -0.1
 				production_speed_buildings_factor = 0.05
@@ -268,12 +172,6 @@ ideas = {
 		}
 		GENERIC_one_nation1 = {
 			picture = SPA_la_division_azul
-            allowed = {
-				original_tag = ROOT
-            }
-			allowed_civil_war {
-				tag = ROOT
-			}
             modifier = {
 				stability_factor = 0.05
 				political_power_factor = 0.05
@@ -283,12 +181,6 @@ ideas = {
 		}
         GENERIC_common2 = {
             picture = AST_cabinet_trust5
-            allowed = {
-				original_tag = ROOT
-            }
-			allowed_civil_war {
-				tag = ROOT
-			}
             modifier = {
                 political_advisor_cost_factor = -0.15
 				trade_laws_cost_factor = -0.15
@@ -303,12 +195,6 @@ ideas = {
 		
 		GENERIC_many_taxes2 = {
 			picture = ARG_civilian_economy_boost
-            allowed = {
-				original_tag = ROOT
-            }
-			allowed_civil_war {
-				tag = ROOT
-			}
             modifier = {
                 consumer_goods_factor = -0.1
             }
@@ -316,12 +202,6 @@ ideas = {
 		
 		GENERIC_many_benefits2 = {
 			picture = EST_exploit_the_banks
-            allowed = {
-				original_tag = ROOT
-            }
-			allowed_civil_war {
-				tag = ROOT
-			}
             modifier = {
                 drift_defence_factor = 0.05
 				party_popularity_stability_factor = 0.15
@@ -330,12 +210,6 @@ ideas = {
 		
 		GENERIC_multiculture2 = {
 			picture = prc_low_popular_support3
-            allowed = {
-				original_tag = ROOT
-            }
-			allowed_civil_war {
-				tag = ROOT
-			}
 			available = {
 				OR = {
 					has_war = yes
