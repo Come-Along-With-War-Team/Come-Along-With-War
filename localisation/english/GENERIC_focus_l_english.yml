@@ -102,3 +102,9 @@
  GENERIC_militarism_desc: "Our industry has outgrown our borders and is starting to choke. Expanding our reach means arming up first."
  GENERIC_onstoppoble: "§g[ROOT.GetName] Cannot Be Stopped§!"
  GENERIC_onstoppoble_desc: "The brakes are off. Nothing in Ooo can slow our advance or block our victory now."
+ GENERIC_neutrality_tt: "\n"
+ GENERIC_army_neutral_tt: "\n"
+ GENERIC_free_economy_tt: "\n"
+ ###
+ effect_tooltip_agree: "\n§YIf they agree:§!"
+ effect_tooltip_notagree: "\n§YBut if they refuse:§!"

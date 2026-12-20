@@ -54,8 +54,8 @@ leader_traits = {
 		random = no
 		stability_factor = 0.15
 		political_power_factor = 0.15
-		army_breakthrough_against_minor_factor = 0.2
-		max_planning_factor = 0.2
+		army_breakthrough_against_minor_factor = 0.15
+		max_planning_factor = 0.15
 	}
 	traditionalist = {
 		random = no

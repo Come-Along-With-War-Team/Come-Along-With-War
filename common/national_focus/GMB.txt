@@ -562,7 +562,11 @@ focus_tree = {
                 is_in_faction_with = RNG
             }
         }
-
+		bypass_effect = {
+			add_political_power = 50
+			army_experience = 15
+		}
+		will_lead_to_war_with = RNG
         ai_will_do = {
             factor = 8
         }
@@ -574,6 +578,20 @@ focus_tree = {
                     days = 1
                 }
             }
+			effect_tooltip = {
+				custom_effect_tooltip = effect_tooltip_agree
+				add_stability = 0.05
+				add_political_power = 10
+				annex_country = {
+					target = RNG
+					transfer_troops = no
+				}
+				custom_effect_tooltip = effect_tooltip_notagree
+				create_wargoal = {
+					type = annex_everything
+					target = RNG
+				}
+			}
         }
     }
 
