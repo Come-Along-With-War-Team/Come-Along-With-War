@@ -427,6 +427,14 @@ focus_tree = {
 		mutually_exclusive = {
 			focus = GENERIC_rationalism
 		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = -1
+				is_historical_focus_on = yes
+				NOT = { has_government = collectivism }
+			}
+		}
 		offset = {
 			x = 8
 			y = 0
@@ -504,6 +512,14 @@ focus_tree = {
 		}
 		mutually_exclusive = {
 			focus = GENERIC_collectivism
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = -1
+				is_historical_focus_on = yes
+				NOT = { has_government = rationalism }
+			}
 		}
 		offset = {
 			x = 4
@@ -623,6 +639,13 @@ focus_tree = {
 		}
 		mutually_exclusive = {
 			focus = GENERIC_expansionare
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 100
+				is_historical_focus_on = yes
+			}
 		}
 		x = 14
 		y = 1
@@ -757,6 +780,14 @@ focus_tree = {
 		mutually_exclusive = {
 			focus = GENERIC_supremacist
 		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = -1
+				is_historical_focus_on = yes
+				NOT = { has_government = traditionalism }
+			}
+		}
 		offset = {
 			x = -4
 			y = 0
@@ -832,6 +863,14 @@ focus_tree = {
 		prerequisite = {
 			focus = GENERIC_left
 			focus = GENERIC_right
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = -1
+				is_historical_focus_on = yes
+				NOT = { has_government = annihilation }
+			}
 		}
 		available = {
 			NOT = {
@@ -1044,6 +1083,13 @@ focus_tree = {
 		mutually_exclusive = {
 			focus = GENERIC_neutrality
 		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = -1
+				is_historical_focus_on = yes
+			}
+		}
 		x = 16
 		y = 1
 		completion_reward = {
@@ -1116,6 +1162,14 @@ focus_tree = {
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_right
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = -1
+				is_historical_focus_on = yes
+				NOT = { has_government = supremacist }
+			}
 		}
 		offset = {
 			x = -8
@@ -1258,20 +1312,89 @@ focus_tree = {
 		x = 17
 		y = 2
 		completion_reward = {
-			random_other_country = {
+			if = {
 				limit = {
-					is_neighbor_of = ROOT
-					NOT = {
-						is_in_faction_with = ROOT
-						is_puppet_of = ROOT
-						has_war_with = ROOT
+					any_neighbor_country = {
+						strength_ratio = {
+							tag = ROOT
+							ratio < 1
+						}
+						NOT = {
+							is_in_faction_with = ROOT
+							is_puppet_of = ROOT
+							has_war_with = ROOT
+						}
 					}
 				}
-				every_owned_state = { add_core_of = ROOT }
-				ROOT = {
-					create_wargoal = {
-						type = puppet_wargoal_focus
-						target = ROOT
+				random_other_country = {
+					limit = {
+						strength_ratio = {
+							tag = ROOT
+							ratio < 1
+						}
+						is_neighbor_of = ROOT
+						NOT = {
+							is_in_faction_with = ROOT
+							is_puppet_of = ROOT
+							has_war_with = ROOT
+						}
+					}
+					set_country_flag = our_goal_flag
+					every_owned_state = { add_core_of = ROOT }
+					ROOT = {
+						create_wargoal = {
+							type = annex_everything
+							target = ROOT
+						}
+					}
+				}
+			}
+			else_if = {
+				limit = {
+					any_neighbor_country = {
+						num_of_controlled_states < ROOT.num_controlled_states
+						NOT = {
+							is_in_faction_with = ROOT
+							is_puppet_of = ROOT
+							has_war_with = ROOT
+						}
+					}
+				}
+				random_other_country = {
+					limit = {
+						num_of_controlled_states < ROOT.num_controlled_states
+						NOT = {
+							is_in_faction_with = ROOT
+							is_puppet_of = ROOT
+							has_war_with = ROOT
+						}
+					}
+					set_country_flag = our_goal_flag
+					every_owned_state = { add_core_of = ROOT }
+					ROOT = {
+						create_wargoal = {
+							type = annex_everything
+							target = ROOT
+						}
+					}
+				}
+			}
+			else = {
+				random_other_country = {
+					limit = {
+						NOT = {
+							is_in_faction_with = ROOT
+							is_puppet_of = ROOT
+							has_war_with = ROOT
+						}
+					}
+					set_country_flag = our_goal_flag
+					every_owned_state = { add_core_of = ROOT }
+					ROOT = {
+						create_wargoal = {
+							type = annex_everything
+							target = ROOT
+						}
 					}
 				}
 			}
@@ -1285,8 +1408,109 @@ focus_tree = {
 		prerequisite = {
 			focus = GENERIC_wargoal
 		}
+		available = {
+			any_neighbor_country = { 
+				NOT = {
+					has_country_flag = our_goal_flag
+					is_in_faction_with = ROOT
+					is_puppet_of = ROOT
+					has_war_with = ROOT
+				}
+			}
+		}
 		x = 17
 		y = 3
+		completion_reward = {
+			if = {
+				limit = {
+					any_neighbor_country = {
+						strength_ratio = {
+							tag = ROOT
+							ratio < 1
+						}
+						NOT = {
+							has_country_flag = our_goal_flag
+							is_in_faction_with = ROOT
+							is_puppet_of = ROOT
+							has_war_with = ROOT
+						}
+					}
+				}
+				random_other_country = {
+					limit = {
+						strength_ratio = {
+							tag = ROOT
+							ratio < 1
+						}
+						is_neighbor_of = ROOT
+						NOT = {
+							has_country_flag = our_goal_flag
+							is_in_faction_with = ROOT
+							is_puppet_of = ROOT
+							has_war_with = ROOT
+						}
+					}
+					every_owned_state = { add_core_of = ROOT }
+					ROOT = {
+						create_wargoal = {
+							type = annex_everything
+							target = ROOT
+						}
+					}
+				}
+			}
+			else_if = {
+				limit = {
+					any_neighbor_country = {
+						num_of_controlled_states < ROOT.num_controlled_states
+						NOT = {
+							has_country_flag = our_goal_flag
+							is_in_faction_with = ROOT
+							is_puppet_of = ROOT
+							has_war_with = ROOT
+						}
+					}
+				}
+				random_other_country = {
+					limit = {
+						num_of_controlled_states < ROOT.num_controlled_states
+						NOT = {
+							has_country_flag = our_goal_flag
+							is_in_faction_with = ROOT
+							is_puppet_of = ROOT
+							has_war_with = ROOT
+						}
+					}
+					every_owned_state = { add_core_of = ROOT }
+					ROOT = {
+						create_wargoal = {
+							type = annex_everything
+							target = ROOT
+						}
+					}
+				}
+			}
+			else = {
+				random_other_country = {
+					limit = {
+						NOT = {
+							has_country_flag = our_goal_flag
+							is_in_faction_with = ROOT
+							is_puppet_of = ROOT
+							has_war_with = ROOT
+						}
+					}
+					every_owned_state = { add_core_of = ROOT }
+					ROOT = {
+						create_wargoal = {
+							type = annex_everything
+							target = ROOT
+						}
+					}
+				}
+			}
+		}
+		
 
 	}
 	focus = {

@@ -4,9 +4,8 @@ test = {
 		visible = { #If you need to check whether your complex conditions are met.
 		}
 		available = {
-			amount_taken_ideas = {
-				amount = 1
-				slots = { political_advisor army_chief navy_chief air_chief high_command theorist }
+			CND = {
+				num_of_controlled_states < ROOT.num_controlled_states
 			}
 		}
 		complete_effect = { #If you need to check whether your complex effects are working. Or if you just need to change the situation in the country with a snap of your fingers.
