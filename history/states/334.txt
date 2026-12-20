@@ -21,6 +21,8 @@ state = {
 		add_core_of = PND
 	}
 
-	provinces = { 3536 3537 3538 3539 3542 3545 }
+	provinces = {
+		3536 3538 3539 3542 3545
+	}
 	local_supplies = 0.0
 }

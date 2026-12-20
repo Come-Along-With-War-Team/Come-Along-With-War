@@ -21,6 +21,8 @@ state = {
 		add_core_of = PPP
 	}
 
-	provinces = { 5179 5180 5181 5182 5183 5184 }
+	provinces = {
+		5179 5180 5181 5182 5183
+	}
 	local_supplies = 0.0
 }

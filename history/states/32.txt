@@ -21,6 +21,8 @@ state = {
 		add_core_of = LIB
 	}
 
-	provinces = { 297 298 299 }
+	provinces = {
+		297 298 299 9609
+	}
 	local_supplies = 0.0
 }

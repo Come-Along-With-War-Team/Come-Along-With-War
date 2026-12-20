@@ -21,6 +21,8 @@ state = {
 		add_core_of = FRK
 	}
 
-	provinces = { 5030 5031 5032 5033 }
+	provinces = {
+		5030 5031 5032 5033 9585 9587
+	}
 	local_supplies = 0.0
 }

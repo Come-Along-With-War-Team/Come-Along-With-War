@@ -21,6 +21,8 @@ state = {
 		add_core_of = NAM
 	}
 
-	provinces = { 6159 6160 6161 }
+	provinces = {
+		6159 6160 6161 9570
+	}
 	local_supplies = 0.0
 }

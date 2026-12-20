@@ -20,6 +20,8 @@ state = {
 		add_core_of = GRD
 	}
 
-	provinces = { 8879 8880 8881 8882 8883 }
+	provinces = {
+		8879 8880 8881 8882 8883 9630
+	}
 	local_supplies = 0.0
 }

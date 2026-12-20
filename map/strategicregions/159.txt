@@ -2,7 +2,7 @@ strategic_region={
 	id = 159
 	name = "STRATEGICREGION_159"
 	provinces={
-		8879 8880 8881 8882 8883
+		8879 8880 8881 8882 8883 9630
 	}
 	weather = {
 		period = {

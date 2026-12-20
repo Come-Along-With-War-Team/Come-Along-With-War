@@ -21,6 +21,8 @@ state = {
 		add_core_of = OLD
 	}
 
-	provinces = { 4117 4118 4119 4120 4121 4122 4123 4124 }
+	provinces = {
+		4117 4118 4119 4120 4121 4122 4123 4124 9608
+	}
 	local_supplies = 0.0
 }

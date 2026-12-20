@@ -21,6 +21,8 @@ state = {
 		add_core_of = EMR
 	}
 
-	provinces = { 7930 7931 7932 }
+	provinces = {
+		7930 7931 7932 9596
+	}
 	local_supplies = 0.0
 }

@@ -21,6 +21,8 @@ state = {
 		add_core_of = WBY
 	}
 
-	provinces = { 6614 }
+	provinces = {
+		6614 9611
+	}
 	local_supplies = 0.0
 }

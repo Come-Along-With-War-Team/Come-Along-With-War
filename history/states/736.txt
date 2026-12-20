@@ -21,6 +21,8 @@ state = {
 		add_core_of = GMB
 	}
 
-	provinces = { 73 7081 7083 7084 7085 }
+	provinces = {
+		73 7081 7083 7084 7085 9584
+	}
 	local_supplies = 0.0
 }

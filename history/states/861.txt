@@ -20,6 +20,8 @@ state = {
 		add_core_of = WLD
 	}
 
-	provinces = { 8922 8928 }
+	provinces = {
+		8922 8928 9634 9637 9640
+	}
 	local_supplies = 0.0
 }

@@ -21,6 +21,8 @@ state = {
 		add_core_of = ICE
 	}
 
-	provinces = { 8840 8841 8842 8843 8844 8845 8846 }
+	provinces = {
+		8840 8841 8842 8843 8844 8845 8846 9563
+	}
 	local_supplies = 0.0
 }

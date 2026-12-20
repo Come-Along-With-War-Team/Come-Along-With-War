@@ -21,6 +21,8 @@ state = {
 		add_core_of = RMP
 	}
 
-	provinces = { 484 485 486 487 }
+	provinces = {
+		484 485 486 487 9592
+	}
 	local_supplies = 0.0
 }
