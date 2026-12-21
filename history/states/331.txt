@@ -21,6 +21,6 @@ state = {
 		add_core_of = SPD
 	}
 
-	provinces = { 3511 3512 3513 }
+	provinces = { 3511 3512 3513 9723 9724 }
 	local_supplies = 0.0
 }

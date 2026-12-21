@@ -21,6 +21,6 @@ state = {
 		add_core_of = FIR
 	}
 
-	provinces = { 6076 6077 6078 6079 6080 }
+	provinces = { 6076 6077 6078 6079 6080 9739 }
 	local_supplies = 0.0
 }

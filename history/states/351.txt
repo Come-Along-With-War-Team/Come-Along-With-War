@@ -22,6 +22,6 @@ state = {
 		add_core_of = RAG
 	}
 
-	provinces = { 3667 3668 3669 }
+	provinces = { 3667 3668 3669 9725 }
 	local_supplies = 0.0
 }

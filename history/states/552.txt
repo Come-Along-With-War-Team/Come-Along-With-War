@@ -21,6 +21,6 @@ state = {
 		add_core_of = BEE
 	}
 
-	provinces = { 5537 5538 }
+	provinces = { 5537 5538 9737 }
 	local_supplies = 0.0
 }

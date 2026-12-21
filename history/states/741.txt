@@ -1,7 +1,7 @@
 state = {
 	id = 741
 	name = "STATE_741"
-	manpower = 81037
+	manpower = 167689
 
 	state_category = pastoral
 	#impassable = yes
@@ -21,6 +21,8 @@ state = {
 		add_core_of = LEM
 	}
 
-	provinces = { 7109 }
+	provinces = {
+		5519 7109
+	}
 	local_supplies = 0.0
 }

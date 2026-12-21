@@ -21,6 +21,6 @@ state = {
 		add_core_of = HSE
 	}
 
-	provinces = { 7197 7198 7199 7200 7201 }
+	provinces = { 7197 7198 7199 7200 7201 9771 }
 	local_supplies = 0.0
 }

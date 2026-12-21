@@ -1,9 +1,9 @@
 state = {
 	id = 550
 	name = "STATE_550"
-	manpower = 86652
+	manpower = 154459
 
-	state_category = pastoral
+	state_category = rural
 	#impassable = yes
 
 
@@ -17,10 +17,10 @@ state = {
 	}
 
 	history = {
-		owner = LEM
-		add_core_of = LEM
+		owner = EMR
+		add_core_of = EMR
 	}
 
-	provinces = { 5519 }
+	provinces = { 7993 7994 7995 }
 	local_supplies = 0.0
 }

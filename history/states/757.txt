@@ -21,6 +21,6 @@ state = {
 		add_core_of = NUT
 	}
 
-	provinces = { 7220 }
+	provinces = { 7220 9772 }
 	local_supplies = 0.0
 }

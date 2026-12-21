@@ -21,6 +21,6 @@ state = {
 		add_core_of = ASN
 	}
 
-	provinces = { 7016 7017 }
+	provinces = { 7016 7017 9770 }
 	local_supplies = 0.0
 }

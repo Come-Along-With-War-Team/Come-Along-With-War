@@ -21,6 +21,6 @@ state = {
 		add_core_of = TFO
 	}
 
-	provinces = { 4467 4468 4469 4470 4471 }
+	provinces = { 4467 4468 4469 4470 4471 9728 }
 	local_supplies = 0.0
 }
