@@ -1,6 +1,6 @@
 characters = {
     WBY_wildberry_princess = {
-        name = "Wildberry Princess"
+        name = WBY_wildberry_princess
         portraits = {
             civilian = {
                 large = "gfx/leaders/WBY/Wildberry_Princess.dds"

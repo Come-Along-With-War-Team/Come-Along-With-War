@@ -1,6 +1,6 @@
 characters = {
     FYG_frozen_yogurt_princess = {
-        name = "Frozen Yogurt Princess"
+        name = FYG_frozen_yogurt_princess
         portraits = {
             civilian = {
                 large = "gfx/leaders/FYG/Frozen_Yogurt_Princess.dds"

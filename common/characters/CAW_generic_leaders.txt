@@ -1,6 +1,6 @@
 characters = {
 	BEE_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -14,7 +14,7 @@ characters = {
 	}
 
 	BER_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -28,7 +28,7 @@ characters = {
 	}
 
 	BND_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -42,7 +42,7 @@ characters = {
 	}
 
 	BOX_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -56,7 +56,7 @@ characters = {
 	}
 
 	BRK_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -70,7 +70,7 @@ characters = {
 	}
 
 	BTH_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -84,7 +84,7 @@ characters = {
 	}
 
 	CBE_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -98,7 +98,7 @@ characters = {
 	}
 
 	CHS_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -112,7 +112,7 @@ characters = {
 	}
 
 	CLD_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -126,7 +126,7 @@ characters = {
 	}
 
 	CRB_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -140,7 +140,7 @@ characters = {
 	}
 
 	CRY_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -154,7 +154,7 @@ characters = {
 	}
 
 	FIR_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -168,7 +168,7 @@ characters = {
 	}
 
 	FND_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -182,7 +182,7 @@ characters = {
 	}
 
 	FRK_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -196,7 +196,7 @@ characters = {
 	}
 
 	GLS_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -210,7 +210,7 @@ characters = {
 	}
 
 	GNM_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -224,7 +224,7 @@ characters = {
 	}
 
 	GOB_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -238,7 +238,7 @@ characters = {
 	}
 
 	GRC_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -252,7 +252,7 @@ characters = {
 	}
 
 	GRD_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -266,7 +266,7 @@ characters = {
 	}
 
 	HDK_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -280,7 +280,7 @@ characters = {
 	}
 
 	HRS_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -294,7 +294,7 @@ characters = {
 	}
 
 	HRT_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -308,7 +308,7 @@ characters = {
 	}
 
 	HSE_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -322,7 +322,7 @@ characters = {
 	}
 
 	HUG_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -336,7 +336,7 @@ characters = {
 	}
 
 	JNG_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -350,7 +350,7 @@ characters = {
 	}
 
 	LIB_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -364,7 +364,7 @@ characters = {
 	}
 
 	LZD_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -378,7 +378,7 @@ characters = {
 	}
 
 	MOC_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -392,7 +392,7 @@ characters = {
 	}
 
 	MSC_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -406,7 +406,7 @@ characters = {
 	}
 
 	MTH_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -420,7 +420,7 @@ characters = {
 	}
 
 	NAM_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -434,7 +434,7 @@ characters = {
 	}
 
 	NWB_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -448,7 +448,7 @@ characters = {
 	}
 
 	OCN_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -462,7 +462,7 @@ characters = {
 	}
 
 	OLD_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -476,7 +476,7 @@ characters = {
 	}
 
 	PBR_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -490,7 +490,7 @@ characters = {
 	}
 
 	PND_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -504,7 +504,7 @@ characters = {
 	}
 
 	PNT_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -518,7 +518,7 @@ characters = {
 	}
 
 	PPP_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -532,7 +532,7 @@ characters = {
 	}
 
 	PRP_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -546,7 +546,7 @@ characters = {
 	}
 
 	RAG_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -560,7 +560,7 @@ characters = {
 	}
 
 	RCK_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -574,7 +574,7 @@ characters = {
 	}
 
 	RMP_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -588,7 +588,7 @@ characters = {
 	}
 
 	SFT_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -602,7 +602,7 @@ characters = {
 	}
 
 	SHN_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -616,7 +616,7 @@ characters = {
 	}
 
 	SKL_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -630,7 +630,7 @@ characters = {
 	}
 
 	SLM_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -644,7 +644,7 @@ characters = {
 	}
 
 	SPD_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -658,7 +658,7 @@ characters = {
 	}
 
 	SPK_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -672,7 +672,7 @@ characters = {
 	}
 
 	TFO_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -686,7 +686,7 @@ characters = {
 	}
 
 	TMK_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -700,7 +700,7 @@ characters = {
 	}
 
 	VIL_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -714,7 +714,7 @@ characters = {
 	}
 
 	WDC_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -728,7 +728,7 @@ characters = {
 	}
 
 	WLD_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -742,7 +742,7 @@ characters = {
 	}
 
 	WLF_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"
@@ -756,7 +756,7 @@ characters = {
 	}
 
 	WOB_generic_leader = {
-		name = "Provisional Council"
+		name = generic_leader
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_generic_leader"

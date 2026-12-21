@@ -1,6 +1,6 @@
 characters = {
     BTP_susan_strong = {
-        name = "Susan Strong"
+        name = BTP_susan_strong
         portraits = {
             civilian = {
                 large = "gfx/leaders/BTP/Susan_Strong.dds"

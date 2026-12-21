@@ -1,6 +1,6 @@
 characters = {
     NUT_duke_of_nuts = {
-        name = "Duke of Nuts"
+        name = NUT_duke_of_nuts
         portraits = {
             civilian = {
                 large = "gfx/leaders/NUT/Duke_of_Nuts.dds"

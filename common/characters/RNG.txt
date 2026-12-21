@@ -1,6 +1,6 @@
 characters = {
     RNG_engagement_ring_princess = {
-        name = "Engagement Ring Princess"
+        name = RNG_engagement_ring_princess
         portraits = {
             civilian = {
                 large = "gfx/leaders/RNG/Engagement_Ring_Princess.dds"

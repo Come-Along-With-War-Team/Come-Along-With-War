@@ -1,6 +1,6 @@
 characters = {
     WIZ_grand_master_wizard = {
-        name = "Grand Master Wizard"
+        name = WIZ_grand_master_wizard
         portraits = {
             civilian = {
                 large = "gfx/leaders/WIZ/Grand_Master_Wizard.dds"

@@ -1,6 +1,6 @@
 characters = {
     CTN_cotton_candy_princess = {
-        name = "Cotton Candy Princess"
+        name = CTN_cotton_candy_princess
         portraits = {
             civilian = {
                 large = "gfx/leaders/CTN/Cotton_Candy_Princess.dds"

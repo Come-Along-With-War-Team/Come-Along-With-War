@@ -1,6 +1,6 @@
 characters = {
     MSH_mushroom_mayor = {
-        name = "Mushroom Mayor"
+        name = MSH_mushroom_mayor
         portraits = {
             civilian = {
                 large = "gfx/leaders/MSH/Mushroom_Mayor.dds"

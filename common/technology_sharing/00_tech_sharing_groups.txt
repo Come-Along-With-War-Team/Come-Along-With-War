@@ -12,3 +12,17 @@ technology_sharing_group = {
     }
 
 }
+technology_sharing_group = {
+
+	id = GENERIC_workers_unions_group
+	name = GENERIC_workers_unions_group
+	desc = GENERIC_workers_unions_group_desc
+	picture = GFX_idea_SOV_stakhanovite_movement
+    
+	research_sharing_per_country_bonus = 0.06
+
+    available = {
+       
+    }
+
+}

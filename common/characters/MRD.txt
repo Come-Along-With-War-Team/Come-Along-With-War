@@ -1,6 +1,6 @@
 characters = {
     MRD_head_marauder = {
-        name = "Head Marauder"
+        name = MRD_head_marauder
         portraits = {
             civilian = {
                 large = "gfx/leaders/MRD/Head_Marauder.dds"
