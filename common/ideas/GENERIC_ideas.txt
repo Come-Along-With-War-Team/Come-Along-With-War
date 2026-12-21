@@ -1,5 +1,111 @@
 ideas = {
     country = {
+		GENERIC_onstoppoble = {
+			picture = SPR_international_brigades
+			modifier = {
+				generate_wargoal_tension = -0.75
+				justify_war_goal_time = -0.25
+				army_speed_factor = 0.15
+				army_core_attack_factor = 0.1
+				army_claim_attack_factor = 0.1
+				army_core_defence_factor = 0.1
+				army_claim_defence_factor = 0.1
+				non_core_manpower = 0.25
+			}
+		}
+		GENERIC_militarism = {
+			picture = SPR_collectivized_society
+			modifier = {
+				equipment_capture_factor = 0.1
+				equipment_conversion_speed = 0.1
+				war_support_weekly_factor = 0.05
+				weekly_casualties_war_support = 0.006
+				weekly_convoys_war_support = 0.006
+				weekly_bombing_war_support = 0.006
+				supremacist_acceptance = 25
+			}
+			equipment_bonus = {
+				infantry_equipment = {
+					instant = yes
+					soft_attack = 0.1
+				}
+				support_equipment = {
+					instant = yes
+					build_cost_ic = -0.1
+				}
+			}
+		}
+		GENERIC_anarchism_and_capitalism = {
+			picture = SPR_anarchist_society
+			modifier = {
+				economy_cost_factor = -0.8
+				stability_weekly = -0.0001
+				war_support_weekly = 0.0001
+				consumer_goods_factor = 0.25
+				global_building_slots = 1
+				military_factory_donations = 1
+				industrial_factory_donations = 1
+				dockyard_donations = 1
+			}
+		}
+		GENERIC_culture_renesance = {
+			picture = gre_venerate_the_ancient_hellenes_alexander_the_great
+			modifier = {
+				party_popularity_stability_factor = 0.1
+				political_power_gain = 0.25
+			}
+		}
+		GENERIC_cult_of_heroes = {
+			picture = RAJ_military_into_the_workforce
+			modifier = {
+				grant_medal_cost_factor = -0.4
+				army_attack_speed_factor = 0.15
+				cavalry_attack_factor = 0.05
+				breakthrough_factor = 0.05
+				initiative_factor = 0.05
+			}
+		}
+		GENERIC_best_nation = {
+			picture = hun_hungarian_monarchy_fascism
+			modifier = {
+				army_leader_start_level = 1 
+				army_leader_start_attack_level = 1
+				army_leader_start_planning_level = 1 
+				army_leader_start_defense_level = 1
+				army_leader_start_logistics_level = 1 
+			}
+		}
+		GENERIC_liberalism = {
+			picture = ROM_international_relations
+			modifier = {
+				political_power_factor = 0.05
+				stability_factor = 0.05
+				compliance_growth = 0.1
+				local_factories = 0.25
+				local_resources_factor = 0.1
+				custom_modifier_tooltip = GENERIC_liberalism_tt
+			}
+		}
+		GENERIC_torth_of_thuth_lar = {
+			picture = SPR_torchbearers_of_tomorrow
+			modifier = {
+				foreign_subversive_activites = -0.35
+				enemy_operative_detection_chance_factor = 0.35
+				intel_network_gain_factor = 0.15
+				research_speed_factor = 0.05
+				experience_gain_army_unit_factor = 0.15
+			}
+		}
+		GENERIC_torth_of_thuth = {
+			picture = SPR_torchbearers_of_tomorrow
+			modifier = {
+				foreign_subversive_activites = -0.35
+				decryption_factor = 0.35
+				civilian_intel_decryption_bonus = 0.35
+				research_speed_factor = 0.05
+				experience_gain_army_unit_factor = 0.15
+			}
+		}
 		GENERIC_workers_unions = {
 			picture = PRC_urbanization_idea
 			modifier = {
