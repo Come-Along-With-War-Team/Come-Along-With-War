@@ -1,0 +1,10 @@
+scared_modifier = {
+	icon = GFX_modifier_generic_sabotage
+	
+	enemy_army_speed_factor = 0.15
+	local_factory_sabotage = 0.3
+	enemy_army_speed_factor = 0.15
+	resistance_growth = 0.1
+	resistance_target = 0.1
+
+}

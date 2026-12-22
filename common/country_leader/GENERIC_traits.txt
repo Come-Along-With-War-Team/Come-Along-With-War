@@ -43,6 +43,16 @@
 
 leader_traits = {
 	
+	constitution_guarante = {
+		random = no
+		stability_factor = 0.03
+		political_power_factor = 0.03
+		research_speed_factor = 0.03
+		surrender_limit = 0.03
+		enemy_justify_war_goal_time = 0.15
+		custom_modifier_tooltip = constitution_guarante_tt
+	}
+	
 	true_people_power = {
 		random = no
 		stability_factor = -0.15

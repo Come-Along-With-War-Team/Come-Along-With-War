@@ -1,5 +1,16 @@
 ideas = {
     country = {
+		GENERIC_power_of_single_human = {
+			picture = AFG_neutrality_graduates
+			modifier = {
+				annihilation_drift = 0.35
+				drift_defence_factor = 0.35
+				annex_cost_factor = -0.15
+				puppet_cost_factor = -0.15
+				legitimacy_gain_factor = 0.15
+				research_speed_factor = 0.04
+			}
+		}
 		GENERIC_state_of_science = {
 			picture = AFG_democratic_graduates
 			modifier = {

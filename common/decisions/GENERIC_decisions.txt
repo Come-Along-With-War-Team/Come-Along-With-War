@@ -1,25 +1,4 @@
-test = {
-	test_decision = { #Write anything you like here, and you can erase it later.
-		priority = 100
-		visible = { #If you need to check whether your complex conditions are met.
-		}
-		available = {
-			CND = {
-				num_of_controlled_states < ROOT.num_controlled_states
-			}
-		}
-		complete_effect = { #If you need to check whether your complex effects are working. Or if you just need to change the situation in the country with a snap of your fingers.
-			kill_country_leader = yes
-		}
-		remove_effect = {
-		}
-		modifier = {
-		}
-		ai_will_do = {
-			base = 0
-		}
-	}
-}
+
 inside_policy = {
 	PLAN_decision = {
 		priority = 100
@@ -64,6 +43,83 @@ GENERIC_peaseful_policy = {
 }
 GENERIC_expansionare_category = {
 	GENERIC_expansionare_decision = {
+		days_remove = 30
+		days_re_enable = 30
+		icon = generic_prepare_civil_war
+		cost = 95
+		target_array = ROOT.neighbors
+		target_trigger = {
+			FROM = {
+				NOT = {
+					has_war_with = ROOT
+					is_in_faction_with = ROOT
+					is_puppet_of = ROOT
+					is_subject_of = ROOT
+				}
+			}
+		}
+		visible = {
+			FROM = {
+				NOT = {
+					has_war_with = ROOT
+					is_in_faction_with = ROOT
+					is_puppet_of = ROOT
+					is_subject_of = ROOT
+				}
+			}
+			has_completed_focus = GENERIC_expansionare
+		}
+		available = {
+			FROM = { 
+				any_controlled_state = {
+					NOT = { is_claimed_by = ROOT }
+					any_neighbor_state = { 
+						is_controlled_by = ROOT
+						divisions_in_state = {
+							size > 1
+							state = THIS
+						}
+					}
+				}
+			}
+		}
+		complete_effect = {
+			FROM = {
+				random_controlled_state = {
+					limit = {
+						any_neighbor_state = { is_controlled_by = ROOT }
+						NOT = { is_claimed_by = ROOT }
+					}
+					add_dynamic_modifier = {
+						modifier = scared_modifier
+						scope = FROM
+						days = 35
+					}
+				}
+			}
+		}
+		remove_effect = {
+			FROM = { 
+				add_political_power = -20
+				add_popularity = {
+					ideology = THIS
+					popularity = -0.01
+				}
+				random_controlled_state = {
+					limit = {
+						has_dynamic_modifier = {
+							modifier = scared_modifier
+							scope = FROM
+						}
+						NOT = { is_claimed_by = ROOT }
+					}
+					add_claim_by = ROOT
+				}
+			}
+		}
+		ai_will_do = {
+			base = 15
+		}
 	}
 }
 GENERIC_propaganda = {
