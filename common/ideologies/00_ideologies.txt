@@ -10,8 +10,11 @@ ideologies = {
 
     rationalism = {
         types = {
-            bonnibelianism = { }
+            bonnibelianism = { can_be_randomly_selected = no }
             ducal_feudalism = { }
+			meritocracy = {}
+			anar_cap = {}
+			plutocracy = {}
         }
 
         dynamic_faction_names = { "FACTION_NAME_RATIONALISM_1" "FACTION_NAME_RATIONALISM_2" }
@@ -19,9 +22,12 @@ ideologies = {
         color = { 70 160 220 }
 
         rules = {
-            can_force_government = yes
+			can_create_collaboration_government = yes
+            can_guarantee_other_ideologies = yes
+			can_only_justify_war_on_threat_country = yes
+			can_lower_tension = yes
             can_puppet = yes
-            can_send_volunteers = yes
+            #can_send_volunteers = yes #Countries without their own focus trees can obtain this right through the general focus tree, while interesting countries can be granted this right separately. 
         }
 
         war_impact_on_world_tension = 0.5
@@ -47,7 +53,12 @@ ideologies = {
 
     supremacist = {
         types = {
+			isolationism = {} #Countries that have chosen to isolate themselves from the imperfect world in order to preserve their superior race.
+			revanchism = {}
             national_confectionism = { }
+			culture_supremacist = {} #peaceful_fascists
+			elemental = {} #Supporters of forcibly returning the OOO’s lands to the control of certain elements.
+			peaceful_fire = { can_be_randomly_selected = no } #For the fiery princess
         }
 
         dynamic_faction_names = { "FACTION_NAME_SUPREMACIST_1" "FACTION_NAME_SUPREMACIST_2" }
@@ -57,7 +68,10 @@ ideologies = {
         rules = {
             can_force_government = yes
             can_puppet = yes
-            can_send_volunteers = yes
+			can_join_opposite_factions = no
+			can_create_collaboration_government = yes
+			can_guarantee_other_ideologies = no
+            #can_send_volunteers = yes #Countries without their own focus trees can obtain this right through the general focus tree, while interesting countries can be granted this right separately.
         }
 
         war_impact_on_world_tension = 1.0
@@ -83,7 +97,11 @@ ideologies = {
 
     collectivism = {
         types = {
-            starchism = { }
+            starchism = { can_be_randomly_selected = no }
+			collective = {}
+			trunkism = { can_be_randomly_selected = no }
+			dictatorship = {}
+			anar_com = {}
         }
 
         dynamic_faction_names = { "FACTION_NAME_COLLECTIVISM_1" "FACTION_NAME_COLLECTIVISM_2" }
@@ -93,7 +111,13 @@ ideologies = {
         rules = {
             can_force_government = yes
             can_puppet = yes
-            can_send_volunteers = yes
+			can_declare_war_on_same_ideology = no
+			can_create_collaboration_government = yes
+			can_guarantee_other_ideologies = yes
+			can_generate_female_unit_leaders = yes
+			can_generate_female_country_leaders = yes
+			can_generate_female_aces = yes
+            #can_send_volunteers = yes #Countries without their own focus trees can obtain this right through the general focus tree, while interesting countries can be granted this right separately.
         }
 
         war_impact_on_world_tension = 0.75
@@ -120,6 +144,13 @@ ideologies = {
     traditionalism = {
         types = {
             despotism = { }
+			feudalism = {}
+			constitutional_monarchy = {}
+			party_time = {} #For states like the dancing bears, who live in perpetual celebration.
+			bandit = {}
+			adventure = {} #A kinder version of bandits. adventurers who fight for a good cause.
+			oligarchy = {}
+			cult = {}
         }
 
         dynamic_faction_names = { "FACTION_NAME_TRADITIONALISM_1" "FACTION_NAME_TRADITIONALISM_2" }
@@ -129,7 +160,9 @@ ideologies = {
         rules = {
             can_force_government = no
             can_puppet = yes
-            can_send_volunteers = no
+			can_lower_tension = yes
+			can_guarantee_other_ideologies = no
+			can_create_collaboration_government = yes
         }
 
         war_impact_on_world_tension = 0.2
@@ -155,7 +188,11 @@ ideologies = {
 
     annihilation = {
         types = {
-            golbian_accelerationism = { }
+			junta = {}
+			limit_expansion = {} #For states like Count Lemon, who was cruel but fairly isolated.
+			expansion = {} #For states like Gunter’s, which sought to conquer every state... that displayed glass bottles on its territory.
+			fanaticism = {} #ice king before betty return
+            golbian_accelerationism = { can_be_randomly_selected = no }
         }
 
         dynamic_faction_names = { "FACTION_NAME_ANNIHILATION_1" "FACTION_NAME_ANNIHILATION_2" }
@@ -165,7 +202,9 @@ ideologies = {
         rules = {
             can_force_government = no
             can_puppet = no
-            can_send_volunteers = no
+			can_use_kamikaze_pilots = yes
+			can_declare_war_without_wargoal_when_in_war = yes
+			can_access_market = no
         }
 
         war_impact_on_world_tension = 1.5

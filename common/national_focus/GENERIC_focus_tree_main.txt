@@ -573,11 +573,11 @@ focus_tree = {
 		x = 5
 		y = 5
 		completion_reward = {
-			add_ideas = GENERIC_rationalism
 			add_popularity = {
 				ideology = rationalism
 				popularity = 0.05
 			}
+			add_ideas = GENERIC_rationalism
 			add_to_tech_sharing_group = GENERIC_rationalism_group
 			hidden_effect = {
 				if = {
@@ -611,6 +611,11 @@ focus_tree = {
 		x = 4
 		y = 6
 		completion_reward = {
+			add_popularity = {
+				ideology = rationalism
+				popularity = 0.05
+			}
+			add_ideas = GENERIC_state_of_science
 		}
 
 	}
