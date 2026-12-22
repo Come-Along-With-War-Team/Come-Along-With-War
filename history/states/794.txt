@@ -9,7 +9,7 @@ state = {
         add_core_of = HUG
     }
 
-    provinces = { 550 3846 5978 5981 9504 }
+    provinces = { 550 }
 
     local_supplies = 0
 }

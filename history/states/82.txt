@@ -6,7 +6,6 @@ state = {
 	state_category = town
 	#impassable = yes
 
-
 	resources = {
 		aluminium = 0
 		chromium = 0
@@ -21,6 +20,6 @@ state = {
 		add_core_of = CND
 	}
 
-	provinces = { 969 970 971 972 973 3845 3847 3848 }
+	provinces = { 969 970 971 972 973 3845 3846 3847 3848 9504 }
 	local_supplies = 0.0
 }

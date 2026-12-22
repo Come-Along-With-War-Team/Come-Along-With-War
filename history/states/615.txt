@@ -21,6 +21,6 @@ state = {
 		add_core_of = LEM
 	}
 
-	provinces = { 6100 6101 6102 6103 6104 6105 6106 }
+	provinces = { 6100 6101 6102 6103 6104 6105 }
 	local_supplies = 0.0
 }

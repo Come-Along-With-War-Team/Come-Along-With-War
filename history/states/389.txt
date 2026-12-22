@@ -6,7 +6,6 @@ state = {
 	state_category = megalopolis
 	#impassable = yes
 
-
 	resources = {
 		aluminium = 0
 		chromium = 0
@@ -22,6 +21,6 @@ state = {
 		add_core_of = GOB
 	}
 
-	provinces = { 4051 4052 4053 4054 4055 4056 4057 4058 4059 4060 4061 4062 4063 4064 4065 }
+	provinces = { 4051 4052 4053 4055 4056 4057 4058 4059 4061 4062 4063 4064 }
 	local_supplies = 0.0
 }

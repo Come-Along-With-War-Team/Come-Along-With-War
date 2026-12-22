@@ -22,6 +22,6 @@ state = {
 		victory_points = { 1759 35 }
 	}
 
-	provinces = { 1748 1752 1753 1754 1759 1761 }
+	provinces = { 1748 1752 1753 1754 1759 1761 1762 6106 }
 	local_supplies = 0.0
 }

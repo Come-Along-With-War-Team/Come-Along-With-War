@@ -37,9 +37,11 @@ focus_tree = {
 			always = no
 		}
 
-		mutually_exclusive = { focus = CND_no_more_secrets }
+		mutually_exclusive = {
+			focus = CND_no_more_secrets
+		}
 
-		completion_reward = { 
+		completion_reward = {
 			add_political_power = 50
 			add_popularity = {
 				ideology = rationalism
@@ -61,9 +63,11 @@ focus_tree = {
 		x = 0
 		y = 1
 
-		prerequisite = { focus = CND_mama_knows_best }
+		prerequisite = {
+			focus = CND_mama_knows_best
+		}
 
-		completion_reward = { 
+		completion_reward = {
 			if = {
 				limit = {
 					has_dlc = "La Resistance"
@@ -83,21 +87,21 @@ focus_tree = {
 			}
 
 			reverse_add_opinion_modifier = {
-            	target = VRT
-            	modifier = CND_monitor_room_backlash
-        	}
+				target = VRT
+				modifier = CND_monitor_room_backlash
+			}
 			reverse_add_opinion_modifier = {
-            	target = LEM
-            	modifier = CND_monitor_room_backlash
-        	}
+				target = LEM
+				modifier = CND_monitor_room_backlash
+			}
 			reverse_add_opinion_modifier = {
-            	target = SLM
-            	modifier = CND_monitor_room_backlash
-        	}
+				target = SLM
+				modifier = CND_monitor_room_backlash
+			}
 			reverse_add_opinion_modifier = {
-            	target = FIR
-            	modifier = CND_monitor_room_backlash
-        	}
+				target = FIR
+				modifier = CND_monitor_room_backlash
+			}
 		}
 	}
 
@@ -111,18 +115,20 @@ focus_tree = {
 		y = 1
 
 		ai_will_do = {
-            factor = 10
-        }
+			factor = 10
+		}
 
-		prerequisite = { focus = CND_the_cooler_monitor_room }
+		prerequisite = {
+			focus = CND_the_cooler_monitor_room
+		}
 
-		completion_reward = { 
+		completion_reward = {
 			add_stability = 0.1
-			remove_idea = CND_a_house_divided_iron
+			remove_ideas = CND_a_house_divided_iron
 			reverse_add_opinion_modifier = {
-            	target = VRT
-            	modifier = CND_graveyard_shift_backlash
-        	}
+				target = VRT
+				modifier = CND_graveyard_shift_backlash
+			}
 		}
 	}
 
@@ -136,12 +142,14 @@ focus_tree = {
 		y = 1
 
 		ai_will_do = {
-            factor = 10
-        }
+			factor = 10
+		}
 
-		prerequisite = { focus = CND_silence_the_graveyard_shift }
+		prerequisite = {
+			focus = CND_silence_the_graveyard_shift
+		}
 
-		completion_reward = { 
+		completion_reward = {
 			army_experience = 15
 			swap_ideas = {
 				remove_idea = CND_thin_yellow_line
@@ -160,12 +168,14 @@ focus_tree = {
 		y = 1
 
 		ai_will_do = {
-            factor = 10
-        }
+			factor = 10
+		}
 
-		prerequisite = { focus = CND_o_captain_my_captain }
+		prerequisite = {
+			focus = CND_o_captain_my_captain
+		}
 
-		completion_reward = { 
+		completion_reward = {
 			army_experience = 25
 			recruit_character = CND_rattleballs
 			swap_ideas = {
@@ -173,6 +183,7 @@ focus_tree = {
 				add_idea = CND_gumball_shock_troops
 			}
 			#TODO add special support company “Gumball Guards”
+
 		}
 	}
 
@@ -186,17 +197,19 @@ focus_tree = {
 		y = 1
 
 		ai_will_do = {
-            factor = 10
-        }
+			factor = 10
+		}
 
-		prerequisite = { focus = CND_silence_the_graveyard_shift }
+		prerequisite = {
+			focus = CND_silence_the_graveyard_shift
+		}
 
-		completion_reward = { 
-			add_equipment = {
-        		type = infantry_equipment_1
-        		amount = 2000
-       			producer = CND
-    		}
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment_1
+				amount = 2000
+				producer = CND
+			}
 			swap_ideas = {
 				remove_idea = CND_sugar_and_circuses
 				add_idea = CND_rationed_festivals
@@ -214,32 +227,35 @@ focus_tree = {
 		y = 1
 
 		ai_will_do = {
-            factor = 10
-        }
+			factor = 10
+		}
 
-		prerequisite = { focus = CND_royal_confectionary_armory }
+		prerequisite = {
+			focus = CND_royal_confectionary_armory
+		}
 
-		completion_reward = { 
-			 capital_scope = {
-                add_extra_state_shared_building_slots = 2
-                add_building_construction = {
-                    type = arms_factory
-                    level = 2
-                    instant_build = yes
-                }
-           	 }
-			 add_tech_bonus = {
+		completion_reward = {
+			capital_scope = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_tech_bonus = {
 				name = at_bonus
 				bonus = 1
 				uses = 1
 				category = cat_anti_tank
 			}
-			add_equipment = {
-        		type = anti_tank_equipment
-        		amount = 300
-       			producer = CND
-    		}
+			add_equipment_to_stockpile = {
+				type = anti_tank_equipment
+				amount = 300
+				producer = CND
+			}
 			#TODO add MIO funds for Ball Blam Works
+
 		}
 	}
 
@@ -253,17 +269,21 @@ focus_tree = {
 		y = 1
 
 		ai_will_do = {
-            factor = 10
-        }
+			factor = 10
+		}
 
 		available = {
 			has_country_flag = CND_party_crashed
 		}
 
-		prerequisite = { focus = CND_ball_blam_ordinance }
-		prerequisite = { focus = CND_reactivate_the_gumball_guards }
+		prerequisite = {
+			focus = CND_ball_blam_ordinance
+		}
+		prerequisite = {
+			focus = CND_reactivate_the_gumball_guards
+		}
 
-		completion_reward = { 
+		completion_reward = {
 			army_experience = 10
 			439 = {
 				if = {
@@ -271,9 +291,9 @@ focus_tree = {
 						is_controlled_by = ROOT
 					}
 					add_building_construction = {
-					type = infrastructure
-					level = 1
-					instant_build = yes
+						type = infrastructure
+						level = 1
+						instant_build = yes
 					}
 				}
 			}
@@ -283,9 +303,9 @@ focus_tree = {
 						is_controlled_by = ROOT
 					}
 					add_building_construction = {
-					type = infrastructure
-					level = 1
-					instant_build = yes
+						type = infrastructure
+						level = 1
+						instant_build = yes
 					}
 				}
 			}
@@ -299,14 +319,14 @@ focus_tree = {
 			}
 
 			if = {
-                limit = {
-                        has_idea = partial_economic_mobilisation
-                }
-                add_political_power = 100
-            }
-            else = {
-                add_ideas = partial_economic_mobilisation
-            }
+				limit = {
+					has_idea = partial_economic_mobilisation
+				}
+				add_political_power = 100
+			}
+			else = {
+				add_ideas = partial_economic_mobilisation
+			}
 			set_country_flag = CND_completed_mama_knows_best
 		}
 	}
@@ -324,9 +344,11 @@ focus_tree = {
 			always = no
 		}
 
-		mutually_exclusive = { focus = CND_mama_knows_best }
+		mutually_exclusive = {
+			focus = CND_mama_knows_best
+		}
 
-		completion_reward = { 
+		completion_reward = {
 			add_stability = 0.05
 			add_popularity = {
 				ideology = traditionalism
@@ -340,7 +362,7 @@ focus_tree = {
 				remove_idea = CND_a_house_divided
 				add_idea = CND_a_house_divided_reform
 			}
-			remove_idea = CND_the_monitor_room
+			remove_ideas = CND_the_monitor_room
 		}
 	}
 
@@ -354,15 +376,17 @@ focus_tree = {
 		y = 1
 
 		ai_will_do = {
-            factor = 10
-        }
+			factor = 10
+		}
 
-		prerequisite = { focus = CND_no_more_secrets }
+		prerequisite = {
+			focus = CND_no_more_secrets
+		}
 
-		completion_reward = { 
+		completion_reward = {
 			add_stability = 0.1
 			add_political_power = 50
-			remove_idea = CND_a_house_divided_reform
+			remove_ideas = CND_a_house_divided_reform
 		}
 	}
 
@@ -376,12 +400,14 @@ focus_tree = {
 		y = 1
 
 		ai_will_do = {
-            factor = 10
-        }
+			factor = 10
+		}
 
-		prerequisite = { focus = CND_open_the_dungeon }
+		prerequisite = {
+			focus = CND_open_the_dungeon
+		}
 
-		completion_reward = { 
+		completion_reward = {
 			army_experience = 25
 			CND_finn_mertens = {
 				promote_leader = yes
@@ -403,39 +429,41 @@ focus_tree = {
 		y = 1
 
 		ai_will_do = {
-            factor = 10
-        }
+			factor = 10
+		}
 
-		prerequisite = { focus = CND_open_the_dungeon }
+		prerequisite = {
+			focus = CND_open_the_dungeon
+		}
 
-		completion_reward = { 
+		completion_reward = {
 			add_political_power = 50
 			swap_ideas = {
 				remove_idea = CND_sugar_and_circuses
 				add_idea = CND_municipal_charters
 			}
 			random_owned_controlled_state = {
-                limit = {
-                    is_core_of = CND
-                }
-                add_extra_state_shared_building_slots = 2
-                add_building_construction = {
-                    type = industrial_complex
-                    level = 2
-                    instant_build = yes
-                }
-            }
+				limit = {
+					is_core_of = CND
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
 			random_owned_controlled_state = {
-                limit = {
-                    is_core_of = CND
-                }
-                add_extra_state_shared_building_slots = 2
-                add_building_construction = {
-                    type = industrial_complex
-                    level = 2
-                    instant_build = yes
-                }
-            }
+				limit = {
+					is_core_of = CND
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
 		}
 	}
 
@@ -449,16 +477,18 @@ focus_tree = {
 		y = 1
 
 		ai_will_do = {
-            factor = 10
-        }
+			factor = 10
+		}
 
-		prerequisite = { focus = CND_open_the_dungeon }
+		prerequisite = {
+			focus = CND_open_the_dungeon
+		}
 
-		completion_reward = { 
+		completion_reward = {
 			add_war_support = 0.1
 			country_event = {
-        		id = caw_cnd.3
-    		}
+				id = caw_cnd.3
+			}
 		}
 	}
 
@@ -472,15 +502,20 @@ focus_tree = {
 		y = 1
 
 		ai_will_do = {
-            factor = 10
-        }
+			factor = 10
+		}
 
-		prerequisite = { focus = CND_royal_knight_errant }
-		prerequisite = { focus = CND_sugar_carta }
-		prerequisite = { focus = CND_favor_for_bonnie }
+		prerequisite = {
+			focus = CND_royal_knight_errant
+		}
+		prerequisite = {
+			focus = CND_sugar_carta
+		}
+		prerequisite = {
+			focus = CND_favor_for_bonnie
+		}
 
-
-		completion_reward = { 
+		completion_reward = {
 			army_experience = 15
 			swap_ideas = {
 				remove_idea = CND_loyal_volunteers
@@ -499,87 +534,89 @@ focus_tree = {
 		y = 1
 
 		ai_will_do = {
-            factor = 10
-        }
+			factor = 10
+		}
 
-		prerequisite = { focus = CND_guards_of_the_free_realm }
+		prerequisite = {
+			focus = CND_guards_of_the_free_realm
+		}
 
-		completion_reward = { 
+		completion_reward = {
 			if = {
-                limit = {
-                    OR = {
-                        has_idea = limited_conscription
-                        has_idea = extensive_conscription
-                    }
-                }
-                add_manpower = 15000
-            }
-            else = {
-                add_ideas = limited_conscription
-            }
+				limit = {
+					OR = {
+						has_idea = limited_conscription
+						has_idea = extensive_conscription
+					}
+				}
+				add_manpower = 15000
+			}
+			else = {
+				add_ideas = limited_conscription
+			}
 
 			if = {
-                limit = {
-                    NOT = {
-                        has_template = "Candy Militia"
-                    }
-                }
-                division_template = {
-                    name = "Candy Militia"
-                    regiments = {
-                        militia = {
-                            x = 0
-                            y = 0
-                        }
-                        militia = {
-                            x = 0
-                            y = 1
-                        }
-                        militia = {
-                            x = 0
-                            y = 2
-                        }
-                        militia = {
-                            x = 1
-                            y = 0
-                        }
-                        militia = {
-                            x = 1
-                            y = 1
-                        }
-                        militia = {
-                            x = 1
-                            y = 2
-                        }
+				limit = {
+					NOT = {
+						has_template = "Candy Militia"
+					}
+				}
+				division_template = {
+					name = "Candy Militia"
+					regiments = {
 						militia = {
-                            x = 2
-                            y = 0
-                        }
+							x = 0
+							y = 0
+						}
 						militia = {
-                            x = 2
-                            y = 1
-                        }
+							x = 0
+							y = 1
+						}
 						militia = {
-                            x = 2
-                            y = 2
-                        }
-                    }
-                }
-            }
-            capital_scope = {
-                create_unit = {
-                    division = "name = \"Candy Militia\" division_template = \"Candy Militia\" start_experience_factor = 0.75"
-                    owner = ROOT
-                }
+							x = 0
+							y = 2
+						}
+						militia = {
+							x = 1
+							y = 0
+						}
+						militia = {
+							x = 1
+							y = 1
+						}
+						militia = {
+							x = 1
+							y = 2
+						}
+						militia = {
+							x = 2
+							y = 0
+						}
+						militia = {
+							x = 2
+							y = 1
+						}
+						militia = {
+							x = 2
+							y = 2
+						}
+					}
+				}
+			}
+			capital_scope = {
 				create_unit = {
-                    division = "name = \"Candy Militia\" division_template = \"Candy Militia\" start_experience_factor = 0.75"
-                    owner = ROOT
-                }
+					division = "name = \"Candy Militia\" division_template = \"Candy Militia\" start_experience_factor = 0.75"
+					owner = ROOT
+				}
 				create_unit = {
-                    division = "name = \"Candy Militia\" division_template = \"Candy Militia\" start_experience_factor = 0.75"
-                    owner = ROOT
-                }
-            }
+					division = "name = \"Candy Militia\" division_template = \"Candy Militia\" start_experience_factor = 0.75"
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"Candy Militia\" division_template = \"Candy Militia\" start_experience_factor = 0.75"
+					owner = ROOT
+				}
+			}
 		}
 	}
 
@@ -593,16 +630,18 @@ focus_tree = {
 		y = 1
 
 		ai_will_do = {
-            factor = 10
-        }
+			factor = 10
+		}
 
 		available = {
 			has_country_flag = CND_party_crashed
 		}
 
-		prerequisite = { focus = CND_call_of_the_commons }
+		prerequisite = {
+			focus = CND_call_of_the_commons
+		}
 
-		completion_reward = { 
+		completion_reward = {
 			army_experience = 10
 			439 = {
 				if = {
@@ -610,9 +649,9 @@ focus_tree = {
 						is_controlled_by = ROOT
 					}
 					add_building_construction = {
-					type = infrastructure
-					level = 1
-					instant_build = yes
+						type = infrastructure
+						level = 1
+						instant_build = yes
 					}
 				}
 			}
@@ -622,13 +661,14 @@ focus_tree = {
 						is_controlled_by = ROOT
 					}
 					add_building_construction = {
-					type = infrastructure
-					level = 1
-					instant_build = yes
+						type = infrastructure
+						level = 1
+						instant_build = yes
 					}
 				}
 			}
 			#TODO add forts once we have a finalized version of map provinces 
+
 
 			add_tech_bonus = {
 				name = engineering_bonus
@@ -656,32 +696,34 @@ focus_tree = {
 		y = 1
 
 		ai_will_do = {
-            factor = 10
-        }
+			factor = 10
+		}
 
-		prerequisite = { focus = CND_the_pink_line focus = CND_beyond_the_pink_wall }
+		prerequisite = {
+			focus = CND_the_pink_line
+			focus = CND_beyond_the_pink_wall
+		}
 
-
-		completion_reward = { 
+		completion_reward = {
 			if = {
-                limit = {
-                    is_in_faction = no
-                }
-                create_faction_from_template = {
-                    template = faction_template_defensive_democratic
-                    name = CND_faction_candy_coalition
-                }
-            }
-            if = {
-                limit = {
-                    NUT = {
-                        exists = yes
-                        is_in_faction = no
-                        is_subject = no
-                    }
-                }
-                add_to_faction = NUT
-            }
+				limit = {
+					is_in_faction = no
+				}
+				create_faction_from_template = {
+					template = faction_template_defensive_democratic
+					name = CND_faction_candy_coalition
+				}
+			}
+			if = {
+				limit = {
+					NUT = {
+						exists = yes
+						is_in_faction = no
+						is_subject = no
+					}
+				}
+				add_to_faction = NUT
+			}
 		}
 	}
 }

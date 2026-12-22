@@ -14,7 +14,6 @@ state = {
 		rubber = 0
 		steel = 0
 		tungsten = 0
-		
 	}
 
 	history = {
@@ -22,6 +21,6 @@ state = {
 		add_core_of = HUG
 	}
 
-	provinces = { 1012 1013 1014 1015 1016 1017 }
+	provinces = { 1012 1013 1014 1015 1016 1017 3652 3653 3656 }
 	local_supplies = 0.0
 }

@@ -9,7 +9,7 @@ state = {
         add_core_of = VRT
     }
 
-    provinces = { 1749 1750 1756 1758 1762 }
+    provinces = { 1756 }
 
     local_supplies = 0
 }

@@ -21,6 +21,6 @@ state = {
 		add_core_of = CND
 	}
 
-	provinces = { 2472 2473 2474 2475 2476 2477 2478 }
+	provinces = { 2472 2473 2474 2475 2476 2477 2478 4925 4926 4928 4929 4932 }
 	local_supplies = 0.0
 }
