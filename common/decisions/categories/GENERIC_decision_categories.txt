@@ -10,6 +10,34 @@ inside_policy = {
 	picture = GFX_decision_cat_generic_test
 
 }
+change_ideology_category = {
+	icon = generic_crisis
+	priority = 90
+	visible = {
+		OR = {
+			AND = {
+				has_government = rationalism
+				rationalism < 0.75
+			}
+			AND = {
+				has_government = supremacist
+				supremacist < 0.75
+			}
+			AND = {
+				has_government = collectivism
+				collectivism < 0.75
+			}
+			AND = {
+				has_government =  traditionalism
+				 traditionalism < 0.75
+			}
+			AND = {
+				has_government = annihilation
+				annihilation < 0.75
+			}
+		}
+	}
+}
 GENERIC_peaseful_policy = {
 	icon = power_struggle
 	priority = 75

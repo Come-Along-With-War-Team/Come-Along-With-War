@@ -34,11 +34,11 @@ ideologies = {
         faction_impact_on_world_tension = 0.2
 
         modifiers = {
-            stability_factor = 0.15
-            research_speed_factor = 0.15
-            war_support_factor = -0.20
+            stability_factor = 0.1
+            research_speed_factor = 0.1
+            war_support_factor = -0.15
             conscription_factor = -0.15
-            drift_defence_factor = 0.25
+            drift_defence_factor = 0.2
         }
     }
 
@@ -78,11 +78,11 @@ ideologies = {
         faction_impact_on_world_tension = 1.0
 
         modifiers = {
-            war_support_factor = 0.20
-            breakthrough_factor = 0.15
-            justify_war_goal_time = -0.30
+            war_support_factor = 0.15
+            breakthrough_factor = 0.08
+            justify_war_goal_time = -0.1
             generate_wargoal_tension = -0.20
-            send_volunteers_tension = -0.10
+            send_volunteers_tension = -0.20
         }
     }
 
@@ -124,11 +124,11 @@ ideologies = {
         faction_impact_on_world_tension = 0.5
 
         modifiers = {
-            army_org_regain = 0.20
+            army_org_regain = 0.08
             conscription = 0.02
-            land_reinforce_rate = 0.15
+            land_reinforce_rate = 0.1
             stability_factor = -0.10
-            subversive_activites_upkeep = -0.25
+            subversive_activites_upkeep = -0.3
         }
     }
 
@@ -169,11 +169,11 @@ ideologies = {
         faction_impact_on_world_tension = 0.2
 
         modifiers = {
-            army_core_defence_factor = 0.25
-            max_dig_in = 10
-            mobilization_speed = -0.25
+            army_core_defence_factor = 0.2
+            max_dig_in = 5
+            mobilization_speed = -0.2
             generate_wargoal_tension = 0.40
-            stability_weekly = 0.0002
+            stability_weekly = 0.0001
         }
     }
 
@@ -211,11 +211,11 @@ ideologies = {
         faction_impact_on_world_tension = 2.0
 
         modifiers = {
-            war_support_factor = 0.30
-            justify_war_goal_time = -0.50
+            war_support_factor = 0.2
+            justify_war_goal_time = -0.30
             trade_laws_cost_factor = 1.00
-            attrition_for_controller = 0.20
-            consumer_goods_factor = -1.0
+            attrition_for_controller = 0.15
+            consumer_goods_factor = -0.2
         }
     }
 }

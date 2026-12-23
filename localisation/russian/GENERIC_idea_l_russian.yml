@@ -10,6 +10,8 @@
  GENERIC_one_nation1_desc: ""
  GENERIC_federalism2: "Федерация"
  GENERIC_federalism2_desc: ""
+ generic_complete_plan_idea: "План выполнен"
+ generic_complete_plan_idea_desc: "Ура, товарищи!"
  GENERIC_unite_territory2: "Унитарное государство"
  GENERIC_unite_territory2_desc: ""
  GENERIC_religion_tt: "\nПозволяет в кратчайшие сроки начинать священные войны против тех стран, которые вторгунтся на территорию верующих, даже если они сами принадлежат к той же вере"

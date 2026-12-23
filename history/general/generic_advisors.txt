@@ -4,7 +4,611 @@
 # Political advisors
 every_possible_country = {
 	limit = {
+		OR = {
+			has_government = collectivism
+			has_government = supremacist
+		}
+	}
+	generate_character = {
+		token_base = generic_ideological_crusader # token will be TAG_token_base
+		advisor = {
+			slot = political_advisor
+			traits = { ideological_crusader }
+			available = {
+				NOT = { 
+					has_idea_with_trait = rationalist
+					has_idea_with_trait = annihilationist
+				}
+			}
+			ai_will_do = {
+				factor = 1
+				
+			}
+		}
+		portraits = { 
+			army = { small = GFX_idea_generic_communist_revolutionary }
+		}
+	}
+}
+every_possible_country = {
+	limit = {
+		OR = {
+			has_government = collectivism
+			has_government = rationalism
+		}
+	}
+	generate_character = {
+		token_base = generic_silent_mule # token will be TAG_token_base
+		advisor = {
+			slot = political_advisor
+			#cost = 200
+			traits = { silent_mule }
+			available = {
+				
+			}
+			ai_will_do = {
+				factor = 1
+				
+			}
+		}
+		portraits = { 
+			army = { small = GFX_idea_generic_communist_revolutionary }
+		}
+	}
+	generate_character = {
+		token_base = generic_great_architect # token will be TAG_token_base
+		advisor = {
+			slot = political_advisor
+			traits = { great_architect }
+			available = {
+				
+			}
+			ai_will_do = {
+				factor = 1
+				
+			}
+		}
+		portraits = { 
+			army = { small = GFX_idea_generic_communist_revolutionary }
+		}
+	}
+	generate_character = {
+		token_base = generic_social_reformer # token will be TAG_token_base
+		advisor = {
+			slot = political_advisor
+			traits = { social_reformer }
+			available = {
+				
+			}
+			ai_will_do = {
+				factor = 1
+				
+			}
+		}
+		portraits = { 
+			army = { small = GFX_idea_generic_communist_revolutionary }
+		}
+	}
+	generate_character = {
+		token_base = generic_editor # token will be TAG_token_base
+		advisor = {
+			slot = political_advisor
+			traits = { editor }
+			available = {
+				
+			}
+			ai_will_do = {
+				factor = 1
+				
+			}
+		}
+		portraits = { 
+			army = { small = GFX_idea_generic_communist_revolutionary }
+		}
+	}
+}
+every_possible_country = {
+	limit = {
+		has_government = collectivism
+	}
+	generate_character = {
+		token_base = generic_proletariat_internationalist # token will be TAG_token_base
+		advisor = {
+			slot = political_advisor
+			#cost = 200
+			traits = { proletariat_internationalist }
+			available = {
+				
+			}
+			ai_will_do = {
+				factor = 1
+				
+			}
+		}
+		portraits = { 
+			army = { small = GFX_idea_generic_communist_revolutionary }
+		}
+	}
+	generate_character = {
+		token_base = generic_revolutionary_general # token will be TAG_token_base
+		advisor = {
+			slot = army_chief
+			cost = 200
+			traits = { revolutionary_general }
+			available = {
+				
+			}
+			ai_will_do = {
+				factor = 1
+				
+			}
+		}
+		portraits = { 
+			army = { small = GFX_idea_generic_communist_revolutionary }
+		}
+	}
+	generate_character = {
+		token_base = generic_red_army_organizer # token will be TAG_token_base
+		advisor = {
+			slot = army_chief
+			cost = 200
+			traits = { red_army_organizer }
+			available = {
+				
+			}
+			ai_will_do = {
+				factor = 1
+				
+			}
+		}
+		portraits = { 
+			army = { small = GFX_idea_generic_communist_revolutionary }
+		}
+	}
+	generate_character = {
+		token_base = generic_reluctant_interventionist # token will be TAG_token_base
+		advisor = {
+			slot = army_chief
+			cost = 200
+			traits = { reluctant_interventionist }
+			available = {
+				
+			}
+			ai_will_do = {
+				factor = 1
+				
+			}
+		}
+		portraits = { 
+			army = { small = GFX_idea_generic_communist_revolutionary }
+		}
+	}
+	generate_character = {
+		token_base = generic_ambitious_union_boss # token will be TAG_token_base
+		advisor = {
+			slot = political_advisor
+			#cost = 200
+			traits = { ambitious_union_boss }
+			available = {
+				
+			}
+			ai_will_do = {
+				factor = 1
+				
+			}
+		}
+		portraits = { 
+			army = { small = GFX_idea_generic_communist_revolutionary }
+		}
+	}
+}
+every_possible_country = {
+	limit = {
+		OR = {
+			has_government = supremacist
+			has_government = annihilation
+		}
+	}
+	generate_character = {
+		token_base = generic_archon_basileus # token will be TAG_token_base
+		advisor = {
+			slot = political_advisor
+			cost = 200
+			traits = { archon_basileus }
+			available = {
+				
+			}
+			ai_will_do = {
+				factor = 1
+				
+			}
+		}
+		portraits = { 
+			army = { small = GFX_idea_generic_communist_revolutionary }
+		}
+	}
+	generate_character = {
+		token_base = generic_nationalist_symbol # token will be TAG_token_base
+		advisor = {
+			slot = political_advisor
+			cost = 200
+			traits = { nationalist_symbol }
+			available = {
+				
+			}
+			ai_will_do = {
+				factor = 1
+				
+			}
+		}
+		portraits = { 
+			army = { small = GFX_idea_generic_communist_revolutionary }
+		}
+	}
+	generate_character = {
+		token_base = generic_great_war_hero # token will be TAG_token_base
+		advisor = {
+			slot = army_chief
+			cost = 200
+			traits = { great_war_hero }
+			available = {
+				
+			}
+			ai_will_do = {
+				factor = 1
+				
+			}
+		}
+		portraits = { 
+			army = { small = GFX_idea_generic_communist_revolutionary }
+		}
+	}
+	generate_character = {
+		token_base = generic_propaganda_bungler # token will be TAG_token_base
+		advisor = {
+			slot = political_advisor
+			#cost = 200
+			traits = { propaganda_bungler }
+			available = {
+				
+			}
+			ai_will_do = {
+				factor = 1
+				
+			}
+		}
+		portraits = { 
+			army = { small = GFX_idea_generic_communist_revolutionary }
+		}
+	}
+	generate_character = {
+		token_base = generic_national_integralist # token will be TAG_token_base
+		advisor = {
+			slot = political_advisor
+			cost = 250
+			traits = { national_integralist }
+			available = {
+				
+			}
+			ai_will_do = {
+				factor = 1
+				
+			}
+		}
+		portraits = { 
+			army = { small = GFX_idea_generic_communist_revolutionary }
+		}
+	}
+	generate_character = {
+		token_base = generic_hawk # token will be TAG_token_base
+		advisor = {
+			slot = army_chief
+			#cost = 200
+			traits = { hawk }
+			available = {
+				
+			}
+			ai_will_do = {
+				factor = 1
+				
+			}
+		}
+		portraits = { 
+			army = { small = GFX_idea_generic_communist_revolutionary }
+		}
+	}
+}
+every_possible_country = {
+	limit = {
+		has_government = supremacist
+	}
+	generate_character = {
+		token_base = generic_syncretic_revanchist # token will be TAG_token_base
+		advisor = {
+			slot = army_chief
+			cost = 200
+			traits = { syncretic_revanchist }
+			available = {
+				
+			}
+			ai_will_do = {
+				factor = 1
+				
+			}
+		}
+		portraits = { 
+			army = { small = GFX_idea_generic_communist_revolutionary }
+		}
+	}
+	generate_character = {
+		token_base = generic_retired_officer # token will be TAG_token_base
+		advisor = {
+			slot = army_chief
+			#cost = 200
+			traits = { retired_officer }
+			available = {
+				
+			}
+			ai_will_do = {
+				factor = 1
+				
+			}
+		}
+		portraits = { 
+			army = { small = GFX_idea_generic_communist_revolutionary }
+		}
+	}
+}
+every_possible_country = {
+	limit = {
+		has_government = rationalism
+	}
+	generate_character = {
+		token_base = generic_nuclear_scientist # token will be TAG_token_base
+		advisor = {
+			slot = political_advisor
+			#cost = 200
+			traits = { nuclear_scientist }
+			available = {
+				
+			}
+			ai_will_do = {
+				factor = 1
+				
+			}
+		}
+		portraits = { 
+			army = { small = GFX_idea_generic_communist_revolutionary }
+		}
+	}
+	generate_character = {
+		token_base = generic_rocket_scientist # token will be TAG_token_base
+		advisor = {
+			slot = political_advisor
+			#cost = 200
+			traits = { rocket_scientist }
+			available = {
+				
+			}
+			ai_will_do = {
+				factor = 1
+				
+			}
+		}
+		portraits = { 
+			army = { small = GFX_idea_generic_communist_revolutionary }
+		}
+	}
+	generate_character = {
+		token_base = generic_tenacious_negotiator # token will be TAG_token_base
+		advisor = {
+			slot = political_advisor
+			#cost = 200
+			traits = { tenacious_negotiator }
+			available = {
+				
+			}
+			ai_will_do = {
+				factor = 1
+				
+			}
+		}
+		portraits = { 
+			army = { small = GFX_idea_generic_communist_revolutionary }
+		}
+	}
+	generate_character = {
+		token_base = generic_technocrat # token will be TAG_token_base
+		advisor = {
+			slot = political_advisor
+			#cost = 200
+			traits = { technocrat }
+			available = {
+				
+			}
+			ai_will_do = {
+				factor = 1
+				
+			}
+		}
+		portraits = { 
+			army = { small = GFX_idea_generic_communist_revolutionary }
+		}
+	}
+}
+every_possible_country = {
+	limit = {
 		NOT = { TAG = CND }
+	}
+	generate_character = {
+		token_base = generic_quartermaster_general # token will be TAG_token_base
+		advisor = {
+			slot = political_advisor
+			traits = { quartermaster_general }
+			available = {
+				
+			}
+			ai_will_do = {
+				factor = 0
+				
+			}
+		}
+		portraits = { 
+			army = { small = GFX_idea_generic_communist_revolutionary }
+		}
+	}
+	generate_character = {
+		token_base = generic_armaments_organizer # token will be TAG_token_base
+		advisor = {
+			slot = political_advisor
+			traits = { armaments_organizer }
+			available = {
+				
+			}
+			ai_will_do = {
+				factor = 0
+				
+			}
+		}
+		portraits = { 
+			army = { small = GFX_idea_generic_communist_revolutionary }
+		}
+	}
+	generate_character = {
+		token_base = generic_fortification_engineer # token will be TAG_token_base
+		advisor = {
+			slot = political_advisor
+			traits = { fortification_engineer }
+			available = {
+				
+			}
+			ai_will_do = {
+				factor = 0
+				
+			}
+		}
+		portraits = { 
+			army = { small = GFX_idea_generic_communist_revolutionary }
+		}
+	}
+	generate_character = {
+		token_base = generic_smooth_talking_charmer # token will be TAG_token_base
+		advisor = {
+			slot = political_advisor
+			traits = { smooth_talking_charmer }
+			available = {
+				
+			}
+			ai_will_do = {
+				factor = 0
+				
+			}
+		}
+		portraits = { 
+			army = { small = GFX_idea_generic_communist_revolutionary }
+		}
+	}
+	generate_character = {
+		token_base = generic_backroom_backstabber # token will be TAG_token_base
+		advisor = {
+			slot = political_advisor
+			traits = { backroom_backstabber }
+			available = {
+				
+			}
+			ai_will_do = {
+				factor = 0
+				
+			}
+		}
+		portraits = { 
+			army = { small = GFX_idea_generic_communist_revolutionary }
+		}
+	}
+	generate_character = {
+		token_base = generic_prince_of_terror # token will be TAG_token_base
+		advisor = {
+			slot = political_advisor
+			traits = { prince_of_terror }
+			available = {
+				
+			}
+			ai_will_do = {
+				factor = 0
+				
+			}
+		}
+		portraits = { 
+			army = { small = GFX_idea_generic_communist_revolutionary }
+		}
+	}
+	generate_character = {
+		token_base = generic_compassionate_gentleman # token will be TAG_token_base
+		advisor = {
+			slot = political_advisor
+			traits = { compassionate_gentleman }
+			available = {
+				
+			}
+			ai_will_do = {
+				factor = 0
+				
+			}
+		}
+		portraits = { 
+			army = { small = GFX_idea_generic_communist_revolutionary }
+		}
+	}
+	generate_character = {
+		token_base = generic_economist # token will be TAG_token_base
+		advisor = {
+			slot = political_advisor
+			traits = { economist }
+			available = {
+				
+			}
+			ai_will_do = {
+				factor = 0
+				
+			}
+		}
+		portraits = { 
+			army = { small = GFX_idea_generic_communist_revolutionary }
+		}
+	}
+	generate_character = {
+		token_base = generic_silent_workhorse # token will be TAG_token_base
+		advisor = {
+			slot = political_advisor
+			traits = { silent_workhorse }
+			available = {
+				
+			}
+			ai_will_do = {
+				factor = 0
+				
+			}
+		}
+		portraits = { 
+			army = { small = GFX_idea_generic_communist_revolutionary }
+		}
+	}
+	generate_character = {
+		token_base = generic_popular_figurehead # token will be TAG_token_base
+		advisor = {
+			slot = political_advisor
+			traits = { popular_figurehead }
+			available = {
+				
+			}
+			ai_will_do = {
+				factor = 0
+				
+			}
+		}
+		portraits = { 
+			army = { small = GFX_idea_generic_communist_revolutionary }
+		}
 	}
 	generate_character = {
 		token_base = generic_traditionalist # token will be TAG_token_base
