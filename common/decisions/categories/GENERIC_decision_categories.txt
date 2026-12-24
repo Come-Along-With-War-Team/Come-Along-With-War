@@ -38,9 +38,10 @@ change_ideology_category = {
 		}
 	}
 }
-GENERIC_peaseful_policy = {
+GENERIC_peaseful_policy_сategory = {
 	icon = power_struggle
-	priority = 75
+	priority = 100
+	visible_when_empty = yes
 	visible = { has_completed_focus = GENERIC_peaseful_policy }
 }
 GENERIC_expansionare_category = {

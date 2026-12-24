@@ -59,3 +59,42 @@ country_event = {
 		add_stability = 0.02
 	}
 }
+country_event = {
+	id = caww.4
+	title = caww.4.t
+	desc = caww.4.d
+	picture = GFX_report_event_generic_photo
+    is_triggered_only = yes
+
+	option = {
+		name = caww.4.a
+		ai_chance = {
+			base = 1
+			modifier = {
+				strength_ratio = {
+					tag = ROOT
+					ratio < 1
+				}
+				add = 10
+			}
+		}
+		random_owned_state = {
+			limit = {
+				has_state_flag = target_state_flag
+			}
+			clr_state_flag = target_state_flag
+			transfer_state_to = FROM
+			add_compliance = 65
+		}
+		add_war_support = -0.01
+		FROM = { country_event = yes.1 }
+	}
+	option = {
+		name = caww.4.b
+		ai_chance = {
+			base = 1
+		}
+		add_political_power = -80
+		FROM = { country_event = no.1 }
+	}
+}

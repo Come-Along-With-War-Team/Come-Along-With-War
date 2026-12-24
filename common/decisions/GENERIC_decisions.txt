@@ -40,6 +40,493 @@ inside_policy = {
 	}
 }
 GENERIC_peaseful_policy = {
+	GENERIC_ideological_pressure = {
+		days_remove = 25
+		days_re_enable = 1
+		icon = eng_propaganda_campaigns
+		cost = 65
+		target_array = ROOT.neighbors
+		target_trigger = {
+			FROM = {
+				NOT = {
+					has_war_with = ROOT
+					is_in_faction_with = ROOT
+					is_puppet_of = ROOT
+					is_subject_of = ROOT
+				}
+			}
+		}
+		visible = {
+			FROM = {
+				has_opinion = {
+					target = ROOT
+					value > 49
+				}
+				NOT = { has_government = ROOT } 
+			}
+		}
+		available = {
+			thirty_popularity = yes
+			has_stability > 0.35
+			check_variable = {
+				var = pressure_var@FROM
+				value < 100
+			}
+		}
+		complete_effect = {
+			FROM = {
+				custom_effect_tooltip = pressure_tooltip
+			}
+		}
+		remove_effect = {
+			ROOT = {
+				FROM = {
+					add_popularity = {
+						ideology = ROOT
+						popularity = 0.04
+					}
+				}
+				if = {
+					limit = {
+						NOT = { has_variable = pressure_var@FROM }
+					}
+					set_variable = {
+						var = pressure_var@FROM
+						value = 10
+						tooltip = set_pressure_var
+					}
+				}
+				else = {
+					add_to_variable = {
+						var = pressure_var@FROM
+						value = 10
+						tooltip = set_pressure_var
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			base = 1
+			modifier = {
+				add = -50
+				is_historical_focus_on = yes
+			}
+		}
+	}
+	GENERIC_political_pressure = {
+		days_remove = 25
+		days_re_enable = 1
+		icon = generic_speech
+		cost = 100
+		target_array = ROOT.neighbors
+		target_trigger = {
+			FROM = {
+				NOT = {
+					has_war_with = ROOT
+					is_in_faction_with = ROOT
+					is_puppet_of = ROOT
+					is_subject_of = ROOT
+				}
+			}
+		}
+		visible = {
+			FROM = {
+				has_opinion = {
+					target = ROOT
+					value > 49
+				}
+			}
+		}
+		available = {
+			political_power_daily > 0.5
+			has_stability > 0.35
+			check_variable = {
+				var = pressure_var@FROM
+				value < 100
+			}
+		}
+		complete_effect = {
+			FROM = {
+				custom_effect_tooltip = pressure_tooltip
+			}
+		}
+		modifier = { political_power_cost = 0.5 }
+		remove_effect = {
+			ROOT = {
+				FROM = {
+					add_political_power = -35
+				}
+				if = {
+					limit = {
+						NOT = { has_variable = pressure_var@FROM }
+					}
+					set_variable = {
+						var = pressure_var@FROM
+						value = 10
+						tooltip = set_pressure_var
+					}
+				}
+				else = {
+					add_to_variable = {
+						var = pressure_var@FROM
+						value = 10
+						tooltip = set_pressure_var
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			base = 1
+			modifier = {
+				add = -50
+				is_historical_focus_on = yes
+			}
+		}
+	}
+	GENERIC_resistance_pressure = {
+		days_remove = 25
+		days_re_enable = 1
+		icon = SWI_consolidate_council_power
+		cost = 50
+		target_array = ROOT.neighbors
+		target_trigger = {
+			FROM = {
+				NOT = {
+					has_war_with = ROOT
+					is_in_faction_with = ROOT
+					is_puppet_of = ROOT
+					is_subject_of = ROOT
+				}
+			}
+		}
+		visible = {
+			FROM = {
+				has_opinion = {
+					target = ROOT
+					value > 49
+				}
+				any_owned_state = { NOT = { is_core_of = FROM } }
+			}
+		}
+		available = {
+			has_stability > 0.35
+			check_variable = {
+				var = pressure_var@FROM
+				value < 100
+			}
+		}
+		complete_effect = {
+			FROM = {
+				custom_effect_tooltip = pressure_tooltip
+			}
+		}
+		remove_effect = {
+			ROOT = {
+				FROM = {
+					random_owned_state = {
+						limit = {
+							NOT = { is_core_of = FROM }
+						}
+						add_resistance = 10
+					}
+				}
+				if = {
+					limit = {
+						NOT = { has_variable = pressure_var@FROM }
+					}
+					set_variable = {
+						var = pressure_var@FROM
+						value = 10
+						tooltip = set_pressure_var
+					}
+				}
+				else = {
+					add_to_variable = {
+						var = pressure_var@FROM
+						value = 10
+						tooltip = set_pressure_var
+					}
+				}
+			}
+			
+		}
+		ai_will_do = {
+			base = 1
+			modifier = {
+				add = -50
+				is_historical_focus_on = yes
+			}
+		}
+	}
+	GENERIC_arms_pressure = {
+		days_remove = 25
+		days_re_enable = 1
+		icon = SWI_consolidate_council_power
+		cost = 50
+		target_array = ROOT.neighbors
+		target_trigger = {
+			FROM = {
+				NOT = {
+					has_war_with = ROOT
+					is_in_faction_with = ROOT
+					is_puppet_of = ROOT
+					is_subject_of = ROOT
+				}
+			}
+		}
+		visible = {
+			FROM = {
+				has_opinion = {
+					target = ROOT
+					value > 49
+				}
+				strength_ratio = {
+					tag = ROOT
+					ratio < 1
+				}
+			}
+		}
+		available = {
+			has_war_support > 0.35
+			command_power > 29
+			check_variable = {
+				var = pressure_var@FROM
+				value < 100
+			}
+		}
+		complete_effect = {
+			add_command_power = -30
+			FROM = {
+				custom_effect_tooltip = pressure_tooltip
+			}
+		}
+		remove_effect = {
+			ROOT = {
+				FROM = {
+					add_war_support = -0.01
+				}
+				if = {
+					limit = {
+						NOT = { has_variable = pressure_var@FROM }
+					}
+					set_variable = {
+						var = pressure_var@FROM
+						value = 10
+						tooltip = set_pressure_var
+					}
+				}
+				else = {
+					add_to_variable = {
+						var = pressure_var@FROM
+						value = 10
+						tooltip = set_pressure_var
+					}
+				}
+			}
+			
+		}
+		ai_will_do = {
+			base = 1
+			modifier = {
+				add = -50
+				is_historical_focus_on = yes
+			}
+		}
+	}
+	GENERIC_mind_pressure = {
+		days_remove = 25
+		days_re_enable = 1
+		icon = SWI_consolidate_council_power
+		cost = 85
+		target_array = ROOT.neighbors
+		target_trigger = {
+			FROM = {
+				NOT = {
+					has_war_with = ROOT
+					is_in_faction_with = ROOT
+					is_puppet_of = ROOT
+					is_subject_of = ROOT
+				}
+			}
+		}
+		visible = {
+			FROM = {
+				has_opinion = {
+					target = ROOT
+					value > 49
+				}
+				OR = {
+					all_neighbor_country = { TAG = ROOT }
+					all_other_country = {
+						OR = {
+							is_embargoing = FROM
+							has_war_with = FROM
+							is_puppet_of = FROM
+						}
+					}
+				}
+			}
+		}
+		available = {
+			check_variable = {
+				var = pressure_var@FROM
+				value < 100
+			}
+		}
+		complete_effect = {
+			FROM = {
+				custom_effect_tooltip = pressure_tooltip
+			}
+		}
+		remove_effect = {
+			ROOT = {
+				FROM = {
+					add_stability = -0.01
+				}
+				if = {
+					limit = {
+						NOT = { has_variable = pressure_var@FROM }
+					}
+					set_variable = {
+						var = pressure_var@FROM
+						value = 10
+						tooltip = set_pressure_var
+					}
+				}
+				else = {
+					add_to_variable = {
+						var = pressure_var@FROM
+						value = 10
+						tooltip = set_pressure_var
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			base = 1
+			modifier = {
+				add = -50
+				is_historical_focus_on = yes
+			}
+		}
+	}
+	GENERIC_make_claim = {
+		days_remove = 25
+		days_re_enable = 1
+		icon = SWI_consolidate_council_power
+		cost = 85
+		target_array = ROOT.neighbors
+		target_trigger = {
+			FROM = {
+				NOT = {
+					has_war_with = ROOT
+					is_in_faction_with = ROOT
+					is_puppet_of = ROOT
+					is_subject_of = ROOT
+				}
+				OR = {
+				}
+			}
+		}
+		visible = {
+			check_variable = {
+				var = pressure_var@FROM
+				value > 0
+			}
+			FROM = {
+				any_owned_state = {
+					any_neighbor_state = { is_owned_by = ROOT }
+					NOT = {
+						is_core_of = ROOT
+						is_claimed_by = ROOT
+					}
+				}
+			}
+		}
+		available = {
+			has_opinion = {
+				target = ROOT
+				value > 29
+			}
+			check_variable = {
+				var = pressure_var@FROM
+				value > 90
+			}
+		}
+		complete_effect = {
+			FROM = {
+				custom_effect_tooltip = pressure_tooltip
+			}
+		}
+		remove_effect = {
+			FROM = {
+				every_owned_state = {
+					limit = {
+						any_neighbor_state = { is_owned_by = ROOT }
+						NOT = {
+							is_core_of = ROOT
+							is_claimed_by = ROOT
+						}
+					}
+					add_claim_by = ROOT
+				}
+			}
+		}
+		ai_will_do = {
+			base = 1
+			modifier = {
+				add = -50
+				is_historical_focus_on = yes
+			}
+		}
+	}
+	GENERIC_give_me_my_state = {
+		icon = generic_merge_plant_ship
+		cost = 150
+		days_remove = 100
+		visible = {
+			
+		}
+		state_target = yes
+		target_trigger = {
+			FROM = {
+				NOT = { is_owned_by = ROOT }
+				any_neighbor_state = { is_owned_by = ROOT }
+				OR = {
+					is_claimed_by = ROOT
+					is_core_of = ROOT
+				}
+			}
+		}
+		on_map_mode = map_only
+		complete_effect = {
+			FROM = {
+				set_state_flag = target_state_flag
+				owner = { country_event = caww.4 } 
+			}
+			effect_tooltip = {
+				custom_effect_tooltip = effect_tooltip_agree
+				FROM = {
+					transfer_state_to = ROOT
+					add_compliance = 65
+				}
+			}
+			custom_effect_tooltip = veroyatnost
+		}
+		available = {
+			political_power_daily > 0.1
+		}
+		modifier = {
+			political_power_cost = 0.1
+		}
+		ai_will_do = {
+			base = 0
+			modifier = {
+				is_historical_focus_on = no
+				add = 55
+			}
+		}
+	}
 }
 change_ideology_category = {
 	GENERIC_changes = {
@@ -122,7 +609,7 @@ change_ideology_category = {
 			}
 		}
 		ai_will_do = {
-			base = 1
+			base = 50
 		}
 	}
 	GENERIC_civil_war = {
@@ -135,6 +622,8 @@ change_ideology_category = {
 		}
 		available = {
 			opposition_winning = yes
+			has_capitulated = no
+			any_owned_state = { is_capital = no }
 		}
 		complete_effect = {
 			if = {
@@ -330,6 +819,10 @@ change_ideology_category = {
 		}
 		ai_will_do = {
 			base = 1
+			modifier = {
+				add = 49
+				is_historical_focus_on = no
+			}
 		}
 	}
 	GENERIC_state_party = {
