@@ -1,11 +1,10 @@
 add_namespace = caww
 
-# Intro event (fired by GMB_out_of_the_punch_bowl)
 country_event = {
 	id = caww.1
 	title = caww.1.t
 	desc = caww.1.d
-	picture = GFX_report_event_generic_photo
+	picture = GFX_report_event_generic_lands
 
 	is_triggered_only = yes
 
@@ -34,7 +33,7 @@ country_event = {
 	id = caww.2
 	title = caww.1.t
 	desc = caww.1.d
-	picture = GFX_report_event_generic_photo
+	picture = GFX_report_event_generic_lands
 	hidden = yes
     is_triggered_only = yes
 
@@ -63,7 +62,7 @@ country_event = {
 	id = caww.4
 	title = caww.4.t
 	desc = caww.4.d
-	picture = GFX_report_event_generic_photo
+	picture = GFX_report_event_generic_lands
     is_triggered_only = yes
 
 	option = {
@@ -93,6 +92,12 @@ country_event = {
 		name = caww.4.b
 		ai_chance = {
 			base = 1
+		}
+		if = {
+			limit = {
+				is_ai = no
+			}
+			set_country_flag = poshol_nahui
 		}
 		add_political_power = -80
 		FROM = { country_event = no.1 }

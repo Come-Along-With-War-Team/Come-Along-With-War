@@ -1,7 +1,16 @@
 spriteTypes = {
+	###GENERIC
 	spriteType = {
-		name = "GFX_report_event_generic_photo"
-		texturefile = "gfx/event_pictures/report_event_generic_photo.dds"
+		name = "GFX_report_event_generic_lands"
+		texturefile = "gfx/event_pictures/report_event_generic_lands.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_generic_yes"
+		texturefile = "gfx/event_pictures/report_event_generic_yes.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_generic_no"
+		texturefile = "gfx/event_pictures/report_event_generic_no.dds"
 	}
 	#############
 	###НОВОСТИ###

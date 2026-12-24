@@ -413,7 +413,7 @@ GENERIC_peaseful_policy = {
 	GENERIC_make_claim = {
 		days_remove = 25
 		days_re_enable = 1
-		icon = SWI_consolidate_council_power
+		icon = eng_trade_unions_support
 		cost = 85
 		target_array = ROOT.neighbors
 		target_trigger = {
@@ -424,8 +424,7 @@ GENERIC_peaseful_policy = {
 					is_puppet_of = ROOT
 					is_subject_of = ROOT
 				}
-				OR = {
-				}
+
 			}
 		}
 		visible = {
@@ -481,7 +480,7 @@ GENERIC_peaseful_policy = {
 		}
 	}
 	GENERIC_give_me_my_state = {
-		icon = generic_merge_plant_ship
+		icon = eng_trade_unions_demand
 		cost = 150
 		days_remove = 100
 		visible = {
@@ -521,6 +520,10 @@ GENERIC_peaseful_policy = {
 		}
 		ai_will_do = {
 			base = 0
+			modifier = {
+				FROM = { has_country_flag = poshol_nahui }
+				add = -100
+			}
 			modifier = {
 				is_historical_focus_on = no
 				add = 55

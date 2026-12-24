@@ -1,0 +1,176 @@
+add_namespace = no
+
+country_event = {
+    id = no.1
+    title = no.1.t
+	desc = {
+		name = no.1.d
+		trigger = { TAG = CND }
+	}
+	desc = {
+		name = no.1.d_2
+		trigger = { TAG = BRK }
+	}
+	desc = {
+		name = no.1.d_3
+		trigger = { TAG = BTP }
+	}
+	desc = {
+		name = no.1.d_4
+		trigger = { TAG = FIR }
+	}
+	desc = {
+		name = no.1.d_5
+		trigger = { TAG = FND }
+	}
+	desc = {
+		name = no.1.d_6
+		trigger = { TAG = GMB }
+	}
+	desc = {
+		name = no.1.d_7
+		trigger = { TAG = GOB }
+	}
+	desc = {
+		name = no.1.d_8
+		trigger = { TAG = ICE }
+	}
+	desc = {
+		name = no.1.d_9
+		trigger = { TAG = LEM }
+	}
+	desc = {
+		name = no.1.d_10
+		trigger = { TAG = MOC }
+	}
+	desc = {
+		name = no.1.d_11
+		trigger = { TAG = WBY }
+	}
+	desc = {
+		name = no.1.d_12
+		trigger = { TAG = WIZ }
+	}
+	desc = {
+		name = no.1.d_13
+		trigger = { 
+			NOT = { TAG = WIZ TAG = WBY TAG = MOC TAG = LEM TAG = ICE TAG = GOB TAG = GMB TAG = FND TAG = FIR TAG = BTP TAG = BRK TAG = CND }
+			has_government = rationalism
+		}
+	}
+	desc = {
+		name = no.1.d_14
+		trigger = { 
+			NOT = { TAG = WIZ TAG = WBY TAG = MOC TAG = LEM TAG = ICE TAG = GOB TAG = GMB TAG = FND TAG = FIR TAG = BTP TAG = BRK TAG = CND }
+			has_government = supremacist
+		}
+	}
+	desc = {
+		name = no.1.d_15
+		trigger = { 
+			NOT = { TAG = WIZ TAG = WBY TAG = MOC TAG = LEM TAG = ICE TAG = GOB TAG = GMB TAG = FND TAG = FIR TAG = BTP TAG = BRK TAG = CND }
+			has_government = collectivism
+		}
+	}
+	desc = {
+		name = no.1.d_16
+		trigger = { 
+			NOT = { TAG = WIZ TAG = WBY TAG = MOC TAG = LEM TAG = ICE TAG = GOB TAG = GMB TAG = FND TAG = FIR TAG = BTP TAG = BRK TAG = CND }
+			has_government = traditionalism
+		}
+	}
+	desc = {
+		name = no.1.d_17
+		trigger = { 
+			NOT = { TAG = WIZ TAG = WBY TAG = MOC TAG = LEM TAG = ICE TAG = GOB TAG = GMB TAG = FND TAG = FIR TAG = BTP TAG = BRK TAG = CND }
+			has_government = annihilation
+		}
+	}
+    picture = GFX_report_event_generic_no
+	
+	is_triggered_only = no
+    
+    option = {
+		name = no.1.a
+		trigger = { TAG = CND }
+	}
+	option = {
+		name = no.1.b
+		trigger = { TAG = BRK }
+	}
+	option = {
+		name = no.1.c
+		trigger = { TAG = BTP }
+	}
+	option = {
+		name = no.1.e
+		trigger = { TAG = FIR }
+	}
+	option = {
+		name = no.1.f
+		trigger = { TAG = FND }
+	}
+	option = {
+		name = no.1.g
+		trigger = { TAG = GMB }
+	}
+	option = {
+		name = no.1.i
+		trigger = { TAG = GOB }
+	}
+	option = {
+		name = no.1.j
+		trigger = { TAG = ICE }
+	}
+	option = {
+		name = no.1.k
+		trigger = { TAG = LEM }
+	}
+	option = {
+		name = no.1.m
+		trigger = { TAG = MOC }
+	}
+	option = {
+		name = no.1.n
+		trigger = { TAG = WBY }
+	}
+	option = {
+		name = no.1.o
+		trigger = { TAG = WIZ }
+	}
+	option = {
+		name = no.1.p
+		trigger = { 
+			NOT = { TAG = WIZ TAG = WBY TAG = MOC TAG = LEM TAG = ICE TAG = GOB TAG = GMB TAG = FND TAG = FIR TAG = BTP TAG = BRK TAG = CND }
+			has_government = rationalism
+		}
+	}
+	option = {
+		name = no.1.q
+		trigger = { 
+			NOT = { TAG = WIZ TAG = WBY TAG = MOC TAG = LEM TAG = ICE TAG = GOB TAG = GMB TAG = FND TAG = FIR TAG = BTP TAG = BRK TAG = CND }
+			has_government = supremacist
+		}
+	}
+	option = {
+		name = no.1.r
+		trigger = { 
+			NOT = { TAG = WIZ TAG = WBY TAG = MOC TAG = LEM TAG = ICE TAG = GOB TAG = GMB TAG = FND TAG = FIR TAG = BTP TAG = BRK TAG = CND }
+			has_government = collectivism
+		}
+	}
+	option = {
+		name = no.1.s
+		trigger = { 
+			NOT = { TAG = WIZ TAG = WBY TAG = MOC TAG = LEM TAG = ICE TAG = GOB TAG = GMB TAG = FND TAG = FIR TAG = BTP TAG = BRK TAG = CND }
+			has_government = traditionalism
+		}
+	}
+	option = {
+		name = no.1.u
+		trigger = { 
+			NOT = { TAG = WIZ TAG = WBY TAG = MOC TAG = LEM TAG = ICE TAG = GOB TAG = GMB TAG = FND TAG = FIR TAG = BTP TAG = BRK TAG = CND }
+			has_government = annihilation
+		}
+	}
+}

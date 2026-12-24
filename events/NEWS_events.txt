@@ -104,7 +104,7 @@ news_event = {
 		}
 	}
 	option = {
-		name = ooonews.1.t
+		name = ooonews.1.u
 		trigger = { 
 			NOT = { TAG = WIZ TAG = WBY TAG = MOC TAG = LEM TAG = ICE TAG = GOB TAG = GMB TAG = FND TAG = FIR TAG = BTP TAG = BRK TAG = CND }
 			has_government = annihilation
