@@ -42,6 +42,296 @@ inside_policy = {
 GENERIC_peaseful_policy = {
 }
 change_ideology_category = {
+	GENERIC_changes = {
+		days_re_enable = 105
+		icon = SOV_place_hq_exiles
+		cost = 125
+		
+		visible = {
+			popularity_50 = no
+		}
+		available = {
+			opposition_winning = yes
+		}
+		complete_effect = {
+			country_event = caww.3
+			if = {
+				limit = {
+					NOT = { has_government = traditionalism }
+					traditionalism > party_popularity@rationalism
+					traditionalism > party_popularity@collectivism
+					traditionalism > party_popularity@supremacist
+					traditionalism > party_popularity@annihilation
+				}
+				set_politics = {
+					ruling_party = traditionalism
+					elections_allowed = no
+				}
+			}
+			else_if = {
+				limit = {
+					NOT = { has_government = rationalism }
+					rationalism > party_popularity@traditionalism
+					rationalism > party_popularity@collectivism
+					rationalism > party_popularity@supremacist
+					rationalism > party_popularity@annihilation
+				}
+				set_politics = {
+					ruling_party = rationalism
+					elections_allowed = no
+				}
+			}
+			else_if = {
+				limit = {
+					NOT = { has_government = collectivism }
+					collectivism > party_popularity@traditionalism
+					collectivism > party_popularity@rationalism
+					collectivism > party_popularity@supremacist
+					collectivism > party_popularity@annihilation
+				}
+				set_politics = {
+					ruling_party = collectivism
+					elections_allowed = no
+				}
+			}
+			else_if = {
+				limit = {
+					NOT = { has_government = supremacist }
+					supremacist > party_popularity@traditionalism
+					supremacist > party_popularity@rationalism
+					supremacist > party_popularity@collectivism
+					supremacist > party_popularity@annihilation
+				}
+				set_politics = {
+					ruling_party = supremacist
+					elections_allowed = no
+				}
+			}
+			else_if = {
+				limit = {
+					NOT = { has_government = annihilation }
+					annihilation > party_popularity@traditionalism
+					annihilation > party_popularity@rationalism
+					annihilation > party_popularity@collectivism
+					annihilation > party_popularity@supremacist
+				}
+				set_politics = {
+					ruling_party = annihilation
+					elections_allowed = no
+				}
+			}
+		}
+		ai_will_do = {
+			base = 1
+		}
+	}
+	GENERIC_civil_war = {
+		days_re_enable = 105
+		icon = generic_ignite_civil_war
+		cost = 30
+		
+		visible = {
+			popularity_50 = no
+		}
+		available = {
+			opposition_winning = yes
+		}
+		complete_effect = {
+			if = {
+				limit = {
+					has_country_flag = army_with_us_flag
+					NOT = { has_government = traditionalism }
+					traditionalism > party_popularity@rationalism
+					traditionalism > party_popularity@collectivism
+					traditionalism > party_popularity@supremacist
+					traditionalism > party_popularity@annihilation
+				}
+				start_civil_war = {
+					ruling_party = traditionalism
+					ideology = ROOT
+					# Breakaway gets old ideology of ROOT
+					size = 0.7
+					keep_political_leader = yes
+					keep_political_party_members = yes
+				}
+			}
+			else_if = {
+				limit = {
+					has_country_flag = army_with_us_flag
+					NOT = { has_government = rationalism }
+					rationalism > party_popularity@traditionalism
+					rationalism > party_popularity@collectivism
+					rationalism > party_popularity@supremacist
+					rationalism > party_popularity@annihilation
+				}
+				start_civil_war = {
+					ruling_party = rationalism
+					ideology = ROOT
+					# Breakaway gets old ideology of ROOT
+					size = 0.7
+					keep_political_leader = yes
+					keep_political_party_members = yes
+				}
+			}
+			else_if = {
+				limit = {
+					has_country_flag = army_with_us_flag
+					NOT = { has_government = collectivism }
+					collectivism > party_popularity@traditionalism
+					collectivism > party_popularity@rationalism
+					collectivism > party_popularity@supremacist
+					collectivism > party_popularity@annihilation
+				}
+				start_civil_war = {
+					ruling_party = collectivism
+					ideology = ROOT
+					# Breakaway gets old ideology of ROOT
+					size = 0.7
+					keep_political_leader = yes
+					keep_political_party_members = yes
+				}
+			}
+			else_if = {
+				limit = {
+					has_country_flag = army_with_us_flag
+					NOT = { has_government = supremacist }
+					supremacist > party_popularity@traditionalism
+					supremacist > party_popularity@rationalism
+					supremacist > party_popularity@collectivism
+					supremacist > party_popularity@annihilation
+				}
+				start_civil_war = {
+					ruling_party = supremacist
+					ideology = ROOT
+					# Breakaway gets old ideology of ROOT
+					size = 0.7
+					keep_political_leader = yes
+					keep_political_party_members = yes
+				}
+			}
+			else_if = {
+				limit = {
+					has_country_flag = army_with_us_flag
+					NOT = { has_government = annihilation }
+					annihilation > party_popularity@traditionalism
+					annihilation > party_popularity@rationalism
+					annihilation > party_popularity@collectivism
+					annihilation > party_popularity@supremacist
+				}
+				start_civil_war = {
+					ruling_party = annihilation
+					ideology = ROOT
+					# Breakaway gets old ideology of ROOT
+					size = 0.7
+					keep_political_leader = yes
+					keep_political_party_members = yes
+				}
+			}
+			else_if = {
+				limit = {
+					NOT = { 
+						has_government = traditionalism
+						has_country_flag = army_with_us_flag
+					}
+					traditionalism > party_popularity@rationalism
+					traditionalism > party_popularity@collectivism
+					traditionalism > party_popularity@supremacist
+					traditionalism > party_popularity@annihilation
+				}
+				start_civil_war = {
+					ruling_party = traditionalism
+					ideology = ROOT
+					# Breakaway gets old ideology of ROOT
+					size = 0.3
+					keep_political_leader = yes
+					keep_political_party_members = yes
+				}
+			}
+			else_if = {
+				limit = {
+					NOT = { 
+						has_government = rationalism
+						has_country_flag = army_with_us_flag
+					}
+					rationalism > party_popularity@traditionalism
+					rationalism > party_popularity@collectivism
+					rationalism > party_popularity@supremacist
+					rationalism > party_popularity@annihilation
+				}
+				start_civil_war = {
+					ruling_party = rationalism
+					ideology = ROOT
+					# Breakaway gets old ideology of ROOT
+					size = 0.3
+					keep_political_leader = yes
+					keep_political_party_members = yes
+				}
+			}
+			else_if = {
+				limit = {
+					NOT = { 
+						has_government = collectivism
+						has_country_flag = army_with_us_flag
+					}
+					collectivism > party_popularity@traditionalism
+					collectivism > party_popularity@rationalism
+					collectivism > party_popularity@supremacist
+					collectivism > party_popularity@annihilation
+				}
+				start_civil_war = {
+					ruling_party = collectivism
+					ideology = ROOT
+					# Breakaway gets old ideology of ROOT
+					size = 0.3
+					keep_political_leader = yes
+					keep_political_party_members = yes
+				}
+			}
+			else_if = {
+				limit = {
+					NOT = { 
+						has_government = supremacist
+						has_country_flag = army_with_us_flag
+					}
+					supremacist > party_popularity@traditionalism
+					supremacist > party_popularity@rationalism
+					supremacist > party_popularity@collectivism
+					supremacist > party_popularity@annihilation
+				}
+				start_civil_war = {
+					ruling_party = supremacist
+					ideology = ROOT
+					# Breakaway gets old ideology of ROOT
+					size = 0.3
+					keep_political_leader = yes
+					keep_political_party_members = yes
+				}
+			}
+			else_if = {
+				limit = {
+					NOT = { 
+						has_government = annihilation
+						has_country_flag = army_with_us_flag
+					}
+					annihilation > party_popularity@traditionalism
+					annihilation > party_popularity@rationalism
+					annihilation > party_popularity@collectivism
+					annihilation > party_popularity@supremacist
+				}
+				start_civil_war = {
+					ruling_party = annihilation
+					ideology = ROOT
+					# Breakaway gets old ideology of ROOT
+					size = 0.3
+					keep_political_leader = yes
+					keep_political_party_members = yes
+				}
+			}
+		}
+		ai_will_do = {
+			base = 1
+		}
+	}
 	GENERIC_state_party = {
 		days_remove = 35
 		days_re_enable = 105
@@ -248,6 +538,28 @@ change_ideology_category = {
 			base = 0
 		}
 	}
+	GENERIC_ban_supr = {
+		days_remove = 100
+		days_re_enable = 200
+		icon = generic_police_action
+		cost = 150
+		
+		visible = {
+			supremacist < 0.15
+		}
+		available = {
+			
+		}
+		complete_effect = {
+			add_stability = -0.1
+		}
+		modifier = {
+			supremacist_drift = -0.25
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
 	GENERIC_anti_col = {
 		days_remove = 25
 		days_re_enable = 1
@@ -267,6 +579,28 @@ change_ideology_category = {
 			consumer_goods_factor = -0.05
 			drift_defence_factor = -0.05
 			collectivism_drift = -0.1
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
+	GENERIC_ban_col = {
+		days_remove = 100
+		days_re_enable = 200
+		icon = generic_police_action
+		cost = 150
+		
+		visible = {
+			collectivism < 0.15
+		}
+		available = {
+			
+		}
+		complete_effect = {
+			add_stability = -0.1
+		}
+		modifier = {
+			collectivism_drift = -0.25
 		}
 		ai_will_do = {
 			base = 0
@@ -296,6 +630,28 @@ change_ideology_category = {
 			base = 0
 		}
 	}
+	GENERIC_ban_rat = {
+		days_remove = 100
+		days_re_enable = 200
+		icon = generic_police_action
+		cost = 150
+		
+		visible = {
+			rationalism < 0.15
+		}
+		available = {
+			
+		}
+		complete_effect = {
+			add_stability = -0.1
+		}
+		modifier = {
+			rationalism_drift = -0.25
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
 	GENERIC_anti_an = {
 		days_remove = 25
 		days_re_enable = 1
@@ -320,6 +676,28 @@ change_ideology_category = {
 			base = 0
 		}
 	}
+	GENERIC_ban_an = {
+		days_remove = 100
+		days_re_enable = 200
+		icon = generic_police_action
+		cost = 150
+		
+		visible = {
+			annihilation < 0.15
+		}
+		available = {
+			
+		}
+		complete_effect = {
+			add_stability = -0.1
+		}
+		modifier = {
+			annihilation_drift = -0.25
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
 	GENERIC_anti_trad = {
 		days_remove = 25
 		days_re_enable = 1
@@ -339,6 +717,177 @@ change_ideology_category = {
 			research_speed_factor = 0.05
 			drift_defence_factor = -0.05
 			traditionalism_drift = -0.1
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
+	GENERIC_ban_tra = {
+		days_remove = 100
+		days_re_enable = 200
+		icon = generic_police_action
+		cost = 150
+		
+		visible = {
+			traditionalism < 0.15
+		}
+		available = {
+			
+		}
+		complete_effect = {
+			add_stability = -0.1
+		}
+		modifier = {
+			traditionalism_drift = -0.25
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
+	GENERIC_deal_with_politicans = {
+		days_remove = 35
+		days_re_enable = 105
+		icon = generic_political_discourse
+		cost = 100
+		
+		visible = {
+			
+		}
+		available = {
+			amount_taken_ideas = {
+				amount = 0
+				slots = { political_advisor }
+			}
+		}
+		complete_effect = {
+			add_popularity = {
+				ideology = ROOT
+				popularity = -0.2
+			}
+		}
+		modifier = {
+			drift_defence_factor = -0.2
+			
+		}
+		remove_effect = { add_stability = -0.2 }
+		ai_will_do = {
+			base = 0
+		}
+	}
+	GENERIC_deal_with_religion = {
+		days_remove = 35
+		days_re_enable = 105
+		icon = decision_CHL_grant_full_rights_to_the_mapuche
+		cost = 145
+		
+		visible = {
+			
+		}
+		available = {
+			OR = {
+				has_completed_focus = GENERIC_religion
+				has_country_leader_ideology = fanaticism
+				has_country_leader_ideology = cult
+			}
+		}
+		complete_effect = {
+			add_popularity = {
+				ideology = ROOT
+				popularity = -0.08
+			}
+		}
+		modifier = {
+			drift_defence_factor = -0.15
+			
+		}
+		remove_effect = { 
+			add_stability = -0.1
+			capital_scope = {
+				damage_building = {
+				  type = infrastructure
+				  damage = 3
+				}
+				damage_building = {
+				  type = industrial_complex
+				  damage = 2
+				}
+				damage_building = {
+				  type = arms_factory
+				  damage = 2
+				}
+			}
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
+	GENERIC_deal_with_army = {
+		days_remove = 35
+		days_re_enable = 105
+		icon = generic_prepare_civil_war
+		cost = 60
+		
+		visible = {
+			
+		}
+		available = {
+			command_power > 49
+			has_army_experience > 34
+			OR = {
+				has_offensive_war = yes
+				surrender_progress > 0.65
+				longest_war_length > 13
+				has_war_support < 0.65
+			}
+		}
+		complete_effect = {
+			add_command_power = -50
+			army_experience = -35
+			add_popularity = {
+				ideology = ROOT
+				popularity = -0.08
+			}
+		}
+		modifier = {
+			drift_defence_factor = -0.08
+			
+		}
+		remove_effect = { 
+			add_stability = -0.08
+			set_country_flag = army_with_us_flag
+			custom_effect_tooltip = GENERIC_deal_with_army_tt
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
+	GENERIC_deal_with_monarch = {
+		days_remove = 35
+		days_re_enable = 105
+		icon = eng_ally_imperialist_coup
+		cost = 200
+		
+		visible = {
+			
+		}
+		available = {
+			OR = {
+				has_country_leader_ideology = constitutional_monarchy
+				has_country_leader_ideology = ducal_feudalism
+			}
+		}
+		complete_effect = {
+			add_popularity = {
+				ideology = ROOT
+				popularity = -0.15
+			}
+		}
+		modifier = {
+			drift_defence_factor = -0.05
+			
+		}
+		remove_effect = { 
+			add_stability = 0.05
 		}
 		ai_will_do = {
 			base = 0

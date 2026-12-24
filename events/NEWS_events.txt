@@ -1,0 +1,113 @@
+add_namespace = ooonews
+
+news_event = {
+	id = ooonews.1
+	title = ooonews.1.t
+	desc = {
+		text = ooonews.1.d
+		trigger = { 
+			NOT = {	
+				TAG = CND
+				TAG = GMB
+			} 
+		}
+	}
+	desc = {
+		text = ooonews.1.d_2
+		trigger = { 
+			OR = {
+				TAG = CND
+				TAG = GMB
+			}
+		}
+	}
+	picture = GFX_news_event_111 #We can give images for world events names like this so that we don’t have to specify the path to the image. The game will simply read the vanilla .gfx to find it.
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	option = {
+		name = ooonews.1.a
+		trigger = { TAG = CND }
+	}
+	option = {
+		name = ooonews.1.b
+		trigger = { TAG = BRK }
+	}
+	option = {
+		name = ooonews.1.c
+		trigger = { TAG = BTP }
+	}
+	option = {
+		name = ooonews.1.e
+		trigger = { TAG = FIR }
+	}
+	option = {
+		name = ooonews.1.f
+		trigger = { TAG = FND }
+	}
+	option = {
+		name = ooonews.1.g
+		trigger = { TAG = GMB }
+	}
+	option = {
+		name = ooonews.1.i
+		trigger = { TAG = GOB }
+	}
+	option = {
+		name = ooonews.1.j
+		trigger = { TAG = ICE }
+	}
+	option = {
+		name = ooonews.1.k
+		trigger = { TAG = LEM }
+	}
+	option = {
+		name = ooonews.1.m
+		trigger = { TAG = MOC }
+	}
+	option = {
+		name = ooonews.1.n
+		trigger = { TAG = WBY }
+	}
+	option = {
+		name = ooonews.1.o
+		trigger = { TAG = WIZ }
+	}
+	option = {
+		name = ooonews.1.p
+		trigger = { 
+			NOT = { TAG = WIZ TAG = WBY TAG = MOC TAG = LEM TAG = ICE TAG = GOB TAG = GMB TAG = FND TAG = FIR TAG = BTP TAG = BRK TAG = CND }
+			has_government = rationalism
+		}
+	}
+	option = {
+		name = ooonews.1.q
+		trigger = { 
+			NOT = { TAG = WIZ TAG = WBY TAG = MOC TAG = LEM TAG = ICE TAG = GOB TAG = GMB TAG = FND TAG = FIR TAG = BTP TAG = BRK TAG = CND }
+			has_government = supremacist
+		}
+	}
+	option = {
+		name = ooonews.1.r
+		trigger = { 
+			NOT = { TAG = WIZ TAG = WBY TAG = MOC TAG = LEM TAG = ICE TAG = GOB TAG = GMB TAG = FND TAG = FIR TAG = BTP TAG = BRK TAG = CND }
+			has_government = collectivism
+		}
+	}
+	option = {
+		name = ooonews.1.s
+		trigger = { 
+			NOT = { TAG = WIZ TAG = WBY TAG = MOC TAG = LEM TAG = ICE TAG = GOB TAG = GMB TAG = FND TAG = FIR TAG = BTP TAG = BRK TAG = CND }
+			has_government = traditionalism
+		}
+	}
+	option = {
+		name = ooonews.1.t
+		trigger = { 
+			NOT = { TAG = WIZ TAG = WBY TAG = MOC TAG = LEM TAG = ICE TAG = GOB TAG = GMB TAG = FND TAG = FIR TAG = BTP TAG = BRK TAG = CND }
+			has_government = annihilation
+		}
+	}
+}

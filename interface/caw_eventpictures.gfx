@@ -3,4 +3,104 @@ spriteTypes = {
 		name = "GFX_report_event_generic_photo"
 		texturefile = "gfx/event_pictures/report_event_generic_photo.dds"
 	}
+	#############
+	###НОВОСТИ###
+	#############
+	
+	spriteType = {
+		name = "GFX_news_event_111"
+		texturefile = "gfx/event_pictures/news_event_111.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_112"
+		texturefile = "gfx/event_pictures/news_event_112.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_113"
+		texturefile = "gfx/event_pictures/news_event_113.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_114"
+		texturefile = "gfx/event_pictures/news_event_114.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_115"
+		texturefile = "gfx/event_pictures/news_event_115.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_116"
+		texturefile = "gfx/event_pictures/news_event_116.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_117"
+		texturefile = "gfx/event_pictures/news_event_117.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_118"
+		texturefile = "gfx/event_pictures/news_event_118.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_119"
+		texturefile = "gfx/event_pictures/news_event_119.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_120"
+		texturefile = "gfx/event_pictures/news_event_120.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_121"
+		texturefile = "gfx/event_pictures/news_event_121.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_122"
+		texturefile = "gfx/event_pictures/news_event_122.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_123"
+		texturefile = "gfx/event_pictures/news_event_123.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_124"
+		texturefile = "gfx/event_pictures/news_event_124.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_125"
+		texturefile = "gfx/event_pictures/news_event_125.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_126"
+		texturefile = "gfx/event_pictures/news_event_126.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_127"
+		texturefile = "gfx/event_pictures/news_event_127.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_128"
+		texturefile = "gfx/event_pictures/news_event_128.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_129"
+		texturefile = "gfx/event_pictures/news_event_129.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_130"
+		texturefile = "gfx/event_pictures/news_event_130.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_131"
+		texturefile = "gfx/event_pictures/news_event_131.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_132"
+		texturefile = "gfx/event_pictures/news_event_132.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_133"
+		texturefile = "gfx/event_pictures/news_event_133.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_134"
+		texturefile = "gfx/event_pictures/news_event_134.dds"
+	}
 }

@@ -46,3 +46,16 @@ country_event = {
         mark_focus_tree_layout_dirty = yes
     }
 }
+country_event = {
+	id = caww.3
+	title = caww.3.t
+	desc = caww.3.d
+	picture = GFX_report_event_generic_photo
+    is_triggered_only = yes
+
+	option = {
+		name = caww.3.a
+		add_war_support = 0.02
+		add_stability = 0.02
+	}
+}
