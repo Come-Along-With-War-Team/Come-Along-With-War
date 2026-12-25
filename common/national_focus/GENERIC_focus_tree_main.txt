@@ -491,6 +491,18 @@ focus_tree = {
 				ideology = collectivism
 				popularity = 0.15
 			}
+			reduce_focus_completion_cost = {
+				focus = { 
+					GENERIC_build_more
+				}
+				cost = 10
+			}
+			reduce_focus_completion_cost = {
+				focus = { 
+					GENERIC_mil_build GENERIC_mil_build_2 GENERIC_mil_build_3 GENERIC_mil_build_4 GENERIC_mil_build_5 GENERIC_air_building GENERIC_air_building_2 GENERIC_air_building_3
+				}
+				cost = 35
+			}
 			hidden_effect = {
 				if = {
 					limit = {
@@ -579,6 +591,18 @@ focus_tree = {
 			}
 			add_ideas = GENERIC_rationalism
 			add_to_tech_sharing_group = GENERIC_rationalism_group
+			reduce_focus_completion_cost = {
+				focus = { 
+					GENERIC_build_more
+				}
+				cost = 10
+			}
+			reduce_focus_completion_cost = {
+				focus = { 
+					GENERIC_civ_build GENERIC_civ_build_2 GENERIC_civ_build_3 GENERIC_civ_build_4 GENERIC_civ_build_5 GENERIC_naval_building GENERIC_naval_building_2 GENERIC_naval_building_3
+				}
+				cost = 35
+			}
 			hidden_effect = {
 				if = {
 					limit = {
@@ -694,7 +718,7 @@ focus_tree = {
 		x = 13
 		y = 2
 		completion_reward = {
-			unlock_decision_category_tooltip = GENERIC_peaseful_policy
+			unlock_decision_category_tooltip = GENERIC_peaseful_policy_category
 		}
 
 	}
@@ -863,6 +887,18 @@ focus_tree = {
 				ideology = traditionalism
 				popularity = 0.05
 			}
+			reduce_focus_completion_cost = {
+				focus = { 
+					GENERIC_create_army
+				}
+				cost = 5
+			}
+			reduce_focus_completion_cost = {
+				focus = { 
+					GENERIC_traditional_war GENERIC_patriotic_style GENERIC_fortification GENERIC_front GENERIC_fireforce GENERIC_centralisation
+				}
+				cost = 35
+			}
 			hidden_effect = {
 				if = {
 					limit = {
@@ -935,6 +971,18 @@ focus_tree = {
 			add_popularity = {
 				ideology = annihilation
 				popularity = 0.05
+			}
+			reduce_focus_completion_cost = {
+				focus = { 
+					GENERIC_create_airforces GENERIC_create_navy
+				}
+				cost = 5
+			}
+			reduce_focus_completion_cost = {
+				focus = { 
+					GENERIC_fast_fleet GENERIC_hunting_convoys GENERIC_attack_and_run GENERIC_big_flet GENERIC_general_fightings GENERIC_guns_and_steel GENERIC_doctrine GENERIC_bombers GENERIC_bombers_2 GENERIC_bombers_3 GENERIC_bombers_4 GENERIC_fighters GENERIC_fighters_2 GENERIC_fighters_3 GENERIC_fighters_4
+				}
+				cost = 35
 			}
 			hidden_effect = {
 				if = {
@@ -1261,6 +1309,18 @@ focus_tree = {
 			add_popularity = {
 				ideology = supremacist
 				popularity = 0.05
+			}
+			reduce_focus_completion_cost = {
+				focus = { 
+					GENERIC_create_army
+				}
+				cost = 5
+			}
+			reduce_focus_completion_cost = {
+				focus = { 
+					GENERIC_modern_war GENERIC_tank_doctrine GENERIC_suply_on_enemy_territory GENERIC_mechanization GENERIC_fast_strike GENERIC_decentralitsation
+				}
+				cost = 35
 			}
 			hidden_effect = {
 				if = {

@@ -1,5 +1,11 @@
 ideas = {
     country = {
+		GENERIC_foundation_of_economy = {
+			picture = CHI_neglected_countryside
+			modifier = {
+				
+			}
+		}
 		GENERIC_power_of_single_human = {
 			picture = AFG_neutrality_graduates
 			modifier = {

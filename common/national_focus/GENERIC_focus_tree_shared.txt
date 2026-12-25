@@ -5,6 +5,9 @@
 		cost = 5
 		x = 27
 		y = 1
+		completion_reward = {
+			add_ideas = GENERIC_foundation_of_economy
+		}
 
 	}
 	shared_focus = {
@@ -164,7 +167,7 @@
 		prerequisite = {
 			focus = GENERIC_build_more
 		}
-		x = 26
+		x = 28
 		y = 4
 
 	}
@@ -175,7 +178,7 @@
 		prerequisite = {
 			focus = GENERIC_mil_build
 		}
-		x = 26
+		x = 28
 		y = 5
 
 	}
@@ -186,7 +189,7 @@
 		prerequisite = {
 			focus = GENERIC_mil_build_2
 		}
-		x = 26
+		x = 28
 		y = 6
 
 	}
@@ -197,7 +200,7 @@
 		prerequisite = {
 			focus = GENERIC_mil_build_3
 		}
-		x = 26
+		x = 28
 		y = 7
 
 	}
@@ -208,7 +211,7 @@
 		prerequisite = {
 			focus = GENERIC_build_more
 		}
-		x = 28
+		x = 26
 		y = 4
 
 	}
@@ -219,7 +222,7 @@
 		prerequisite = {
 			focus = GENERIC_civ_build
 		}
-		x = 28
+		x = 26
 		y = 5
 
 	}
@@ -230,7 +233,7 @@
 		prerequisite = {
 			focus = GENERIC_civ_build_2
 		}
-		x = 28
+		x = 26
 		y = 6
 
 	}
@@ -241,7 +244,7 @@
 		prerequisite = {
 			focus = GENERIC_civ_build_3
 		}
-		x = 28
+		x = 26
 		y = 7
 
 	}
@@ -360,9 +363,6 @@
 		prerequisite = {
 			focus = GENERIC_fighters
 		}
-		mutually_exclusive = {
-			focus = GENERIC_bombers
-		}
 		x = 34
 		y = 4
 
@@ -373,9 +373,6 @@
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_fighters_2
-		}
-		mutually_exclusive = {
-			focus = GENERIC_bombers
 		}
 		x = 34
 		y = 5
@@ -395,7 +392,7 @@
 	shared_focus = {
 		id = GENERIC_modern_war
 		icon = GFX_focus_generic_tank_air_support
-		cost = 5
+		cost = 10
 		prerequisite = {
 			focus = GENERIC_create_army
 		}
@@ -465,7 +462,7 @@
 	shared_focus = {
 		id = GENERIC_traditional_war
 		icon = GFX_focus_CHI_decisive_battles
-		cost = 5
+		cost = 10
 		prerequisite = {
 			focus = GENERIC_create_army
 		}
@@ -505,7 +502,7 @@
 		prerequisite = {
 			focus = GENERIC_mil_build_4
 		}
-		x = 26
+		x = 28
 		y = 8
 
 	}
@@ -516,7 +513,7 @@
 		prerequisite = {
 			focus = GENERIC_civ_build_4
 		}
-		x = 28
+		x = 26
 		y = 8
 
 	}

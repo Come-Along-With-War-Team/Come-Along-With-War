@@ -4,83 +4,83 @@ country_event = {
     id = yes.1
     title = yes.1.t
 	desc = {
-		name = yes.1.d
+		text = yes.1.d
 		trigger = { TAG = CND }
 	}
 	desc = {
-		name = yes.1.d_2
+		text = yes.1.d_2
 		trigger = { TAG = BRK }
 	}
 	desc = {
-		name = yes.1.d_3
+		text = yes.1.d_3
 		trigger = { TAG = BTP }
 	}
 	desc = {
-		name = yes.1.d_4
+		text = yes.1.d_4
 		trigger = { TAG = FIR }
 	}
 	desc = {
-		name = yes.1.d_5
+		text = yes.1.d_5
 		trigger = { TAG = FND }
 	}
 	desc = {
-		name = yes.1.d_6
+		text = yes.1.d_6
 		trigger = { TAG = GMB }
 	}
 	desc = {
-		name = yes.1.d_7
+		text = yes.1.d_7
 		trigger = { TAG = GOB }
 	}
 	desc = {
-		name = yes.1.d_8
+		text = yes.1.d_8
 		trigger = { TAG = ICE }
 	}
 	desc = {
-		name = yes.1.d_9
+		text = yes.1.d_9
 		trigger = { TAG = LEM }
 	}
 	desc = {
-		name = yes.1.d_10
+		text = yes.1.d_10
 		trigger = { TAG = MOC }
 	}
 	desc = {
-		name = yes.1.d_11
+		text = yes.1.d_11
 		trigger = { TAG = WBY }
 	}
 	desc = {
-		name = yes.1.d_12
+		text = yes.1.d_12
 		trigger = { TAG = WIZ }
 	}
 	desc = {
-		name = yes.1.d_13
+		text = yes.1.d_13
 		trigger = { 
 			NOT = { TAG = WIZ TAG = WBY TAG = MOC TAG = LEM TAG = ICE TAG = GOB TAG = GMB TAG = FND TAG = FIR TAG = BTP TAG = BRK TAG = CND }
 			has_government = rationalism
 		}
 	}
 	desc = {
-		name = yes.1.d_14
+		text = yes.1.d_14
 		trigger = { 
 			NOT = { TAG = WIZ TAG = WBY TAG = MOC TAG = LEM TAG = ICE TAG = GOB TAG = GMB TAG = FND TAG = FIR TAG = BTP TAG = BRK TAG = CND }
 			has_government = supremacist
 		}
 	}
 	desc = {
-		name = yes.1.d_15
+		text = yes.1.d_15
 		trigger = { 
 			NOT = { TAG = WIZ TAG = WBY TAG = MOC TAG = LEM TAG = ICE TAG = GOB TAG = GMB TAG = FND TAG = FIR TAG = BTP TAG = BRK TAG = CND }
 			has_government = collectivism
 		}
 	}
 	desc = {
-		name = yes.1.d_16
+		text = yes.1.d_16
 		trigger = { 
 			NOT = { TAG = WIZ TAG = WBY TAG = MOC TAG = LEM TAG = ICE TAG = GOB TAG = GMB TAG = FND TAG = FIR TAG = BTP TAG = BRK TAG = CND }
 			has_government = traditionalism
 		}
 	}
 	desc = {
-		name = yes.1.d_17
+		text = yes.1.d_17
 		trigger = { 
 			NOT = { TAG = WIZ TAG = WBY TAG = MOC TAG = LEM TAG = ICE TAG = GOB TAG = GMB TAG = FND TAG = FIR TAG = BTP TAG = BRK TAG = CND }
 			has_government = annihilation

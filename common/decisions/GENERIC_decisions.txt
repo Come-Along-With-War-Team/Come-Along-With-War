@@ -39,7 +39,7 @@ inside_policy = {
 		}
 	}
 }
-GENERIC_peaseful_policy = {
+GENERIC_peaseful_policy_category = {
 	GENERIC_ideological_pressure = {
 		days_remove = 25
 		days_re_enable = 1
@@ -557,6 +557,22 @@ change_ideology_category = {
 					ruling_party = traditionalism
 					elections_allowed = no
 				}
+				if = {
+					limit = {
+						has_completed_focus = GENERIC_one_leader
+						NOT = { has_country_flag = already_have_trait2 }
+					}
+					add_country_leader_trait = absolute_leader
+					set_country_flag = already_have_trait2
+				}
+				if = {
+					limit = {
+						has_completed_focus = GENERIC_monarch
+						NOT = { has_country_flag = already_have_trait }
+					}
+					add_country_leader_trait = GENERIC_monarch
+					set_country_flag = already_have_trait
+				}
 			}
 			else_if = {
 				limit = {
@@ -596,6 +612,22 @@ change_ideology_category = {
 					ruling_party = supremacist
 					elections_allowed = no
 				}
+				if = {
+					limit = {
+						has_completed_focus = GENERIC_one_leader
+						NOT = { has_country_flag = already_have_trait2 }
+					}
+					add_country_leader_trait = absolute_leader
+					set_country_flag = already_have_trait2
+				}
+				if = {
+					limit = {
+						has_completed_focus = GENERIC_monarch
+						NOT = { has_country_flag = already_have_trait }
+					}
+					add_country_leader_trait = GENERIC_monarch
+					set_country_flag = already_have_trait
+				}
 			}
 			else_if = {
 				limit = {
@@ -608,6 +640,22 @@ change_ideology_category = {
 				set_politics = {
 					ruling_party = annihilation
 					elections_allowed = no
+				}
+				if = {
+					limit = {
+						has_completed_focus = GENERIC_one_leader
+						NOT = { has_country_flag = already_have_trait2 }
+					}
+					add_country_leader_trait = absolute_leader
+					set_country_flag = already_have_trait2
+				}
+				if = {
+					limit = {
+						has_completed_focus = GENERIC_monarch
+						NOT = { has_country_flag = already_have_trait }
+					}
+					add_country_leader_trait = GENERIC_monarch
+					set_country_flag = already_have_trait
 				}
 			}
 		}
@@ -1419,15 +1467,16 @@ GENERIC_expansionare_category = {
 			has_completed_focus = GENERIC_expansionare
 		}
 		available = {
-			FROM = { 
+			FROM = {
+				strength_ratio = {
+					tag = ROOT
+					ratio < 1
+				}
 				any_controlled_state = {
 					NOT = { is_claimed_by = ROOT }
 					any_neighbor_state = { 
 						is_controlled_by = ROOT
-						divisions_in_state = {
-							size > 1
-							state = THIS
-						}
+						
 					}
 				}
 			}
