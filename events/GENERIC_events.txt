@@ -71,7 +71,7 @@ country_event = {
 			base = 1
 			modifier = {
 				strength_ratio = {
-					tag = ROOT
+					tag = FROM
 					ratio < 1
 				}
 				add = 10
@@ -98,6 +98,14 @@ country_event = {
 				is_ai = no
 			}
 			set_country_flag = poshol_nahui
+		}
+		hidden_effect = {
+			random_owned_state = {
+				limit = {
+					has_state_flag = target_state_flag
+				}
+				clr_state_flag = target_state_flag
+			}
 		}
 		add_political_power = -80
 		FROM = { country_event = no.1 }
