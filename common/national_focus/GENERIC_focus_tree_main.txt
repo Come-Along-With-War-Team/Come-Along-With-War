@@ -10,7 +10,7 @@ focus_tree = {
 	shared_focus = GENERIC_now_together
 	continuous_focus_position = { x = 5 y = 6 }
 	shortcut = {
-		name = GENERIC_left
+		name = GENERIC_left2
 		target = GENERIC_left
 		scroll_wheel_factor = 1
 		trigger = {
@@ -18,7 +18,7 @@ focus_tree = {
 		}
 	}
 	shortcut = {
-		name = GENERIC_right
+		name = GENERIC_right2
 		target = GENERIC_right
 		scroll_wheel_factor = 1
 		trigger = {
@@ -26,12 +26,12 @@ focus_tree = {
 		}
 	}
 	shortcut = {
-		name = GENERIC_create_army
+		name = GENERIC_create_army2
 		target = GENERIC_create_army
 		scroll_wheel_factor = 1
 	}
 	shortcut = {
-		name = GENERIC_puppet_now
+		name = GENERIC_puppet_now2
 		target = GENERIC_puppet_now
 		scroll_wheel_factor = 1
 		trigger = {
@@ -39,7 +39,7 @@ focus_tree = {
 		}
 	}
 	shortcut = {
-		name = GENERIC_now_together
+		name = GENERIC_now_together2
 		target = GENERIC_now_together
 		scroll_wheel_factor = 1
 		trigger = {

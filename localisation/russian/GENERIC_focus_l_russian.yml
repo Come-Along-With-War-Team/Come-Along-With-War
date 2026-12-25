@@ -1,4 +1,10 @@
 ﻿l_russian:
+ GENERIC_create_army2: "Армия и стройки"
+ GENERIC_puppet_now2: "Путь к независимости"
+ GENERIC_now_together2: "Наш альянс"
+ GENERIC_left2: "Левый путь"
+ GENERIC_right2: "Правый путь"
+ ####
  GENERIC_one_leader: "[ROOT.GetLeader] здесь власть£BoP_right_texticon!"
  GENERIC_one_leader_desc: "Только [ROOT.GetLeader] знает как лучше и только [ROOT.GetLeader] имеет право решать каким курсом пойдёт это судно."
  GENERIC_one_leader_tt: "Эта черта передастся нашему следующему лидеру, если будет избран правый£BoP_right_texticon путь."
