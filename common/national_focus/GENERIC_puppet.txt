@@ -1,7 +1,7 @@
 
 	shared_focus = {
 		id = GENERIC_puppet_now
-		icon = GFX_goal_unknown
+		icon = GFX_focus_spr_masters_of_our_own_fate
 		cost = 5
 		offset = {
 			x = -20
@@ -16,7 +16,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_arms_way
-		icon = GFX_goal_unknown
+		icon = GFX_focus_AFG_quami
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_puppet_now
@@ -37,7 +37,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_allies_offside
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_military_deal
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_arms_way
@@ -55,7 +55,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_collab
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_dangerous_deal
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_allies_offside
@@ -73,7 +73,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_raids
-		icon = GFX_goal_unknown
+		icon = GFX_focus_FIN_motti_tactics
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_arms_way
@@ -91,7 +91,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_prepare_resistance_army
-		icon = GFX_goal_unknown
+		icon = GFX_focus_SOV_penal_battalions
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_raids
@@ -109,7 +109,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_peace_way
-		icon = GFX_goal_unknown
+		icon = GFX_focus_spr_crush_the_revolution
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_puppet_now
@@ -130,7 +130,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_allies_inside
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_whispers
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_arms_way
@@ -149,7 +149,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_unite_projects
-		icon = GFX_goal_unknown
+		icon = GFX_focus_BRA_rio_protocol
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_peace_way
@@ -167,7 +167,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_unite_industri
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_industrial_experts
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_unite_projects
@@ -188,7 +188,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_coop_state
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_improve_relations
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_unite_industri
@@ -206,7 +206,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_unite_army
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_workers
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_unite_projects
@@ -224,7 +224,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_its_time
-		icon = GFX_goal_unknown
+		icon = GFX_focus_AUS_release_imprisoned_leaders
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_prepare_resistance_army

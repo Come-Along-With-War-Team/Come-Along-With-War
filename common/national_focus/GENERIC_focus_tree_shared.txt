@@ -1,7 +1,7 @@
 
 	shared_focus = {
 		id = GENERIC_foundation_of_economy
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_industrial_experts
 		cost = 5
 		x = 27
 		y = 1
@@ -9,7 +9,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_create_army
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_axis_build_infantry
 		cost = 5
 		x = 31
 		y = 0
@@ -17,7 +17,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_create_navy
-		icon = GFX_goal_unknown
+		icon = GFX_focus_ICE_modernizing_the_coast_guard
 		cost = 5
 		prerequisite = {
 			focus = GENERIC_create_army
@@ -28,7 +28,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_fast_fleet
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_merchant_fleet
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_create_navy
@@ -42,7 +42,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_hunting_convoys
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_navy_submarine
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_fast_fleet
@@ -53,7 +53,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_attack_and_run
-		icon = GFX_goal_unknown
+		icon = GFX_focus_SWE_coastal_support
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_hunting_convoys
@@ -64,7 +64,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_big_flet
-		icon = GFX_goal_unknown
+		icon = GFX_focus_SMB_blue_water_fleet
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_create_navy
@@ -78,7 +78,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_general_fightings
-		icon = GFX_goal_unknown
+		icon = GFX_focus_ARG_study_the_battle_of_the_river_plate
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_big_flet
@@ -89,7 +89,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_guns_and_steel
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_navy_battleship
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_general_fightings
@@ -100,7 +100,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_doctrine
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_navy_doctrines_tactics
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_attack_and_run
@@ -112,7 +112,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_naval_building
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_offshore_oil_rig
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_foundation_of_economy
@@ -126,7 +126,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_naval_building_2
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_refit_civilian_ships
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_naval_building
@@ -137,7 +137,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_naval_building_3
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_construct_naval_dockyard
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_naval_building_2
@@ -148,7 +148,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_build_more
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_public_works
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_foundation_of_economy
@@ -159,7 +159,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_mil_build
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_construct_infrastructure
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_build_more
@@ -170,7 +170,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_mil_build_2
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_military_industry
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_mil_build
@@ -181,7 +181,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_mil_build_3
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_reorient_production
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_mil_build_2
@@ -192,7 +192,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_mil_build_4
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_construct_mil_factory
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_mil_build_3
@@ -203,7 +203,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_civ_build
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_industry_1
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_build_more
@@ -214,7 +214,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_civ_build_2
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_industry_2
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_civ_build
@@ -225,7 +225,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_civ_build_3
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_industry_3
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_civ_build_2
@@ -236,7 +236,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_civ_build_4
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_modernize_industry
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_civ_build_3
@@ -247,7 +247,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_create_airforces
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_build_airforce
 		cost = 5
 		prerequisite = {
 			focus = GENERIC_create_army
@@ -258,7 +258,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_air_building
-		icon = GFX_goal_unknown
+		icon = GFX_focus_YUG_rogozarski
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_foundation_of_economy
@@ -272,7 +272,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_air_building_2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_air_production
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_air_building
@@ -283,7 +283,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_air_building_3
-		icon = GFX_goal_unknown
+		icon = GFX_focus_HUN_establish_the_mavag_aircraft_factory
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_air_building_2
@@ -294,7 +294,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_bombers
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_air_bomber
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_create_airforces
@@ -308,7 +308,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_bombers_2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_poland_goal
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_bombers
@@ -319,7 +319,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_bombers_3
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_long_range_aircraft
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_bombers_2
@@ -330,7 +330,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_bombers_4
-		icon = GFX_goal_unknown
+		icon = GFX_focus_SWE_marauder_bombers
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_bombers_3
@@ -341,7 +341,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_fighters
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_air_fighter
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_create_airforces
@@ -355,7 +355,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_fighters_2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_air_fighter2
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_fighters
@@ -369,7 +369,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_fighters_3
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_jet_planes
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_fighters_2
@@ -383,7 +383,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_fighters_4
-		icon = GFX_goal_unknown
+		icon = GFX_focus_CHI_positional_advantage
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_fighters_3
@@ -394,7 +394,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_modern_war
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_tank_air_support
 		cost = 5
 		prerequisite = {
 			focus = GENERIC_create_army
@@ -408,7 +408,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_tank_doctrine
-		icon = GFX_goal_unknown
+		icon = GFX_focus_SOV_the_glory_of_the_red_army_alternative
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_modern_war
@@ -419,7 +419,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_suply_on_enemy_territory
-		icon = GFX_goal_unknown
+		icon = GFX_focus_AUS_raid_military_storages
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_tank_doctrine
@@ -430,7 +430,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_mechanization
-		icon = GFX_goal_unknown
+		icon = GFX_focus_ROM_seize_ford
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_modern_war
@@ -441,7 +441,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_fast_strike
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_tankette
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_mechanization
@@ -452,7 +452,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_decentralitsation
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_army_doctrines_2
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_suply_on_enemy_territory
@@ -464,7 +464,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_traditional_war
-		icon = GFX_goal_unknown
+		icon = GFX_focus_CHI_decisive_battles
 		cost = 5
 		prerequisite = {
 			focus = GENERIC_create_army
@@ -478,7 +478,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_patriotic_style
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_advanced_military_studies
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_traditional_war
@@ -489,7 +489,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_fortification
-		icon = GFX_goal_unknown
+		icon = GFX_focus_BEL_better_than_maginot
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_patriotic_style
@@ -500,7 +500,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_mil_build_5
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_mass_production
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_mil_build_4
@@ -511,7 +511,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_civ_build_5
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_construct_civ_factory
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_civ_build_4
@@ -522,7 +522,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_front
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_full_social_mobilization
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_traditional_war
@@ -533,7 +533,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_fireforce
-		icon = GFX_goal_unknown
+		icon = GFX_focus_RAJ_a_private_military
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_front
@@ -544,7 +544,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_centralisation
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_military_mission
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_fortification
@@ -556,7 +556,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_new_doctrine_of_war
-		icon = GFX_goal_unknown
+		icon = GFX_focus_CZE_demonstration_of_military_achievements
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_decentralitsation

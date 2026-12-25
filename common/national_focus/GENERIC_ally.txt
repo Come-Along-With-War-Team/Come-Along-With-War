@@ -1,7 +1,7 @@
 
 	shared_focus = {
 		id = GENERIC_now_together
-		icon = GFX_goal_unknown
+		icon = GFX_focus_NOR_continue_nygaardsvold_government
 		cost = 10
 		x = 48
 		y = 7
@@ -9,7 +9,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_our_spys
-		icon = GFX_goal_unknown
+		icon = GFX_focus_NOR_lurk_in_the_shadows
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_now_together
@@ -20,7 +20,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_protect_border
-		icon = GFX_goal_unknown
+		icon = GFX_focus_CHI_protracted_warfare
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_now_together
@@ -31,7 +31,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_obmen_oruzhiem
-		icon = GFX_goal_unknown
+		icon = GFX_focus_ETH_freedom_at_gunpoint
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_now_together
@@ -42,7 +42,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_support_allies
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_positive_trade_relations
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_protect_border
@@ -56,7 +56,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_support_allies2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_positive_trade_relations
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_protect_border
@@ -70,7 +70,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_support_allies_3
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_positive_trade_relations
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_protect_border
@@ -84,7 +84,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_our_doctrine
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_position_armies
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_support_allies
@@ -97,7 +97,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_unite_training
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_little_entente
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_our_doctrine
@@ -108,7 +108,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_preventive_strike
-		icon = GFX_goal_unknown
+		icon = GFX_focus_secret_rearmament
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_our_doctrine
@@ -119,7 +119,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_our_scientists
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_scientific_exchange
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_now_together
@@ -130,7 +130,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_question_of_leadership
-		icon = GFX_goal_unknown
+		icon = GFX_focus_POL_complete_april_constitution
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_our_doctrine
