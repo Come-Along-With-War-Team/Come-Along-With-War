@@ -7,3 +7,4 @@
  popularity_25_tt_NOT: "§Y[THIS.GetRulingIdeology]§! поддерживает менее §Y25%§! населения"
  opposition_winning_tt: "Поддержка оппозиции выше §Y50%§!"
  opposition_winning_tt_NOT: "Поддержка оппозиции ниже §Y50%§!"
+ within_reachable_land_distance_of_prev_tt: "Должны быть соседями"

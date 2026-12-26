@@ -1,0 +1,230 @@
+
+music_main_category = {
+	name = "princess_bubblegum"
+}
+
+music = {
+	name = "v_teni_dreva"
+	file = "v_teni_dreva.ogg"
+	volume = 2
+}
+music = {
+	name = "opening"
+	file = "opening.ogg"
+	volume = 2
+}
+music = {
+	name = "Fries"
+	file = "Fries.ogg"
+	volume = 2
+}
+music = {
+	name = "House_Hunting"
+	file = "House_Hunting.ogg"
+	volume = 2
+}
+music = {
+	name = "Juke_Bug"
+	file = "Juke_Bug.ogg"
+	volume = 2
+}
+music = {
+	name = "My_Best_Friends_in_the_World"
+	file = "My_Best_Friends_in_the_World.ogg"
+	volume = 2
+}
+music = {
+	name = "Not_Just_Your_Little_Girl"
+	file = "Not_Just_Your_Little_Girl.ogg"
+	volume = 2
+}
+music = {
+	name = "Out_of_the_Fire"
+	file = "Out_of_the_Fire.ogg"
+	volume = 2
+}
+music = {
+	name = "Sevens_Freestyle"
+	file = "Sevens_Freestyle.ogg"
+	volume = 2
+}
+music = {
+	name = "Monster"
+	file = "Monster.ogg"
+	volume = 2
+}
+music = {
+	name = "Woke_Up"
+	file = "Woke_Up.ogg"
+	volume = 2
+}
+music = {
+	name = "Everything_stays"
+	file = "Everything_stays.ogg"
+	volume = 2
+}
+music = {
+	name = "Slow_dance_with_you"
+	file = "Slow_dance_with_you.ogg"
+	volume = 2
+}
+music = {
+	name = "Remember_You"
+	file = "Remember_You.ogg"
+	volume = 2
+}
+music = {
+	name = "Turn_up_the_Music"
+	file = "Turn_up_the_Music.ogg"
+	volume = 2
+}
+music = {
+	name = "Slow_Roast"
+	file = "Slow_Roast.ogg"
+	volume = 2
+}
+music = {
+	name = "Sand_Castle_Siege"
+	file = "Sand_Castle_Siege.ogg"
+	volume = 2
+}
+music = {
+	name = "Pulse_Duel"
+	file = "Pulse_Duel.ogg"
+	volume = 2
+}
+music = {
+	name = "Last_Letter"
+	file = "Last_Letter.ogg"
+	volume = 2
+}
+music = {
+	name = "Forced_Forest"
+	file = "Forced_Forest.ogg"
+	volume = 2
+}
+music = {
+	name = "Cow_Tango"
+	file = "Cow_Tango.ogg"
+	volume = 2
+}
+music = {
+	name = "Rainicorn_Rodeo"
+	file = "Rainicorn_Rodeo.ogg"
+	volume = 2
+}
+music = {
+	name = "Friends_Dont_Fight"
+	file = "Friends_Dont_Fight.ogg"
+	volume = 2
+}
+music = {
+	name = "Hobo_Dreams_and_Sun_Floods"
+	file = "Hobo_Dreams_and_Sun_Floods.ogg"
+	volume = 2
+}
+music = {
+	name = "Our_Favorite_Foods"
+	file = "Our_Favorite_Foods.ogg"
+	volume = 2
+}
+music = {
+	name = "Turbo_Dating"
+	file = "Turbo_Dating.ogg"
+	volume = 2
+}
+music = {
+	name = "The_Great_Jelly_Race"
+	file = "The_Great_Jelly_Race.ogg"
+	volume = 2
+}
+music = {
+	name = "Secret_Room"
+	file = "Secret_Room.ogg"
+	volume = 2
+}
+music = {
+	name = "Party_With_the_Chief"
+	file = "Party_With_the_Chief.ogg"
+	volume = 2
+}
+music = {
+	name = "Mystery_Guitar"
+	file = "Mystery_Guitar.ogg"
+	volume = 2
+}
+music = {
+	name = "im_just_your_problem"
+	file = "im_just_your_problem.ogg"
+	volume = 2
+}
+music = {
+	name = "Condiment_Rainbow"
+	file = "Condiment_Rainbow.ogg"
+	volume = 2
+}
+music = {
+	name = "On_a_Tropical_Island"
+	file = "On_a_Tropical_Island.ogg"
+	volume = 2
+}
+music = {
+	name = "On_a_Boat"
+	file = "On_a_Boat.ogg"
+	volume = 2
+}
+music = {
+	name = "Lay_My_Head_Down_Slow"
+	file = "Lay_My_Head_Down_Slow.ogg"
+	volume = 2
+}
+music = {
+	name = "Cruising_in_Lumpy_Space"
+	file = "Cruising_in_Lumpy_Space.ogg"
+	volume = 2
+}
+music = {
+	name = "Gooey_Gangsta"
+	file = "Gooey_Gangsta.ogg"
+	volume = 2
+}
+music = {
+	name = "Wild_Animals"
+	file = "Wild_Animals.ogg"
+	volume = 2
+}
+music = {
+	name = "Movie_Filming_Time"
+	file = "Movie_Filming_Time.ogg"
+	volume = 2
+}
+music = {
+	name = "A_City_of_Thieves"
+	file = "A_City_of_Thieves.ogg"
+	volume = 2
+}
+music = {
+	name = "Plush_Petting_Zoo"
+	file = "Plush_Petting_Zoo.ogg"
+	volume = 2
+}
+music = {
+	name = "Yo_Mama_Rap"
+	file = "Yo_Mama_Rap.ogg"
+	volume = 2
+}
+music = {
+	name = "Oh_Fionna"
+	file = "Oh_Fionna.ogg"
+	volume = 2
+}
+music = {
+	name = "Susan_Strong"
+	file = "Susan_Strong.ogg"
+	volume = 2
+}
+music = {
+	name = "Billy"
+	file = "Billy.ogg"
+	volume = 2
+}

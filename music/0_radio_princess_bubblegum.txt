@@ -1,0 +1,442 @@
+# Princess Bubblegum radio music mod #
+
+music_station = "princess_bubblegum"
+
+music = {
+	song = "v_teni_dreva"
+	
+	chance = {
+		modifier = {
+			factor = 0.5
+		}
+	}
+}
+
+music = {
+	song = "opening"
+	chance = {
+		modifier = {
+			factor = 1
+		}
+		modifier = {
+			factor = 2
+			tag = CND
+		}	
+	}
+}
+music = {
+	song = "Fries"
+	chance = {
+		modifier = {
+			factor = 1
+		}
+		modifier = {
+			factor = 2
+			tag = CND
+		}	
+	}
+}
+music = {
+	song = "House_Hunting"
+	chance = {
+		modifier = {
+			factor = 1
+		}	
+	}
+}
+music = {
+	song = "Juke_Bug"
+	chance = {
+		modifier = {
+			factor = 1
+		}	
+	}
+}
+music = {
+	song = "My_Best_Friends_in_the_World"
+	chance = {
+		modifier = {
+			factor = 1
+		}
+		modifier = {
+			factor = 2
+			tag = CND
+		}	
+	}
+}
+music = {
+	song = "Not_Just_Your_Little_Girl"
+	chance = {
+		modifier = {
+			factor = 1
+		}
+		modifier = {
+			factor = 2
+			tag = CND
+		}	
+	}
+}
+music = {
+	song = "Out_of_the_Fire"
+	chance = {
+		modifier = {
+			factor = 1
+		}
+	}
+}
+music = {
+	song = "Sevens_Freestyle"
+	chance = {
+		modifier = {
+			factor = 1
+		}
+		modifier = {
+			factor = 2
+			tag = PBP
+		}	
+	}
+}
+music = {
+	song = "Monster"
+	chance = {
+		modifier = {
+			factor = 1
+		}
+		modifier = {
+			factor = 2
+			tag = CND
+		}		
+	}
+}
+music = {
+	song = "Woke_Up"
+	chance = {
+		modifier = {
+			factor = 1
+		}
+		modifier = {
+			factor = 2
+			tag = CND
+		}			
+	}
+}
+music = {
+	song = "Everything_stays"
+	chance = {
+		modifier = {
+			factor = 1
+		}
+		modifier = {
+			factor = 2
+			tag = CND
+		}
+		modifier = {
+			factor = 2
+			tag = GLS
+		}		
+	}
+}
+music = {
+	song = "Slow_dance_with_you"
+	chance = {
+		modifier = {
+			factor = 1
+		}
+		modifier = {
+			factor = 2
+			tag = CND
+		}			
+	}
+}
+music = {
+	song = "Remember_You"
+	chance = {
+		modifier = {
+			factor = 1
+		}
+		modifier = {
+			factor = 2
+			tag = CND
+		}
+		modifier = {
+			factor = 2
+			tag = ICE
+		}			
+	}
+}
+music = {
+	song = "Turn_up_the_Music"
+	chance = {
+		modifier = {
+			factor = 0.1
+		}
+		modifier = {
+			factor = 2
+			tag = PBP
+		}			
+	}
+}
+music = {
+	song = "Slow_Roast"
+	chance = {
+		modifier = {
+			factor = 1
+		}			
+	}
+}
+music = {
+	song = "Sand_Castle_Siege"
+	chance = {
+		modifier = {
+			factor = 1
+		}			
+	}
+}
+music = {
+	song = "Pulse_Duel"
+	chance = {
+		modifier = {
+			factor = 1
+		}			
+	}
+}
+music = {
+	song = "Last_Letter"
+	chance = {
+		modifier = {
+			factor = 1
+		}			
+	}
+}
+music = {
+	song = "Forced_Forest"
+	chance = {
+		modifier = {
+			factor = 1
+		}			
+	}
+}
+music = {
+	song = "Cow_Tango"
+	chance = {
+		modifier = {
+			factor = 1
+		}			
+	}
+}
+music = {
+	song = "Rainicorn_Rodeo"
+	chance = {
+		modifier = {
+			factor = 1
+		}
+		modifier = {
+			factor = 2
+			tag = ICE
+		}		
+	}
+}
+music = {
+	song = "Friends_Dont_Fight"
+	chance = {
+		modifier = {
+			factor = 1
+		}
+		modifier = {
+			factor = 2
+			tag = CND
+		}		
+	}
+}
+music = {
+	song = "Hobo_Dreams_and_Sun_Floods"
+	chance = {
+		modifier = {
+			factor = 1
+		}
+		modifier = {
+			factor = 2
+			tag = CND
+		}		
+	}
+}
+music = {
+	song = "Our_Favorite_Foods"
+	chance = {
+		modifier = {
+			factor = 1
+		}		
+	}
+}
+music = {
+	song = "Turbo_Dating"
+	chance = {
+		modifier = {
+			factor = 1
+		}		
+	}
+}
+music = {
+	song = "The_Great_Jelly_Race"
+	chance = {
+		modifier = {
+			factor = 1
+		}		
+	}
+}
+music = {
+	song = "Secret_Room"
+	chance = {
+		modifier = {
+			factor = 1
+		}		
+	}
+}
+music = {
+	song = "Party_With_the_Chief"
+	chance = {
+		modifier = {
+			factor = 1
+		}		
+	}
+}
+music = {
+	song = "Mystery_Guitar"
+	chance = {
+		modifier = {
+			factor = 1
+		}		
+	}
+}
+music = {
+	song = "im_just_your_problem"
+	chance = {
+		modifier = {
+			factor = 1
+		}
+		modifier = {
+			factor = 2
+			tag = CND
+		}	
+	}
+}
+music = {
+	song = "Condiment_Rainbow"
+	chance = {
+		modifier = {
+			factor = 1
+		}		
+	}
+}
+music = {
+	song = "On_a_Tropical_Island"
+	chance = {
+		modifier = {
+			factor = 1
+		}		
+	}
+}
+music = {
+	song = "On_a_Boat"
+	chance = {
+		modifier = {
+			factor = 1
+		}		
+	}
+}
+music = {
+	song = "Cruising_in_Lumpy_Space"
+	chance = {
+		modifier = {
+			factor = 1
+		}		
+	}
+}
+music = {
+	song = "Lay_My_Head_Down_Slow"
+	chance = {
+		modifier = {
+			factor = 1
+		}		
+	}
+}
+music = {
+	song = "Gooey_Gangsta"
+	chance = {
+		modifier = {
+			factor = 1
+		}		
+	}
+}
+music = {
+	song = "Come_along_with_me"
+	chance = {
+		modifier = {
+			factor = 1
+		}		
+	}
+}
+music = {
+	song = "Wild_Animals"
+	chance = {
+		modifier = {
+			factor = 1
+		}		
+	}
+}
+music = {
+	song = "Movie_Filming_Time"
+	chance = {
+		modifier = {
+			factor = 1
+		}		
+	}
+}
+music = {
+	song = "A_City_of_Thieves"
+	chance = {
+		modifier = {
+			factor = 1
+		}		
+	}
+}
+music = {
+	song = "Susan_Strong"
+	chance = {
+		modifier = {
+			factor = 1
+		}		
+	}
+}
+music = {
+	song = "Plush_Petting_Zoo"
+	chance = {
+		modifier = {
+			factor = 1
+		}		
+	}
+}
+music = {
+	song = "Yo_Mama_Rap"
+	chance = {
+		modifier = {
+			factor = 1
+		}		
+	}
+}
+music = {
+	song = "Oh_Fionna"
+	chance = {
+		modifier = {
+			factor = 1
+		}		
+	}
+}
+music = {
+	song = "Billy"
+	chance = {
+		modifier = {
+			factor = 1
+		}		
+	}
+}

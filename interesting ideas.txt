@@ -1,0 +1,17 @@
+1) A radio station with soundtracks from Adventure Time has been added.
+
+2) A button for concluding peace along the current demarcation line has been added (for now, without localization).
+
+	It can only be used if both parties entering into the agreement meet each of the following four conditions:
+	1.Not in an alliance.
+	2.independent
+	3.If you’re a member of the alliance, then only if all the other members are not involved in this conflict.
+	4.If in the alliance as a leader. In that case, the entire alliance ends the war. 
+		This is a very important decision, so only the leader can make it.
+		
+		You cannot make peace with individual countries within a warring alliance, 
+		because then they will simply call the ally back. 
+		And if you provide for a temporary ban on entering any wars to avoid this problem, 
+		then the very essence of alliances as unions of countries ready to move towards victory together no matter what is lost.
+		
+3) Diplomacy is limited by distance, as in OWB.
