@@ -1,0 +1,22 @@
+ideas = {
+    country = {
+		ICE_king_alone = { #WIP Everything can be changed.
+			picture = FIN_union_of_finnish_borthers_in_arms
+			allowed = {
+                original_tag = ICE
+            }
+            allowed_civil_war = {
+                tag = ICE
+            }
+			modifier = {
+				political_power_factor = 0.1
+				drift_defence_factor = 0.1
+				stability_factor = -0.05
+			}
+			rule = {
+				can_create_factions = yes
+			}
+		}
+		
+	}
+}

@@ -1,0 +1,10 @@
+leader_traits = {
+	ICE_funny_strange_guy = {
+		random = no
+		improve_relations_maintain_cost_factor = 0.2
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+}

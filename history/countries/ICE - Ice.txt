@@ -138,4 +138,6 @@ set_popularities = {
 
 recruit_character = ICE_ice_king
 
-add_ideas = { }
+add_ideas = {
+	ICE_king_alone
+}
