@@ -335,6 +335,7 @@
 		prerequisite = {
 			focus = GENERIC_naval_building
 		}
+		available = { any_owned_state = { is_coastal = yes } }
 		x = 24
 		y = 3
 		completion_reward = {
@@ -374,6 +375,7 @@
 		prerequisite = {
 			focus = GENERIC_naval_building_2
 		}
+		available = { any_owned_state = { is_coastal = yes } }
 		x = 24
 		y = 4
 		completion_reward = {
@@ -424,6 +426,7 @@
 		prerequisite = {
 			focus = GENERIC_foundation_of_economy
 		}
+		available = { num_of_controlled_states > 0 }
 		x = 27
 		y = 3
 		completion_reward = {
@@ -465,6 +468,7 @@
 		prerequisite = {
 			focus = GENERIC_build_more
 		}
+		available = { num_of_controlled_states > 0 }
 		x = 28
 		y = 4
 		completion_reward = {
@@ -496,6 +500,7 @@
 		prerequisite = {
 			focus = GENERIC_mil_build
 		}
+		available = { num_of_controlled_states > 0 }
 		x = 28
 		y = 5
 		completion_reward = {
@@ -526,6 +531,7 @@
 		prerequisite = {
 			focus = GENERIC_mil_build_2
 		}
+		available = { num_of_controlled_states > 0 }
 		x = 28
 		y = 6
 		completion_reward = {
@@ -564,6 +570,7 @@
 		prerequisite = {
 			focus = GENERIC_mil_build_3
 		}
+		available = { num_of_controlled_states > 0 }
 		x = 28
 		y = 7
 		completion_reward = {
@@ -602,6 +609,7 @@
 		prerequisite = {
 			focus = GENERIC_build_more
 		}
+		available = { num_of_controlled_states > 0 }
 		x = 26
 		y = 4
 		completion_reward = {
@@ -633,6 +641,7 @@
 		prerequisite = {
 			focus = GENERIC_civ_build
 		}
+		available = { num_of_controlled_states > 0 }
 		x = 26
 		y = 5
 		completion_reward = {
@@ -663,6 +672,7 @@
 		prerequisite = {
 			focus = GENERIC_civ_build_2
 		}
+		available = { num_of_controlled_states > 0 }
 		x = 26
 		y = 6
 		completion_reward = {
@@ -701,6 +711,7 @@
 		prerequisite = {
 			focus = GENERIC_civ_build_3
 		}
+		available = { num_of_controlled_states > 0 }
 		x = 26
 		y = 7
 		completion_reward = {
@@ -739,8 +750,53 @@
 		prerequisite = {
 			focus = GENERIC_create_army
 		}
+		available = {
+			num_of_controlled_states > 0
+			OR = {
+				AND = {
+					NOT = { has_dlc = "By Blood Alone" }
+					OR = {
+						has_tech = early_fighter
+						has_tech = early_transport_plane
+						has_tech = cv_early_fighter
+						has_tech = early_bomber
+					}
+				}
+				AND = {
+					has_dlc = "By Blood Alone"
+					OR = {
+						has_tech = iw_small_airframe
+						has_tech = bba_early_transport_plane
+						has_tech = iw_medium_airframe
+						has_tech = iw_large_airframe
+					}
+				}
+			}
+		}
 		x = 33
 		y = 1
+		completion_reward = {
+			add_ideas = GENERIC_create_airforces
+			air_experience = 20
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.35
+				uses = 1
+				category = air_doctrine
+			}
+			capital_scope = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = radar_station
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = air_base
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
 
 	}
 	shared_focus = {
@@ -755,6 +811,17 @@
 		}
 		x = 30
 		y = 2
+		completion_reward = {
+			add_ideas = GENERIC_air_building
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = 	arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
 
 	}
 	shared_focus = {
@@ -766,6 +833,28 @@
 		}
 		x = 30
 		y = 3
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = GENERIC_air_building
+				add_idea = GENERIC_air_building_2
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = 	arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = 	arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
 
 	}
 	shared_focus = {
@@ -777,6 +866,36 @@
 		}
 		x = 30
 		y = 4
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = GENERIC_air_building_2
+				add_idea = GENERIC_air_building_3
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = 	arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = 	arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = 	arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
 
 	}
 	shared_focus = {
@@ -791,6 +910,18 @@
 		}
 		x = 32
 		y = 3
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = GENERIC_create_airforces
+				add_idea = GENERIC_bombers
+			}
+			air_experience = 50
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}
+		}
 
 	}
 	shared_focus = {
@@ -802,6 +933,24 @@
 		}
 		x = 32
 		y = 4
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = GENERIC_bombers
+				add_idea = GENERIC_bombers_2
+			}
+			air_experience = 20
+			add_mastery = {
+				amount = 100
+				# FILTERS:
+				folder = air
+				index = 1
+			}
+			add_tech_bonus = {
+				bonus = 0.3
+				uses = 1
+				category = air_equipment
+			}
+		}
 
 	}
 	shared_focus = {
@@ -813,6 +962,24 @@
 		}
 		x = 32
 		y = 5
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = GENERIC_bombers_2
+				add_idea = GENERIC_bombers_3
+			}
+			air_experience = 20
+			add_mastery = {
+				amount = 100
+				# FILTERS:
+				folder = air
+				index = 1
+			}
+			add_tech_bonus = {
+				bonus = 0.3
+				uses = 1
+				category = air_equipment
+			}
+		}
 
 	}
 	shared_focus = {
@@ -824,6 +991,24 @@
 		}
 		x = 32
 		y = 6
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = GENERIC_bombers_3
+				add_idea = GENERIC_bombers_4
+			}
+			air_experience = 20
+			add_mastery = {
+				amount = 100
+				# FILTERS:
+				folder = air
+				index = 1
+			}
+			add_tech_bonus = {
+				bonus = 0.3
+				uses = 1
+				category = air_equipment
+			}
+		}
 
 	}
 	shared_focus = {
@@ -838,6 +1023,18 @@
 		}
 		x = 34
 		y = 3
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = GENERIC_create_airforces
+				add_idea = GENERIC_fighters
+			}
+			air_experience = 50
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}
+		}
 
 	}
 	shared_focus = {
@@ -849,6 +1046,24 @@
 		}
 		x = 34
 		y = 4
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = GENERIC_fighters
+				add_idea = GENERIC_fighters_2
+			}
+			air_experience = 20
+			add_mastery = {
+				amount = 100
+				# FILTERS:
+				folder = air
+				index = 1
+			}
+			add_tech_bonus = {
+				bonus = 0.3
+				uses = 1
+				category = air_equipment
+			}
+		}
 
 	}
 	shared_focus = {
@@ -860,6 +1075,24 @@
 		}
 		x = 34
 		y = 5
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = GENERIC_fighters_2
+				add_idea = GENERIC_fighters_3
+			}
+			air_experience = 20
+			add_mastery = {
+				amount = 100
+				# FILTERS:
+				folder = air
+				index = 1
+			}
+			add_tech_bonus = {
+				bonus = 0.3
+				uses = 1
+				category = air_equipment
+			}
+		}
 
 	}
 	shared_focus = {
@@ -871,6 +1104,24 @@
 		}
 		x = 34
 		y = 6
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = GENERIC_fighters_3
+				add_idea = GENERIC_fighters_4
+			}
+			air_experience = 20
+			add_mastery = {
+				amount = 100
+				# FILTERS:
+				folder = air
+				index = 1
+			}
+			add_tech_bonus = {
+				bonus = 0.3
+				uses = 1
+				category = air_equipment
+			}
+		}
 
 	}
 	shared_focus = {
