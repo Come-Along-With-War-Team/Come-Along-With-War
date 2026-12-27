@@ -1745,7 +1745,7 @@ focus_tree = {
 					desc = "GENERIC_supreme_soviet_DESC"
 					picture = GFX_portrait_SOV_supreme_soviet
 					expire = "2000.1.1"
-					ideology = starchism
+					ideology = collective
 					traits = {
 						true_people_power
 					}
@@ -1775,6 +1775,14 @@ focus_tree = {
 			add_popularity = {
 				ideology = collectivism
 				popularity = 0.1
+			}
+			every_controlled_state = {
+				limit = {
+				}
+				add_dynamic_modifier = {
+					modifier = GENERIC_support_from_state_modifier
+					scope = ROOT
+				}
 			}
 		}
 

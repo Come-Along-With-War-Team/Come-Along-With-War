@@ -1,5 +1,234 @@
 
 inside_policy = {
+	GENERIC_comeback = {
+		icon = USSR_claim_state_4
+		fire_only_once = yes
+		visible = {
+			has_focus_tree = GENERIC_focus_tree
+			OR = {
+				AND = {
+					has_completed_focus = GENERIC_common
+					NOT = { has_idea = GENERIC_common2 }
+				}
+				AND = {
+					has_completed_focus = GENERIC_many_taxes
+					NOT = { has_idea = GENERIC_many_taxes2 }
+				}
+			}
+		}
+		available = {
+			
+		}
+		complete_effect = {
+			if = {
+				limit = {
+					has_completed_focus = GENERIC_common
+				}
+				add_ideas = GENERIC_common2
+			}
+			if = {
+				limit = {
+					has_completed_focus = GENERIC_many_taxes
+				}
+				add_ideas = GENERIC_many_taxes2
+			}
+			if = {
+				limit = {
+					has_completed_focus = GENERIC_multiculture
+				}
+				add_ideas = GENERIC_multiculture2
+			}
+			if = {
+				limit = {
+					has_completed_focus = GENERIC_one_nation
+				}
+				add_ideas = GENERIC_one_nation1
+			}
+			if = {
+				limit = {
+					has_completed_focus = GENERIC_federalism
+				}
+				add_ideas = GENERIC_federalism2
+			}
+			if = {
+				limit = {
+					has_completed_focus = GENERIC_unite_territory
+				}
+				add_ideas = GENERIC_unite_territory2
+			}
+			if = {
+				limit = {
+					has_completed_focus = GENERIC_collectivism
+				}
+				add_ideas = GENERIC_collectivism
+			}
+			if = {
+				limit = {
+					has_completed_focus = GENERIC_rationalism
+				}
+				add_ideas = GENERIC_rationalism
+			}
+			if = {
+				limit = {
+					has_completed_focus = GENERIC_state_of_science
+				}
+				add_ideas = GENERIC_state_of_science
+			}
+			if = {
+				limit = {
+					has_completed_focus = GENERIC_constitution_project
+				}
+				add_ideas = GENERIC_constitution_project
+			}
+			if = {
+				limit = {
+					has_completed_focus = GENERIC_traditionalism
+				}
+				add_ideas = GENERIC_traditionalism
+			}
+			if = {
+				limit = {
+					has_completed_focus = GENERIC_annihilation
+				}
+				add_ideas = GENERIC_annihilation
+			}
+			if = {
+				limit = {
+					has_completed_focus = GENERIC_all_economy_in_our_hands
+				}
+				add_ideas = GENERIC_all_economy_in_our_hands
+			}
+			if = {
+				limit = {
+					has_completed_focus = GENERIC_free_economy
+				}
+				add_ideas = GENERIC_free_economy
+			}
+			if = {
+				limit = {
+					has_completed_focus = GENERIC_cult_of_family
+				}
+				add_ideas = GENERIC_cult_of_family
+			}
+			if = {
+				limit = {
+					has_completed_focus = GENERIC_our_history
+				}
+				add_ideas = GENERIC_our_history
+			}
+			if = {
+				limit = {
+					has_completed_focus = GENERIC_monarch
+				}
+				add_ideas = GENERIC_monarch
+			}
+			if = {
+				limit = {
+					has_completed_focus = GENERIC_religion
+				}
+				add_ideas = GENERIC_religion
+			}
+			if = {
+				limit = {
+					has_completed_focus = GENERIC_supremacist
+				}
+				add_ideas = GENERIC_supremacist
+			}
+			if = {
+				limit = {
+					has_completed_focus = GENERIC_ierarhiya
+				}
+				add_ideas = GENERIC_ierarhiya
+			}
+			if = {
+				limit = {
+					has_completed_focus = GENERIC_coorporativism
+				}
+				add_ideas = GENERIC_coorporativism
+			}
+			if = {
+				limit = {
+					has_completed_focus = GENERIC_plan_economy
+				}
+				add_ideas = GENERIC_plan_economy
+			}
+			if = {
+				limit = {
+					has_completed_focus = GENERIC_workers_unions
+				}
+				add_ideas = GENERIC_workers_unions
+			}
+			if = {
+				limit = {
+					has_completed_focus = GENERIC_cult_of_heroes
+				}
+				add_ideas = GENERIC_cult_of_heroes
+			}
+			if = {
+				limit = {
+					has_completed_focus = GENERIC_generation_of_might
+				}
+				add_ideas = GENERIC_generation_of_might
+			}
+			if = {
+				limit = {
+					has_completed_focus = GENERIC_torth_of_thuth
+				}
+				add_ideas = GENERIC_torth_of_thuth
+			}
+			if = {
+				limit = {
+					has_completed_focus = GENERIC_liberalism
+				}
+				add_ideas = GENERIC_liberalism
+			}
+			if = {
+				limit = {
+					has_completed_focus = GENERIC_best_nation
+				}
+				add_ideas = GENERIC_best_nation
+			}
+			if = {
+				limit = {
+					has_completed_focus = GENERIC_power_of_single_human
+				}
+				add_ideas = GENERIC_power_of_single_human
+			}
+			if = {
+				limit = {
+					has_completed_focus = GENERIC_autarky
+				}
+				add_ideas = GENERIC_autarky
+			}
+			if = {
+				limit = {
+					has_completed_focus = GENERIC_culture_renesance
+				}
+				add_ideas = GENERIC_culture_renesance
+			}
+			if = {
+				limit = {
+					has_completed_focus = GENERIC_anarchism_and_capitalism
+				}
+				add_ideas = GENERIC_anarchism_and_capitalism
+			}
+			if = {
+				limit = {
+					has_completed_focus = GENERIC_militarism
+				}
+				add_ideas = GENERIC_militarism
+			}
+			if = {
+				limit = {
+					has_completed_focus = GENERIC_onstoppoble
+				}
+				add_ideas = GENERIC_onstoppoble
+			}
+		}
+		ai_will_do = {
+			base = 100
+		}
+	}
 	PLAN_decision = {
 		priority = 100
 
@@ -677,6 +906,36 @@ change_ideology_category = {
 			any_owned_state = { is_capital = no }
 		}
 		complete_effect = {
+			if = {
+				limit = {
+					has_focus_tree = GENERIC_focus_tree
+				}
+				uncomplete_national_focus = {
+				  focus = GENERIC_big_policy
+				  uncomplete_children = yes
+				  refund_political_power = no
+				}
+				uncomplete_national_focus = {
+				  focus = GENERIC_create_army
+				  uncomplete_children = yes
+				  refund_political_power = no
+				}
+				uncomplete_national_focus = {
+				  focus = GENERIC_foundation_of_economy
+				  uncomplete_children = yes
+				  refund_political_power = no
+				}
+				uncomplete_national_focus = {
+				  focus = GENERIC_puppet_now
+				  uncomplete_children = yes
+				  refund_political_power = no
+				}
+				uncomplete_national_focus = {
+				  focus = GENERIC_now_together
+				  uncomplete_children = yes
+				  refund_political_power = no
+				}
+			}
 			if = {
 				limit = {
 					has_country_flag = army_with_us_flag

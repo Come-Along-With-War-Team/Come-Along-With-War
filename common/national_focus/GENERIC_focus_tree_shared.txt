@@ -1136,6 +1136,18 @@
 		}
 		x = 37
 		y = 1
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.25
+				uses = 2
+				category = armor
+			}
+			swap_ideas = {
+				remove_idea = GENERIC_create_army
+				add_idea = GENERIC_modern_war
+			}
+			custom_effect_tooltip = GENERIC_modern_war_tt
+		}
 
 	}
 	shared_focus = {
@@ -1147,6 +1159,21 @@
 		}
 		x = 36
 		y = 2
+		completion_reward = {
+			up_modern_idea = yes
+			army_experience = 25
+			add_mastery = {
+				amount = 200
+				# FILTERS:
+				folder = land
+				index = 1
+			}
+			add_tech_bonus = {
+				bonus = 0.25
+				uses = 2
+				category = armor
+			}
+		}
 
 	}
 	shared_focus = {
@@ -1158,6 +1185,16 @@
 		}
 		x = 36
 		y = 3
+		completion_reward = {
+			up_modern_idea = yes
+			army_experience = 35
+			add_ideas = GENERIC_suply_on_enemy_territory
+			add_tech_bonus = {
+				bonus = 0.25
+				uses = 1
+				category = armor
+			}
+		}
 
 	}
 	shared_focus = {
@@ -1169,6 +1206,16 @@
 		}
 		x = 38
 		y = 2
+		completion_reward = {
+			up_modern_idea = yes
+			army_experience = 15
+			
+			add_tech_bonus = {
+				bonus = 0.4
+				uses = 3
+				category = motorized_equipment
+			}
+		}
 
 	}
 	shared_focus = {
@@ -1180,6 +1227,21 @@
 		}
 		x = 38
 		y = 3
+		completion_reward = {
+			up_modern_idea = yes
+			army_experience = 25
+			add_ideas = GENERIC_fast_strike
+			add_tech_bonus = {
+				bonus = 0.25
+				uses = 1
+				category = motorized_equipment
+			}
+			add_tech_bonus = {
+				bonus = 0.25
+				uses = 1
+				category = armor
+			}
+		}
 
 	}
 	shared_focus = {
@@ -1192,6 +1254,17 @@
 		}
 		x = 37
 		y = 4
+		completion_reward = {
+			up_modern_idea = yes
+			army_experience = 50
+			add_mastery = {
+				amount = 200
+				# FILTERS:
+				folder = land
+				index = 1
+			}
+			add_ideas = GENERIC_decentralitsation
+		}
 
 	}
 	shared_focus = {
@@ -1206,6 +1279,18 @@
 		}
 		x = 41
 		y = 1
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.25
+				uses = 1
+				category = land_doctrine
+			}
+			swap_ideas = {
+				remove_idea = GENERIC_create_army
+				add_idea = GENERIC_traditional_war
+			}
+			custom_effect_tooltip = GENERIC_modern_war_tt
+		}
 
 	}
 	shared_focus = {
@@ -1217,6 +1302,12 @@
 		}
 		x = 40
 		y = 2
+		completion_reward = {
+			up_tradition_idea = yes
+			army_experience = 50
+			upgrade_conscription_law = yes
+			add_ideas = GENERIC_patriotic_style
+		}
 
 	}
 	shared_focus = {
@@ -1228,6 +1319,35 @@
 		}
 		x = 40
 		y = 3
+		completion_reward = {
+			up_tradition_idea = yes
+			army_experience = 50
+			add_mastery = {
+				amount = 200
+				# FILTERS:
+				folder = land
+				index = 1
+			}
+			every_owned_state = {
+				limit = {
+					any_neighbor_state = { NOT = { is_owned_by = ROOT } }
+				}
+				add_building_construction = {
+					type = bunker
+					level = 3
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+					}
+				}
+				add_building_construction = {
+					type = anti_air_building
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
 
 	}
 	shared_focus = {

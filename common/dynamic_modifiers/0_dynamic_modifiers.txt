@@ -8,3 +8,13 @@ scared_modifier = {
 	resistance_target = 0.1
 
 }
+GENERIC_support_from_state_modifier = {
+	icon = GFX_modifier_generic_sabotage
+	
+	recruitable_population = 0.15
+	local_factories = 0.5
+	local_org_regain = 0.15
+	local_supplies = 0.15
+	mobilization_speed = 0.15
+	compliance_growth = 0.15
+}
