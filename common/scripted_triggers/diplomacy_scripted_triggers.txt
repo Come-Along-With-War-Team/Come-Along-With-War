@@ -29,37 +29,7 @@
 #				}
 #			}
 #		}
-calculate_land_distance_of_prev = {
-    set_temp_variable = { distance_in_km = modifier@diplomacy_distance }
-    multiply_temp_variable = { distance_in_km = modifier@diplomacy_distance_factor }
-    set_temp_variable = { distance = distance_in_km }
-    divide_temp_variable = { distance = 1.793 }
-}
-within_reachable_land_distance_of_prev = {
-    #if = {
-        #limit = {
-       #     is_neighbor_of = PREV
-        #}
-        #custom_trigger_tooltip = {
-        #    tooltip = is_neighbor_of_prev_tt
-            # Nothing here, faster than always = yes
-        #}
-    #}
-    #else = {
-        calculate_land_distance_of_prev = yes
-        custom_trigger_tooltip = {
-            check_variable = { closest_distance_to@PREV < distance }
-            tooltip = within_reachable_land_distance_of_prev_tt
-        }
-    #}
-}
-within_reachable_land_distance_of_from = {
-    FROM = {
-        PREV = {
-            within_reachable_land_distance_of_prev = yes
-        }
-    }
-}
+
 # This specifically overrides the rule check as to whether or not you can guarantee other ideologies
 DIPLOMACY_GUARANTEE_ENABLE_TRIGGER_OVERRIDES_GAME_TRIGGER = {
 	NOT = {
@@ -298,6 +268,39 @@ DIPLOMACY_OFFER_DOCKING_RIGHTS_ENABLE_TRIGGER = {
 		custom_trigger_tooltip = {
 			tooltip = RULE_ALLOW_MILITARY_ACCESS_BLOCKED_TT
 			always = no
+		}
+	}
+}
+calculate_land_distance_of_prev = {
+	set_temp_variable = { distance_in_km = modifier@diplomacy_distance }
+	multiply_temp_variable = { distance_in_km = modifier@diplomacy_distance_factor }
+	set_temp_variable = { distance = distance_in_km }
+	divide_temp_variable = { distance = 1.793 }
+}
+
+within_reachable_land_distance_of_prev = {
+	if = {
+		limit = {
+			is_neighbor_of = PREV
+		}
+		custom_trigger_tooltip = {
+			tooltip = is_neighbor_of_prev_tt
+			# Nothing here, faster than always = yes
+		}
+	}
+	else = {
+		calculate_land_distance_of_prev = yes
+		custom_trigger_tooltip = {
+			check_variable = { closest_distance_to@PREV < distance }
+			tooltip = within_reachable_land_distance_of_prev_tt
+		}
+	}
+}
+
+within_reachable_land_distance_of_from = {
+	FROM = {
+		PREV = {
+			within_reachable_land_distance_of_prev = yes
 		}
 	}
 }
