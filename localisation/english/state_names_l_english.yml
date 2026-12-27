@@ -1,37 +1,72 @@
 ﻿l_english:
-
-# CND CANDY KINGDOM
- STATE_820:0 "Candy Central"
- STATE_535:0 "Lake Butterscotch"
- STATE_439:0 "Lower Snacksony"
- STATE_289:0 "Bearn"
- STATE_382:0 "Sourland"
- STATE_61:0 "Treefort"
-
-# GUMBALDIA
- STATE_534:0 "Gumbaldia"
- STATE_9:0 "Lollyville"
-
-#DUCHY OF NUTS
- STATE_844:0 "Duketown"
-
-# LEMONGRAB
- STATE_570:0 "Castle Lemongrab"
-
-# BEAUTOPIA
- STATE_771:0 "Beautopia"
-
-# VERITAS
- STATE_153:0 "Orchard"
-
-# ORDER OF MATTHEW
- STATE_446:0 "Mount Matthew"
-
-# MARAUDERS
- STATE_472:0 "Boom Boom Mountains"
-
-# ENGAGMENT RING
- STATE_357:0 "Solitaire"
-
-# ICE KINGDOM
- STATE_776:0 "Central Ice"
+ STATE_1:0 "Assassins"
+ STATE_2:0 "Bee"
+ STATE_3:0 "Bear"
+ STATE_4:0 "Bandit"
+ STATE_5:0 "Box"
+ STATE_6:0 "Breakfast"
+ STATE_7:0 "Bathonian"
+ STATE_8:0 "Beautopia"
+ STATE_9:0 "Cube"
+ STATE_10:0 "Cheese"
+ STATE_11:0 "Cloud"
+ STATE_12:0 "Candy"
+ STATE_13:0 "Crab"
+ STATE_14:0 "Crystal"
+ STATE_15:0 "Cotton Candy"
+ STATE_16:0 "Emerald"
+ STATE_17:0 "Fire"
+ STATE_18:0 "Founders"
+ STATE_19:0 "Freaks"
+ STATE_20:0 "Frozen Yogurt"
+ STATE_21:0 "Glass"
+ STATE_22:0 "Gumbaldia"
+ STATE_23:0 "Gnome"
+ STATE_24:0 "Goblin"
+ STATE_25:0 "Grocecy"
+ STATE_26:0 "Gridface"
+ STATE_27:0 "Hot Dog"
+ STATE_28:0 "Horse"
+ STATE_29:0 "Heartwood"
+ STATE_30:0 "House"
+ STATE_31:0 "Huge"
+ STATE_32:0 "Ice"
+ STATE_33:0 "Jungle"
+ STATE_34:0 "Lemongrab"
+ STATE_35:0 "Great Library"
+ STATE_36:0 "Lizard"
+ STATE_37:0 "Mo Co"
+ STATE_38:0 "Marauder"
+ STATE_39:0 "Muscle"
+ STATE_40:0 "Mushroomia"
+ STATE_41:0 "Matthew"
+ STATE_42:0 "Nameless"
+ STATE_43:0 "Nuts"
+ STATE_44:0 "North Woobeewoo"
+ STATE_45:0 "Ocean"
+ STATE_46:0 "Old City"
+ STATE_47:0 "Party Bears"
+ STATE_48:0 "Pond"
+ STATE_49:0 "Peanut"
+ STATE_50:0 "Kingdom Kingdom Kingdom"
+ STATE_51:0 "Purple"
+ STATE_52:0 "Raggedy"
+ STATE_53:0 "Rock"
+ STATE_54:0 "Rump"
+ STATE_55:0 "Engagement Ring"
+ STATE_56:0 "Soft"
+ STATE_57:0 "Shiney Isles"
+ STATE_58:0 "Skeleton"
+ STATE_59:0 "Slime"
+ STATE_60:0 "Spider"
+ STATE_61:0 "Spiky"
+ STATE_62:0 "Trade Federation"
+ STATE_63:0 "Tiny Mammal"
+ STATE_64:0 "The Tree"
+ STATE_65:0 "Villagers"
+ STATE_66:0 "Veritas"
+ STATE_67:0 "Wildberry"
+ STATE_68:0 "Woodland"
+ STATE_69:0 "Wizard"
+ STATE_71:0 "Whywolves"
+ STATE_70:0 "South Woobeewoo"

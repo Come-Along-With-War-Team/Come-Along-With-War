@@ -1,26 +1,23 @@
 state = {
 	id = 23
 	name = "STATE_23"
-	manpower = 469992
-
-	state_category = city
-	#impassable = yes
-
+	manpower = 2744692
+	state_category = large_town
 
 	resources = {
-		aluminium = 0
-		chromium = 0
+		aluminium = 11
+		chromium = 12
 		oil = 0
-		rubber = 23
+		rubber = 127
 		steel = 0
-		tungsten = 0
+		tungsten = 12
 	}
 
 	history = {
-		owner = NWB
-		add_core_of = NWB
+		owner = GNM
+		add_core_of = GNM
 	}
 
-	provinces = { 239 240 241 242 243 244 245 246 247 248 249 250 }
+	provinces = { 430 431 432 433 434 435 436 437 438 772 773 774 775 776 777 778 779 780 781 782 783 784 1323 1324 1730 1731 1732 1733 1734 1735 1736 1737 1738 1739 1994 1995 1997 2466 2500 2502 2503 2504 2653 4044 4045 4046 4047 4048 4049 4050 4051 4052 4812 4813 4815 4816 4817 4818 4819 4820 4821 4822 4837 4838 5271 5272 5273 5274 5275 5276 5328 5329 5330 5332 5333 5489 5490 5491 5492 5493 5494 5495 5496 5497 5498 5499 8315 8316 }
 	local_supplies = 0.0
 }

@@ -1,28 +1,23 @@
 state = {
 	id = 57
 	name = "STATE_57"
-	manpower = 133310
-
-	state_category = rural
-	#impassable = yes
-
+	manpower = 3264610
+	state_category = large_town
 
 	resources = {
 		aluminium = 0
 		chromium = 0
 		oil = 0
 		rubber = 0
-		steel = 0
+		steel = 29
 		tungsten = 0
 	}
 
 	history = {
-		owner = LIB
-		add_core_of = LIB
+		owner = SHN
+		add_core_of = SHN
 	}
 
-	provinces = {
-		736 737 9604 9699
-	}
+	provinces = { 7203 7204 7205 7206 7207 7208 7209 7210 7211 7212 7213 7214 7215 7216 7217 7218 7219 7220 7221 7222 7223 7224 7225 7226 7227 7228 7229 7230 7231 7232 7233 7234 7235 7236 7237 7238 7239 7240 7241 7242 7243 7244 7245 7246 7247 7248 7249 7250 7251 7252 7253 7254 7255 7256 7257 7258 7259 7260 7261 7262 7263 7264 7265 7266 7267 7268 7269 7270 7271 7272 7273 7274 7275 7276 7277 7278 7279 7280 7759 7760 7761 8452 8679 8680 8681 8682 }
 	local_supplies = 0.0
 }

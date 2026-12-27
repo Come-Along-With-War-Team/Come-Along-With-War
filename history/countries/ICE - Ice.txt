@@ -1,4 +1,4 @@
-capital = 776
+capital = 32
 
 oob = ""
 

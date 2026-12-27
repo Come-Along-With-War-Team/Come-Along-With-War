@@ -1,27 +1,23 @@
 state = {
 	id = 1
 	name = "STATE_1"
-	manpower = 157134
-
-	state_category = pastoral
-	#impassable = yes
-
+	manpower = 1280596
+	state_category = metropolis
 
 	resources = {
 		aluminium = 0
 		chromium = 0
-		oil = 0
+		oil = 3
 		rubber = 0
 		steel = 0
 		tungsten = 0
 	}
 
 	history = {
-		owner = SLM
-		add_core_of = SLM
-		victory_points = { 1 1 }
+		owner = ASN
+		add_core_of = ASN
 	}
 
-	provinces = { 1 2 3 4 5 6 7 8 10 11 12 13 14 16 17 18 19 20 22 23 25 26 27 }
+	provinces = { 630 632 633 634 635 636 637 638 639 640 641 642 1214 1216 1217 1218 1219 1220 2472 2474 2968 4801 4802 5941 5942 6123 6129 7749 7750 7751 7752 7768 7769 7770 7775 7776 8629 }
 	local_supplies = 0.0
 }

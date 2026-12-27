@@ -1,26 +1,24 @@
 state = {
 	id = 43
 	name = "STATE_43"
-	manpower = 293727
-
-	state_category = town
-	#impassable = yes
-
+	manpower = 1044853
+	state_category = rural
 
 	resources = {
-		aluminium = 1
-		chromium = 1
+		aluminium = 0
+		chromium = 0
 		oil = 0
-		rubber = 14
+		rubber = 0
 		steel = 0
-		tungsten = 1
+		tungsten = 0
 	}
 
 	history = {
-		owner = GNM
-		add_core_of = GNM
+		owner = NUT
+		add_core_of = NUT
+		victory_points = { 5695 35 }
 	}
 
-	provinces = { 562 563 564 565 566 567 568 569 570 }
+	provinces = { 974 980 983 984 1002 1141 1149 1159 1536 3795 3797 3798 3800 3802 3803 3804 5677 5678 5679 5680 5681 5682 5683 5684 5685 5687 5688 5689 5690 5691 5692 5694 5695 5696 5697 5698 8567 }
 	local_supplies = 0.0
 }

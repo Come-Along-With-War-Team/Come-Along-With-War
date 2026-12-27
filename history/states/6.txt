@@ -1,26 +1,26 @@
 state = {
 	id = 6
 	name = "STATE_6"
-	manpower = 233762
-
-	state_category = town
-	#impassable = yes
-
+	manpower = 315178
+	state_category = rural
 
 	resources = {
 		aluminium = 0
 		chromium = 0
 		oil = 0
 		rubber = 0
-		steel = 0
+		steel = 21
 		tungsten = 0
 	}
 
 	history = {
-		owner = PNT
-		add_core_of = PNT
+		owner = BRK
+		add_core_of = BRK
 	}
 
-	provinces = { 44 45 46 47 48 49 50 }
+	provinces = {
+		449 458 1561 2523 2524 2525 2526 2527 2528 2529 2530 2531 2532 2533 3942 3943 3947 5244 5245 5247 5248 5945 5949
+		5950 5954 5955 5956 5958 5959 5960 5961 5963 5964 5968
+	}
 	local_supplies = 0.0
 }

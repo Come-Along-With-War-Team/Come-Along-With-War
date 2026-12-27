@@ -1,26 +1,28 @@
 state = {
 	id = 7
 	name = "STATE_7"
-	manpower = 328582
-
-	state_category = town
-	#impassable = yes
-
+	manpower = 5691260
+	state_category = megalopolis
 
 	resources = {
-		aluminium = 0
-		chromium = 0
-		oil = 0
-		rubber = 0
+		aluminium = 13
+		chromium = 14
+		oil = 8
+		rubber = 4
 		steel = 0
-		tungsten = 0
+		tungsten = 13
 	}
 
 	history = {
-		owner = FRK
-		add_core_of = FRK
+		owner = BTH
+		add_core_of = BTH
 	}
 
-	provinces = { 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 9466 }
+	provinces = {
+		16 17 18 19 461 462 463 722 723 724 725 726 728 730 731 732 733 1809 1810 1811 1812 1813 1814 1815 1816 1817
+		1818 1819 1820 1821 1937 1940 1941 2002 2003 2004 2005 2006 2007 2138 2139 2140 2164 2165 3992 3993 3994 4104
+		4105 4106 4107 4108 4109 4110 4111 4125 4126 4127 4128 4129 4130 4131 4177 4178 4180 4182 4829 5376 5377 5378
+		5379 5380 5381 5382 5521 5799 5823 5825 5826 5827 5829 5830 5831 5841 5844 5846 5847 5848
+	}
 	local_supplies = 0.0
 }

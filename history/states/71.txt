@@ -1,26 +1,23 @@
 state = {
 	id = 71
 	name = "STATE_71"
-	manpower = 64605
-
-	state_category = pastoral
-	#impassable = yes
-
+	manpower = 2356407
+	state_category = city
 
 	resources = {
 		aluminium = 0
 		chromium = 0
 		oil = 0
 		rubber = 0
-		steel = 1
+		steel = 0
 		tungsten = 0
 	}
 
 	history = {
-		owner = RNG
-		add_core_of = RNG
+		owner = WLF
+		add_core_of = WLF
 	}
 
-	provinces = { 871 }
+	provinces = { 216 217 219 1982 1985 1988 2562 2563 2564 2565 2566 2567 2568 3273 3274 3275 3276 3277 3278 3611 3766 3767 3769 3771 4072 4073 4074 4075 4076 4077 4078 4079 4080 4081 4332 4333 4334 4387 4388 4389 4390 4391 4392 5327 5331 5531 5532 5533 5534 5535 5536 5537 5538 5726 5727 5728 5729 5730 5731 5777 5779 5780 6146 6147 6148 6149 6150 8302 }
 	local_supplies = 0.0
 }

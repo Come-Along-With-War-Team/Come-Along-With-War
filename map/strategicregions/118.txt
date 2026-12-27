@@ -1,7 +1,7 @@
-strategic_region = {
+strategic_region={
 	id = 118
 	name = "STRATEGICREGION_118"
-	provinces = { 9227 9228 9229 9230 9231 }
+	provinces = { 7878 7879 8410 8411 }
 	weather = {
 		period = {
 			between = { 0.0 30.0 }

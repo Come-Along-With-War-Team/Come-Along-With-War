@@ -1,11 +1,8 @@
 state = {
 	id = 37
 	name = "STATE_37"
-	manpower = 241558
-
-	state_category = town
-	#impassable = yes
-
+	manpower = 10000
+	state_category = wasteland
 
 	resources = {
 		aluminium = 0
@@ -17,12 +14,10 @@ state = {
 	}
 
 	history = {
-		owner = RMP
-		add_core_of = RMP
+		owner = MOC
+		add_core_of = MOC
 	}
 
-	provinces = {
-		484 485 486 487 9592
-	}
+	provinces = { 10 13 15 514 517 526 }
 	local_supplies = 0.0
 }

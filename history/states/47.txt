@@ -1,26 +1,28 @@
 state = {
 	id = 47
 	name = "STATE_47"
-	manpower = 134620
-
-	state_category = rural
-	#impassable = yes
-
+	manpower = 3855631
+	state_category = megalopolis
 
 	resources = {
 		aluminium = 0
 		chromium = 0
-		oil = 0
-		rubber = 0
+		oil = 2
+		rubber = 90
 		steel = 0
 		tungsten = 0
 	}
 
 	history = {
-		owner = BTH
-		add_core_of = BTH
+		owner = PBR
+		add_core_of = PBR
 	}
 
-	provinces = { 611 612 613 }
+	provinces = {
+		366 367 1039 1040 1041 1042 1043 1044 1045 1046 1047 1048 1049 1050 1537 1538 1539 1541 1542 1543 1545 1546 1547
+		1548 1549 1550 1551 1885 1886 1888 1889 1891 2875 2876 2878 2880 3042 3043 3044 3045 3046 3047 3239 3240 3241
+		3242 3482 3483 3485 3486 3487 3488 3489 3490 4179 4181 4306 4308 4310 4311 4312 4316 4318 4320 4688 4690 4691
+		5515 5516 5517 5518 5519 5520 5522 5523 5524 5525 5526 5527 5528 5529 5530 5824 5828 5832 5973 5977 8365
+	}
 	local_supplies = 0.0
 }

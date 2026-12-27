@@ -1,26 +1,23 @@
 state = {
 	id = 29
 	name = "STATE_29"
-	manpower = 270044
-
-	state_category = large_town
-	#impassable = yes
-
+	manpower = 1593726
+	state_category = city
 
 	resources = {
 		aluminium = 0
 		chromium = 0
 		oil = 0
-		rubber = 0
+		rubber = 110
 		steel = 0
 		tungsten = 0
 	}
 
 	history = {
-		owner = HRS
-		add_core_of = HRS
+		owner = HRT
+		add_core_of = HRT
 	}
 
-	provinces = { 276 277 278 279 280 }
+	provinces = { 246 1428 1429 1540 1544 1552 1887 1890 1945 1946 1947 1948 1949 1950 1951 1952 2314 2315 2316 2317 2318 2319 2320 2321 2877 2879 2881 2882 2883 2884 4950 5970 5971 5972 5974 5975 5976 5978 5979 5980 6112 6113 6114 6116 6119 8341 }
 	local_supplies = 0.0
 }
