@@ -143,6 +143,7 @@
  GENERIC_naval_building_3_desc: ""
  GENERIC_build_more: "Спонсировать стройки"
  GENERIC_build_more_desc: ""
+ GENERIC_tt_build: "Как только будет выбран этот фокус или соседний, национальный дух можно будет улучшить только в одной из веток."
  GENERIC_mil_build: "Военные заводы"
  GENERIC_mil_build_desc: ""
  GENERIC_mil_build_2: "Военные заводы II"

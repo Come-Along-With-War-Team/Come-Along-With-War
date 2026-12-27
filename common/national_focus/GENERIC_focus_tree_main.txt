@@ -895,7 +895,7 @@ focus_tree = {
 			}
 			reduce_focus_completion_cost = {
 				focus = { 
-					GENERIC_traditional_war GENERIC_patriotic_style GENERIC_fortification GENERIC_front GENERIC_fireforce GENERIC_centralisation
+					GENERIC_traditional_war GENERIC_patriotic_style GENERIC_fortification GENERIC_front GENERIC_fireforce GENERIC_centralisation GENERIC_new_doctrine_of_war
 				}
 				cost = 35
 			}
@@ -1318,7 +1318,7 @@ focus_tree = {
 			}
 			reduce_focus_completion_cost = {
 				focus = { 
-					GENERIC_modern_war GENERIC_tank_doctrine GENERIC_suply_on_enemy_territory GENERIC_mechanization GENERIC_fast_strike GENERIC_decentralitsation
+					GENERIC_modern_war GENERIC_tank_doctrine GENERIC_suply_on_enemy_territory GENERIC_mechanization GENERIC_fast_strike GENERIC_decentralitsation GENERIC_new_doctrine_of_war
 				}
 				cost = 35
 			}

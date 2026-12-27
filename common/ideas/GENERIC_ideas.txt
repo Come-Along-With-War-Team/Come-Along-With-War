@@ -3,7 +3,281 @@ ideas = {
 		GENERIC_foundation_of_economy = {
 			picture = CHI_neglected_countryside
 			modifier = {
-				
+				consumer_goods_factor = -0.02
+				production_speed_buildings_factor = 0.02
+				industry_repair_factor = 0.02
+				base_fuel_gain_factor = 0.02
+			}
+		}
+		GENERIC_build_more = {	
+			picture = idea_generic_exploit_mines
+			modifier = {
+				consumer_goods_factor = -0.04
+				production_speed_buildings_factor = 0.04
+				industry_repair_factor = 0.04
+				base_fuel_gain_factor = 0.04
+			}
+		}
+		GENERIC_civ_build = {
+			picture = man_five_year_plan_industry
+			modifier = {
+				consumer_goods_factor = -0.06
+				production_speed_buildings_factor = 0.06
+				industry_repair_factor = 0.06
+				base_fuel_gain_factor = 0.06
+				production_speed_industrial_complex_factor = 0.03
+				production_speed_infrastructure_factor = 0.03
+				production_speed_fuel_silo_factor = 0.03
+			}
+		}
+		GENERIC_civ_build_2 = {
+			picture = man_five_year_plan_industry
+			modifier = {
+				consumer_goods_factor = -0.08
+				production_speed_buildings_factor = 0.08
+				industry_repair_factor = 0.08
+				base_fuel_gain_factor = 0.08
+				production_speed_industrial_complex_factor = 0.06
+				production_speed_infrastructure_factor = 0.06
+				production_speed_fuel_silo_factor = 0.06
+			}
+		}
+		GENERIC_civ_build_3 = {
+			picture = man_five_year_plan_industry
+			modifier = {
+				consumer_goods_factor = -0.1
+				production_speed_buildings_factor = 0.1
+				industry_repair_factor = 0.1
+				base_fuel_gain_factor = 0.1
+				production_speed_industrial_complex_factor = 0.09
+				production_speed_infrastructure_factor = 0.09
+				production_speed_fuel_silo_factor = 0.09
+			}
+		}
+		GENERIC_civ_build_4 = {
+			picture = man_five_year_plan_industry
+			modifier = {
+				consumer_goods_factor = -0.12
+				production_speed_buildings_factor = 0.12
+				industry_repair_factor = 0.12
+				base_fuel_gain_factor = 0.12
+				production_speed_industrial_complex_factor = 0.12
+				production_speed_infrastructure_factor = 0.12
+				production_speed_fuel_silo_factor = 0.12
+			}
+		}
+		GENERIC_civ_build_5 = {
+			picture = man_five_year_plan_industry
+			modifier = {
+				consumer_goods_factor = -0.14
+				production_speed_buildings_factor = 0.14
+				industry_repair_factor = 0.14
+				base_fuel_gain_factor = 0.14
+				production_speed_industrial_complex_factor = 0.15
+				production_speed_infrastructure_factor = 0.15
+				production_speed_fuel_silo_factor = 0.15
+			}
+		}
+		GENERIC_mil_build = {
+			picture = man_five_year_plan_tank
+			modifier = {
+				consumer_goods_factor = -0.06
+				production_speed_buildings_factor = 0.06
+				industry_repair_factor = 0.06
+				base_fuel_gain_factor = 0.06
+				production_speed_arms_factory_factor = 0.03
+				production_speed_supply_node_factor = 0.03
+				production_speed_rail_way_factor = 0.03
+			}
+		}
+		GENERIC_mil_build_2 = {
+			picture = man_five_year_plan_tank
+			modifier = {
+				consumer_goods_factor = -0.08
+				production_speed_buildings_factor = 0.08
+				industry_repair_factor = 0.08
+				base_fuel_gain_factor = 0.08
+				production_speed_arms_factory_factor = 0.06
+				production_speed_supply_node_factor = 0.06
+				production_speed_rail_way_factor = 0.06
+			}
+		}
+		GENERIC_mil_build_3 = {
+			picture = man_five_year_plan_tank
+			modifier = {
+				consumer_goods_factor = -0.1
+				production_speed_buildings_factor = 0.1
+				industry_repair_factor = 0.1
+				base_fuel_gain_factor = 0.1
+				production_speed_arms_factory_factor = 0.09
+				production_speed_supply_node_factor = 0.09
+				production_speed_rail_way_factor = 0.09
+			}
+		}
+		GENERIC_mil_build_4 = {
+			picture = man_five_year_plan_tank
+			modifier = {
+				consumer_goods_factor = -0.12
+				production_speed_buildings_factor = 0.12
+				industry_repair_factor = 0.12
+				base_fuel_gain_factor = 0.12
+				production_speed_arms_factory_factor = 0.12
+				production_speed_supply_node_factor = 0.12
+				production_speed_rail_way_factor = 0.12
+			}
+		}
+		GENERIC_mil_build_5 = {
+			picture = man_five_year_plan_tank
+			modifier = {
+				consumer_goods_factor = -0.14
+				production_speed_buildings_factor = 0.14
+				industry_repair_factor = 0.14
+				base_fuel_gain_factor = 0.14
+				production_speed_arms_factory_factor = 0.15
+				production_speed_supply_node_factor = 0.15
+				production_speed_rail_way_factor = 0.15
+			}
+		}
+		GENERIC_create_army = {
+			picture = tur_coordinated_balkan_armed_forces
+			modifier = {
+				experience_gain_army_factor = 0.02
+				land_mastery_gain_factor = 0.02
+				army_strength_factor = 0.02
+				max_planning_factor = 0.02
+			}
+		}
+		GENERIC_create_navy = {
+			picture = PRC_shipbuilding_industry_bureau
+			modifier = {
+				experience_gain_navy_factor = 0.02
+				naval_mastery_gain_factor = 0.02
+				naval_accidents_chance = -0.02
+				positioning = 0.02
+			}
+		}
+		GENERIC_big_flet = {
+			picture = generic_navy_cruiser_warfare
+			modifier = {
+				experience_gain_navy_factor = 0.04
+				naval_mastery_gain_factor = 0.04
+				naval_accidents_chance = -0.04
+				positioning = 0.04
+				naval_damage_factor = 0.05
+				naval_defense_factor = 0.05
+			}
+		}
+		GENERIC_general_fightings = {
+			picture = generic_navy_cruiser_warfare
+			modifier = {
+				experience_gain_navy_factor = 0.06
+				naval_mastery_gain_factor = 0.06
+				naval_accidents_chance = -0.06
+				positioning = 0.06
+				naval_damage_factor = 0.06
+				naval_defense_factor = 0.06
+				naval_hit_chance = 0.1
+			}
+		}
+		GENERIC_guns_and_steel = {
+			picture = generic_navy_cruiser_warfare
+			modifier = {
+				experience_gain_navy_factor = 0.08
+				naval_mastery_gain_factor = 0.08
+				naval_accidents_chance = -0.08
+				positioning = 0.08
+				naval_damage_factor = 0.07
+				naval_defense_factor = 0.07
+				naval_hit_chance = 0.1
+				navy_org_factor = 0.1
+			}
+		}
+		GENERIC_doctrine = {
+			picture = GER_seeherrschaft
+			modifier = {
+				experience_gain_navy_factor = 0.1
+				naval_mastery_gain_factor = 0.1
+				naval_accidents_chance = -0.1
+				positioning = 0.1
+				naval_damage_factor = 0.08
+				naval_defense_factor = 0.08
+				naval_hit_chance = 0.1
+				navy_org_factor = 0.1
+				naval_critical_score_chance_factor = 0.1
+				naval_enemy_retreat_chance = -0.1
+			}
+		}
+		GENERIC_fast_fleet = {
+			picture = generic_navy_submarines
+			modifier = {
+				experience_gain_navy_factor = 0.04
+				naval_mastery_gain_factor = 0.04
+				naval_accidents_chance = -0.04
+				positioning = 0.04
+				naval_speed_factor = 0.1
+			}
+		}
+		GENERIC_hunting_convoys = {
+			picture = generic_navy_submarines
+			modifier = {
+				experience_gain_navy_factor = 0.06
+				naval_mastery_gain_factor = 0.06
+				naval_accidents_chance = -0.06
+				positioning = 0.06
+				naval_speed_factor = 0.1
+				convoy_raiding_efficiency_factor = 0.1
+			}
+		}
+		GENERIC_attack_and_run = {
+			picture = generic_navy_submarines
+			modifier = {
+				experience_gain_navy_factor = 0.08
+				naval_mastery_gain_factor = 0.08
+				naval_accidents_chance = -0.08
+				positioning = 0.08
+				naval_speed_factor = 0.1
+				convoy_raiding_efficiency_factor = 0.1
+				naval_detection = 0.1
+				naval_retreat_speed = 0.1
+			}
+		}
+		GENERIC_doctrine2 = {
+			picture = GER_seeherrschaft
+			modifier = {
+				experience_gain_navy_factor = 0.1
+				naval_mastery_gain_factor = 0.1
+				naval_accidents_chance = -0.1
+				positioning = 0.1
+				naval_speed_factor = 0.1
+				convoy_raiding_efficiency_factor = 0.1
+				naval_detection = 0.1
+				naval_retreat_speed = 0.1
+				naval_critical_effect_factor = -0.1
+				convoy_retreat_speed = 0.1
+			}
+		}
+		GENERIC_naval_building = {
+			picture = AUS_naval_efficiency_idea
+			modifier = {
+				production_speed_dockyard_factor = 0.02
+				production_speed_coastal_bunker_factor = 0.02 
+				production_speed_naval_base_factor = 0.02 
+			}
+		}
+		GENERIC_naval_building_2 = {
+			picture = AUS_naval_efficiency_idea
+			modifier = {
+				production_speed_dockyard_factor = 0.04
+				production_speed_coastal_bunker_factor = 0.04 
+				production_speed_naval_base_factor = 0.04 
+			}
+		}
+		GENERIC_naval_building_3 = {
+			picture = AUS_naval_efficiency_idea
+			modifier = {
+				production_speed_dockyard_factor = 0.06
+				production_speed_coastal_bunker_factor = 0.06 
+				production_speed_naval_base_factor = 0.06 
 			}
 		}
 		GENERIC_power_of_single_human = {
