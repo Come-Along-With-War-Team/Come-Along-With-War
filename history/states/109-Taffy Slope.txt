@@ -1,0 +1,21 @@
+state = {
+	id = 109
+	name = "STATE_109"
+	manpower = 84570
+	state_category = pastoral
+
+	history = {
+		owner = CND
+		add_core_of = CND
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		975 982 989 992 995 996 1001 1141 1144 1148 1150 1151 1154 1160 1164 1166 1167 1168 1169 5682 5691 5697
+	}
+
+	local_supplies = 0.0
+}

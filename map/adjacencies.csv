@@ -1,6 +1,6 @@
 From;To;Type;Through;start_x;start_y;stop_x;stop_y;adjacency_rule_name;Comment
-233;8447;sea;8212;2024;1653;2028;1647;;
-8542;6856;sea;8212;2055;1646;2058;1641;;
+233;8447;sea;7953;2024;1653;2028;1647;;
+8542;6856;sea;7953;2055;1646;2058;1641;;
 577;4284;sea;8243;2048;855;2050;852;;
 3171;4219;sea;8138;2040;943;2041;937;;
 7785;7130;sea;8369;2316;999;2320;995;;
@@ -127,4 +127,28 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;adjacency_rule_name;Comment
 4374;7775;sea;8039;1876;1431;1873;1423;;
 7775;7769;sea;8043;1871;1409;1877;1402;;
 2138;7616;land;-1;2226;1363;2238;1362;;
+
+
+714;3775;impassable;-1;-1;-1;-1;-1;;GMB Ridge above Butterscotch (Maginot Left Wall)
+714;3792;impassable;-1;-1;-1;-1;-1;;GMB Ridge above Butterscotch (Maginot Left Wall)
+714;3777;impassable;-1;-1;-1;-1;-1;;GMB Ridge above Butterscotch (Maginot Left Wall)
+712;3777;impassable;-1;-1;-1;-1;-1;;GMB Ridge above Butterscotch (Maginot Left Wall)
+3138;1158;impassable;-1;-1;-1;-1;-1;;GMB Ridge above Butterscotch (Maginot Left Wall)
+3141;1158;impassable;-1;-1;-1;-1;-1;;GMB Ridge above Butterscotch (Maginot Left Wall)
+3141;3782;impassable;-1;-1;-1;-1;-1;;GMB Ridge above Butterscotch (Maginot Left Wall)
+3144;3777;impassable;-1;-1;-1;-1;-1;;GMB Ridge above Butterscotch (Maginot Left Wall)
+3781;3782;impassable;-1;-1;-1;-1;-1;;GMB Ridge above Butterscotch (Maginot Left Wall)
+3781;3791;impassable;-1;-1;-1;-1;-1;;GMB Ridge above Butterscotch (Maginot Left Wall)
+3781;3777;impassable;-1;-1;-1;-1;-1;;GMB Ridge above Butterscotch (Maginot Left Wall)
+1967;2285;impassable;-1;-1;-1;-1;-1;;Bearn Ridge (Maginot West Spine)
+1967;4173;impassable;-1;-1;-1;-1;-1;;Bearn Ridge (Maginot West Spine)
+2285;2287;impassable;-1;-1;-1;-1;-1;;Bearn Ridge (Maginot West Spine)
+2287;2865;impassable;-1;-1;-1;-1;-1;;Bearn Ridge (Maginot West Spine)
+2288;2865;impassable;-1;-1;-1;-1;-1;;Bearn Ridge (Maginot West Spine)
+2865;6013;impassable;-1;-1;-1;-1;-1;;Bearn Ridge (Maginot West Spine)
+2865;2286;impassable;-1;-1;-1;-1;-1;;Bearn Ridge (Maginot West Spine)
+4978;6011;impassable;-1;-1;-1;-1;-1;;Bearn Ridge (Maginot West Spine)
+6011;6012;impassable;-1;-1;-1;-1;-1;;Bearn Ridge (Maginot West Spine)
+6012;6013;impassable;-1;-1;-1;-1;-1;;Bearn Ridge (Maginot West Spine)
+6013;2864;impassable;-1;-1;-1;-1;-1;;Bearn Ridge (Maginot West Spine)
 -1;-1;;-1;-1;-1;-1;-1;-1

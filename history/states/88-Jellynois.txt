@@ -1,0 +1,26 @@
+state = {
+	id = 88
+	name = "STATE_88"
+	manpower = 560000
+	state_category = city
+
+	resources = {
+		oil = 14
+	}
+
+	history = {
+		owner = CND
+		add_core_of = CND
+
+		victory_points = { 3923 15 }
+
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+		}
+	}
+
+	provinces = { 3399 3400 3402 3406 3407 3408 3922 3923 3924 5027 5030 5034 }
+
+	local_supplies = 0.0
+}

@@ -1,0 +1,23 @@
+state = {
+	id = 80
+	name = "STATE_80"
+	manpower = 850000
+	state_category = large_city
+
+	history = {
+		owner = CND
+		add_core_of = CND
+
+		victory_points = { 5020 15 }
+
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+		}
+	}
+
+	provinces = { 683 685 686 687 692 693 697 3305 5020 5021 5024 5303 5306 5308 }
+
+	local_supplies = 0.0
+}

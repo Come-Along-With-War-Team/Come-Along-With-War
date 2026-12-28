@@ -1,0 +1,21 @@
+state = {
+	id = 90
+	name = "STATE_90"
+	manpower = 380000
+	state_category = large_town
+
+	history = {
+		owner = CND
+		add_core_of = CND
+
+		victory_points = { 72 10 }
+
+		buildings = {
+			infrastructure = 3
+		}
+	}
+
+	provinces = { 71 72 75 76 78 79 81 82 84 806 2617 3403 3405 8356 }
+
+	local_supplies = 0.0
+}

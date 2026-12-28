@@ -1,0 +1,21 @@
+state = {
+	id = 95
+	name = "STATE_95"
+	manpower = 140000
+	state_category = rural
+
+	history = {
+		owner = CND
+		add_core_of = CND
+
+		victory_points = { 1138 5 }
+
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces = { 1136 1137 1138 1139 2356 2357 }
+
+	local_supplies = 0.0
+}

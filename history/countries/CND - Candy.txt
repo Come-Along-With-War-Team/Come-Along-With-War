@@ -1,4 +1,4 @@
-capital = 12
+capital = 82
 
 oob = ""
 
@@ -8,7 +8,6 @@ set_stability = 0.75
 set_war_support = 0.30
 
 # Starting Politics
-
 
 set_politics = {
     ruling_party = rationalism

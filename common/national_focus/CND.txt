@@ -314,8 +314,8 @@ focus_tree = {
 				level = 3
 				build_only_on_allied = yes
 				fallback = yes
-				start_province = 875
-				target_province = 6391
+				start_province = 679
+				target_province = 1680
 			}
 
 			if = {

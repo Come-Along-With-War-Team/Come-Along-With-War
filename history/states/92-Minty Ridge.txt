@@ -1,0 +1,16 @@
+state = {
+	id = 92
+	name = "STATE_92"
+	manpower = 0
+	state_category = wasteland
+	impassable = yes
+
+	history = {
+		owner = CND
+		add_core_of = CND
+	}
+
+	provinces = { 597 600 602 607 610 1554 3927 4148 4151 4671 4673 4674 4676 4677 4768 4803 4806 5028 5029 5032 5033 }
+
+	local_supplies = 0.0
+}

@@ -1,7 +1,7 @@
 state = {
 	id = 37
 	name = "STATE_37"
-	manpower = 10000
+	manpower = 0
 	state_category = wasteland
 
 	resources = {

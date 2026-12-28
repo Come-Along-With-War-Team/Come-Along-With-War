@@ -1,0 +1,28 @@
+state = {
+	id = 83
+	name = "STATE_83"
+	manpower = 950000
+	state_category = metropolis
+
+	resources = {
+		steel = 14
+	}
+
+	history = {
+		owner = CND
+		add_core_of = CND
+
+		victory_points = { 3307 30 }
+
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			arms_factory = 2
+			air_base = 2
+		}
+	}
+
+	provinces = { 907 911 2694 2695 2699 2700 3302 3303 3304 3306 3307 5304 }
+
+	local_supplies = 0.0
+}
