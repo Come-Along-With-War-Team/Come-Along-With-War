@@ -5,6 +5,7 @@
 		cost = 10
 		x = 48
 		y = 7
+		
 
 	}
 	shared_focus = {
@@ -56,7 +57,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_support_allies2
-		icon = GFX_goal_generic_positive_trade_relations
+		icon = GFX_focus_ROM_pass_a_new_constitution
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_protect_border
@@ -70,7 +71,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_support_allies_3
-		icon = GFX_goal_generic_positive_trade_relations
+		icon = GFX_focus_ROM_a_game_of_politics
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_protect_border
@@ -108,7 +109,7 @@
 	}
 	shared_focus = {
 		id = GENERIC_preventive_strike
-		icon = GFX_focus_secret_rearmament
+		icon = GFX_focus_ROM_protest_royal_meddling
 		cost = 10
 		prerequisite = {
 			focus = GENERIC_our_doctrine

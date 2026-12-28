@@ -1443,6 +1443,17 @@
 		}
 		x = 42
 		y = 2
+		completion_reward = {
+			up_tradition_idea = yes
+			army_experience = 50
+			add_mastery = {
+				amount = 200
+				# FILTERS:
+				folder = land
+				index = 1
+			}
+			add_ideas = GENERIC_front
+		}
 
 	}
 	shared_focus = {
@@ -1454,6 +1465,20 @@
 		}
 		x = 42
 		y = 3
+		completion_reward = {
+			up_tradition_idea = yes
+			army_experience = 50
+			add_tech_bonus = {
+				bonus = 0.25
+				uses = 1
+				category = infantry_weapons
+			}
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				category = artillery
+			}
+		}
 
 	}
 	shared_focus = {
@@ -1466,6 +1491,11 @@
 		}
 		x = 41
 		y = 4
+		completion_reward = {
+			up_tradition_idea = yes
+			army_experience = 65
+			add_ideas = GENERIC_centralisation
+		}
 
 	}
 	shared_focus = {
@@ -1478,6 +1508,17 @@
 		}
 		x = 39
 		y = 5
+		completion_reward = {
+			up_tradition_idea = yes
+			up_modern_idea = yes
+			army_experience = 75
+			add_mastery = {
+				amount = 350
+				# FILTERS:
+				folder = land
+				index = 1
+			}
+		}
 
 	}
 

@@ -1,4 +1,7 @@
-
+our_subject_ruling_category = {
+	GENERIC_parade = {
+	}
+}
 inside_policy = {
 	GENERIC_comeback = {
 		icon = USSR_claim_state_4

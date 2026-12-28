@@ -10,6 +10,12 @@ inside_policy = {
 	picture = GFX_decision_cat_generic_test
 
 }
+our_subject_ruling_category = {
+	icon = eng_move_to_secure_the_dominions
+
+    priority = 89
+
+}
 change_ideology_category = {
 	icon = generic_crisis
 	priority = 90

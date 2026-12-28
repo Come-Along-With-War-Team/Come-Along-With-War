@@ -284,6 +284,23 @@ ideas = {
 				minimum_training_level = -0.15
 			}
 		}
+		GENERIC_front = {
+			picture = yug_all_yugoslavian_regiments
+			modifier = {
+				army_org_factor = 0.08
+				army_morale_factor = 0.08
+				acclimatization_hot_climate_gain_factor = 0.08
+				acclimatization_cold_climate_gain_factor = 0.08
+			}
+		}
+		GENERIC_centralisation = {
+			picture = tur_kemalist_officers
+			modifier = {
+				planning_decay_rate_factor = -0.15
+				command_power_gain_mult = 0.15
+				land_reinforce_rate = 0.15
+			}
+		}
 		GENERIC_modern_war = {
 			picture = generic_acquire_tanks
 			modifier = {
