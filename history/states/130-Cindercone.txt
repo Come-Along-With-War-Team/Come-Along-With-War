@@ -1,0 +1,25 @@
+state = {
+	id = 130
+	name = "STATE_130"
+	manpower = 150000
+	state_category = pastoral
+
+	history = {
+		owner = GMB
+		add_core_of = GMB
+
+		victory_points = { 3411 3 }
+
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces = { 62 67 2577 2580 3409 3411 3413 5259 5451 8627 8628 }
+
+	resources = {
+		coal = 12
+	}
+
+	local_supplies = 0
+}

@@ -1,0 +1,34 @@
+state = {
+    id = 126
+    name = "STATE_126"
+    manpower = 818000
+    state_category = large_city
+
+    history = {
+        owner = GMB
+        add_core_of = GMB
+
+        victory_points = { 5920 25 }
+
+        buildings = {
+            infrastructure = 4
+            industrial_complex = 3
+            arms_factory = 2
+            dockyard = 1
+            air_base = 1
+
+            5920 = {
+                naval_base = 3
+            }
+        }
+    }
+
+    provinces = { 60 5918 5920 5921 5923 5924 5982 5986 }
+
+    resources = {
+        oil = 24
+        rubber = 10
+    }
+
+    local_supplies = 0
+}

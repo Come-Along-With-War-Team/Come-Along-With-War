@@ -1,5 +1,5 @@
 ﻿l_german:
- STATE_22:0 "Kaden"
+ STATE_22:0 "Nera"
  STATE_42:0 "Buine"
  STATE_108:0 "Daglikaylak"
  STATE_119:0 "Bulut"
@@ -808,7 +808,6 @@
  STATE_115:0 "Rampungit"
  STATE_124:0 "Bayawan"
  STATE_127:0 "Shan"
- STATE_141:0 "Nera"
  STATE_148:0 "Kani"
  STATE_182:0 "Nyap"
  STATE_188:0 "Bulaja"

@@ -1,0 +1,25 @@
+state = {
+	id = 138
+	name = "STATE_138"
+	manpower = 180000
+	state_category = rural
+
+	history = {
+		owner = GMB
+		add_core_of = GMB
+
+		victory_points = { 3448 5 }
+
+		buildings = {
+			infrastructure = 2
+
+			3448 = {
+				naval_base = 1
+			}
+		}
+	}
+
+	provinces = { 232 233 234 2869 2870 2871 3448 3449 3450 3451 7771 7772 }
+
+	local_supplies = 0
+}

@@ -1,0 +1,27 @@
+state = {
+	id = 115
+	name = "STATE_115"
+	manpower = 347000
+	state_category = town
+
+	history = {
+		owner = GMB
+		add_core_of = GMB
+
+		victory_points = { 5725 10 }
+
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces = { 1140 1149 1155 1159 1170 5687 5689 5701 5709 5710 5713 5718 5725 }
+
+	resources = {
+		steel = 14
+	}
+
+	local_supplies = 0
+}

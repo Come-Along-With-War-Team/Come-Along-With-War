@@ -1,0 +1,21 @@
+state = {
+	id = 136
+	name = "STATE_136"
+	manpower = 70000
+	state_category = small_island
+
+	history = {
+		owner = GMB
+		add_core_of = GMB
+
+		victory_points = { 8704 1 }
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = { 8431 8432 8435 8702 8703 8704 }
+
+	local_supplies = 0
+}

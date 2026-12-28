@@ -1,4 +1,4 @@
-capital = 22
+capital = 117
 
 oob = ""
 
@@ -25,9 +25,4 @@ set_popularities = {
 recruit_character = GMB_uncle_gumbald
 recruit_character = GMB_aunt_lolly
 
-add_ideas = {
-	GMB_triumvirate_of_candy
-	GMB_overnight_metropolis
-	GMB_dum_dum_doctrine
-	GMB_eight_hundred_years_of_spite
-}
+add_ideas = { GMB_triumvirate_of_candy GMB_overnight_metropolis GMB_dum_dum_doctrine GMB_eight_hundred_years_of_spite }

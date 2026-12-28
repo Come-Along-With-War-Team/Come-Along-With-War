@@ -1,0 +1,28 @@
+state = {
+	id = 22
+	name = "STATE_22"
+	manpower = 260000
+	state_category = city
+
+	history = {
+		owner = GMB
+		add_core_of = GMB
+
+		victory_points = { 3522 15 }
+
+		buildings = {
+			infrastructure = 3
+			dockyard = 2
+			air_base = 1
+
+			3522 = {
+				naval_base = 8
+				naval_supply_hub = 1
+			}
+		}
+	}
+
+	provinces = { 966 3522 3525 3527 }
+
+	local_supplies = 0
+}

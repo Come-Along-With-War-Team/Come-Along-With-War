@@ -1,0 +1,16 @@
+state = {
+	id = 132
+	name = "STATE_132"
+	manpower = 0
+	state_category = wasteland
+	impassable = yes
+
+	history = {
+		owner = GMB
+		add_core_of = GMB
+	}
+
+	provinces = { 560 563 567 568 569 967 970 972 3519 4376 4379 4380 4384 8560 }
+
+	local_supplies = 0
+}
