@@ -4,10 +4,13 @@ oob = ""
 
 set_research_slots = 2
 
+set_autonomy = {
+    target = NUT
+    autonomy_state = autonomy_integrated_puppet
+}
+
 set_stability = 0.75
 set_war_support = 0.30
-
-# Starting Politics
 
 set_politics = {
     ruling_party = rationalism

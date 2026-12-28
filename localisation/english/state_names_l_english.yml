@@ -41,6 +41,11 @@
  STATE_109:"Taffy Slope"
  STATE_110:"Velvet Hills"
 
+# NUT NUT KINGDOM
+ STATE_111:"Duketown"
+ STATE_112:"Nutembourg"
+ STATE_43:"Saint-Pudding"
+
  STATE_1:0 "Assassins"
  STATE_2:0 "Bee"
  STATE_3:0 "Bear"
@@ -82,7 +87,6 @@
  STATE_40:0 "Mushroomia"
  STATE_41:0 "Matthew"
  STATE_42:0 "Nameless"
- STATE_43:0 "Nuts"
  STATE_44:0 "North Woobeewoo"
  STATE_45:0 "Ocean"
  STATE_46:0 "Old City"

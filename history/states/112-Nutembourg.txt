@@ -1,0 +1,26 @@
+state = {
+    id = 112
+    name = "STATE_112"
+    manpower = 284000
+    state_category = rural
+
+    resources = {
+        rubber = 3
+    }
+
+    history = {
+        owner = NUT
+        add_core_of = NUT
+
+        victory_points = { 5685 5 }
+
+        buildings = {
+            infrastructure = 2
+            industrial_complex = 1
+        }
+    }
+
+    provinces = { 984 3798 3803 5677 5680 5685 5690 5695 5698 }
+
+    local_supplies = 0
+}

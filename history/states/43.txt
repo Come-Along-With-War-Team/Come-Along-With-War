@@ -1,26 +1,25 @@
 state = {
 	id = 43
 	name = "STATE_43"
-	manpower = 0
+	manpower = 220000
 	state_category = rural
 
 	resources = {
-		aluminium = 0
-		chromium = 0
-		oil = 0
-		rubber = 0
-		steel = 0
-		tungsten = 0
+		steel = 6
+		coal = 4
 	}
 
 	history = {
 		owner = NUT
 		add_core_of = NUT
+
+		victory_points = { 983 1 }
+
+		buildings = {
+			infrastructure = 2
+		}
 	}
 
-	provinces = {
-		980 983 984 1536 3797 3798 3800 3803 3804 5677 5678 5679 5680 5681 5683 5684 5685 5688 5690 5692 5694 5695 5696
-		5698 8567
-	}
+	provinces = { 980 983 5678 5679 5681 5683 5684 5688 5692 5694 5696 }
 	local_supplies = 0.0
 }
