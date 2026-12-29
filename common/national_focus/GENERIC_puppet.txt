@@ -14,6 +14,12 @@
 		x = 48
 		y = 0
 		completion_reward = {
+			add_ideas = GENERIC_puppet_now
+			add_autonomy_score = {
+				value = 100
+				localization = GENERIC_puppet_now
+			}
+			
 			random_other_country = {
 				limit = {
 					ROOT = { is_puppet_of = PREV }
@@ -21,6 +27,7 @@
 				add_political_power = 50
 				unlock_decision_tooltip = GENERIC_parade
 			}
+			custom_effect_tooltip = GENERIC_puppet_now_tt
 		}
 
 	}
@@ -31,6 +38,13 @@
 		available = { is_puppet = yes }
 		prerequisite = {
 			focus = GENERIC_puppet_now
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = -1
+				is_historical_focus_on = yes
+			}
 		}
 		mutually_exclusive = {
 			focus = GENERIC_peace_way
@@ -44,6 +58,24 @@
 		}
 		x = 47
 		y = 1
+		completion_reward = {
+			add_war_support = 0.1
+			add_political_power = 150
+			swap_ideas = {
+				remove_idea = GENERIC_puppet_now
+				add_idea = GENERIC_arms_way
+			}
+			add_autonomy_score = {
+				value = 350
+				localization = GENERIC_puppet_now
+			}
+			random_other_country = {
+				limit = {
+					ROOT = { is_puppet_of = PREV }
+				}
+				country_event = caww.5
+			}
+		}
 
 	}
 	shared_focus = {
@@ -63,6 +95,45 @@
 		}
 		x = 45
 		y = 2
+		completion_reward = {
+			every_other_country = {
+				limit = {
+					has_opinion = {
+						target = ROOT
+						value > 9
+					}
+				}
+				country_event = caww.6
+				effect_tooltip = {
+					custom_effect_tooltip = effect_tooltip_agree
+					ROOT = {
+						add_autonomy_score = {
+							value = 100
+							localization = GENERIC_allies_offside
+						}
+						add_equipment_to_stockpile = {
+							type = infantry_equipment
+							amount = 500
+							producer = PREV
+						}
+						add_equipment_to_stockpile = {
+							type = support_equipment
+							amount = 500
+							producer = PREV
+						}
+						add_equipment_to_stockpile = {
+							type = artillery_equipment
+							amount = 250
+							producer = PREV
+						}
+					}
+					THIS = {
+						add_political_power = -150
+					}
+				}
+			}
+			custom_effect_tooltip = GENERIC_allies_offside_tt
+		}
 
 	}
 	shared_focus = {

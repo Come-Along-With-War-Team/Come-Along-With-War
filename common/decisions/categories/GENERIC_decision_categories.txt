@@ -12,7 +12,6 @@ inside_policy = {
 }
 our_subject_ruling_category = {
 	icon = eng_move_to_secure_the_dominions
-
     priority = 89
 
 }

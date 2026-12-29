@@ -1,5 +1,214 @@
 our_subject_ruling_category = {
+	GENERIC_ideological_pressure_on_puppet = {
+		days_remove = 35
+		icon = eng_propaganda_campaigns
+		cost = 50
+		target_array = ROOT.subjects
+		target_trigger = {
+			FROM = {
+				OR = {
+					AND = {
+						has_government = collectivism
+						collectivism < 1
+					}
+					AND = {
+						has_government = supremacist
+						supremacist < 1
+					}
+					AND = {
+						has_government = traditionalism
+						traditionalism < 1
+					}
+					AND = {
+						has_government = rationalism
+						rationalism < 1
+					}
+					AND = {
+						has_government = annihilation
+						annihilation < 1
+					}
+				}
+			}
+		}
+		visible = {
+			FROM = {
+				OR = {
+					AND = {
+						has_government = collectivism
+						collectivism < 1
+					}
+					AND = {
+						has_government = supremacist
+						supremacist < 1
+					}
+					AND = {
+						has_government = traditionalism
+						traditionalism < 1
+					}
+					AND = {
+						has_government = rationalism
+						rationalism < 1
+					}
+					AND = {
+						has_government = annihilation
+						annihilation < 1
+					}
+				}
+			}
+		}
+		available = {
+			FROM = { NOT = { has_completed_focus = GENERIC_arms_way } }
+			political_power_daily > 0.3
+		}
+		complete_effect = {
+			if = {
+				limit = {
+					has_government = traditionalism
+				}
+				FROM = {
+					add_timed_idea = {
+						idea = trad_drift
+						days = 40
+					}
+				}
+			}
+			else_if = {
+				limit = {
+					has_government = collectivism
+				}
+				FROM = {
+					add_timed_idea = {
+						idea = coll_drift
+						days = 40
+					}
+				}
+			}
+			else_if = {
+				limit = {
+					has_government = supremacist
+				}
+				FROM = {
+					add_timed_idea = {
+						idea = supr_drift
+						days = 40
+					}
+				}
+			}
+			else_if = {
+				limit = {
+					has_government = rationalism
+				}
+				FROM = {
+					add_timed_idea = {
+						idea = rat_drift
+						days = 40
+					}
+				}
+			}
+			else_if = {
+				limit = {
+					has_government = annihilation
+				}
+				FROM = {
+					add_timed_idea = {
+						idea = ann_drift
+						days = 40
+					}
+				}
+			}
+			FROM = {
+				add_popularity = {
+					ideology = ROOT
+					popularity = 0.05
+				}
+			}
+		}
+		modifier = {
+			political_power_cost = 0.3
+		}
+		remove_effect = {
+			FROM = {
+				add_popularity = {
+					ideology = ROOT
+					popularity = 0.05
+				}
+			}
+		}
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 15
+				FROM = {
+					OR = {
+						AND = {
+							has_government = collectivism
+							collectivism < 0.5
+						}
+						AND = {
+							has_government = supremacist
+							supremacist < 0.5
+						}
+						AND = {
+							has_government = traditionalism
+							traditionalism < 0.5
+						}
+						AND = {
+							has_government = rationalism
+							rationalism < 0.5
+						}
+						AND = {
+							has_government = annihilation
+							annihilation < 0.5
+						}
+					}
+				}
+			}
+		}
+	}
 	GENERIC_parade = {
+		days_remove = 35
+		icon = eng_propaganda_campaigns
+		cost = 75
+		days_re_enable = 100
+		target_array = ROOT.subjects
+		target_trigger = {
+			FROM = {
+				has_completed_focus = GENERIC_puppet_now
+			}
+		}
+		visible = {
+			FROM = {
+				has_completed_focus = GENERIC_puppet_now
+			}
+		}
+		available = {
+			FROM = { has_completed_focus = GENERIC_puppet_now }
+			political_power_daily > 0.1
+			has_stability < 0.9
+		}
+		complete_effect = {
+			add_timed_idea = {
+				idea = GENERIC_parade
+				days = 50
+			}
+			FROM = {
+				add_timed_idea = {
+					idea = GENERIC_parade
+					days = 50
+				}
+				add_popularity = {
+					ideology = ROOT
+					popularity = 0.05
+				}
+			}
+		}
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 15
+				has_stability < 0.3
+			}
+		}
 	}
 }
 inside_policy = {

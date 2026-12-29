@@ -1,5 +1,67 @@
 ideas = {
     country = {
+		GENERIC_puppet_now = {
+			picture = tur_disorganised_armed_forces
+			modifier = {
+				autonomy_gain = 0.25
+				master_ideology_drift = 0.02
+				overlord_trade_cost_factor = -0.05
+				license_subject_master_purchase_cost = -0.05
+			}
+		}
+		GENERIC_arms_way = {
+			picture = SPR_masters_of_our_own_fate
+			modifier = {
+				autonomy_gain = 0.5
+				autonomy_gain_global_factor = 0.05
+				autonomy_gain_warscore_factor = 0.15
+				autonomy_gain_trade_factor = 0.15
+				master_ideology_drift = -0.05
+				overlord_trade_cost_factor = 0.15
+				license_subject_master_purchase_cost = 0.15
+			}
+		}
+		trad_drift = {
+			picture = generic_immigration
+			modifier = {
+				traditionalism_drift = 0.1
+			}
+		}
+		coll_drift = {
+			picture = eng_tackle_capitalism
+			modifier = {
+				collectivism_drift = 0.1
+			}
+		}
+		supr_drift = {
+			picture = FIN_a_fascist_regime
+			modifier = {
+				supremacist_drift = 0.1
+			}
+		}
+		rat_drift = {
+			picture = jap_duplicate_research
+			modifier = {
+				rationalism_drift = 0.1
+			}
+		}
+		ann_drift = {
+			picture = eng_imperial_conscription
+			modifier = {
+				annihilation_drift = 0.1
+			}
+		}
+		GENERIC_parade = {
+			picture = HUN_the_rakosi_battalion_idea
+			modifier = {
+				stability_weekly = 0.0001
+				party_popularity_stability_factor = 0.1
+				war_stability_factor = 0.1
+				experience_gain_army_factor = 0.05
+				experience_gain_air_factor = 0.05
+				experience_gain_navy_factor = 0.05
+			}
+		}
 		GENERIC_foundation_of_economy = {
 			picture = CHI_neglected_countryside
 			modifier = {

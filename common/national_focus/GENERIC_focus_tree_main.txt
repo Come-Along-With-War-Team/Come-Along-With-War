@@ -356,6 +356,17 @@ focus_tree = {
 		mutually_exclusive = {
 			focus = GENERIC_right
 		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = -1
+				is_historical_focus_on = yes
+				NOT = { 
+					has_government = collectivism
+					has_government = rationalism
+				}
+			}
+		}
 		offset = {
 			x = 6
 			y = 0
@@ -751,6 +762,17 @@ focus_tree = {
 		}
 		mutually_exclusive = {
 			focus = GENERIC_left
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = -1
+				is_historical_focus_on = yes
+				NOT = { 
+					has_government = traditionalism
+					has_government = supremacist
+				}
+			}
 		}
 		offset = {
 			x = -6

@@ -75,6 +75,8 @@
  our_subject_ruling_category_desc: "Нам откроются новые решения по взаимодействию со своими субьектами как только они начнут выполнять фокусы из ветки §YТеперь марионетка§!"
  GENERIC_parade: "Провести парад: [FROM.GetName]"
  GENERIC_parade_desc: ""
+ GENERIC_ideological_pressure_on_puppet: "Вбить [ROOT.GetRulingIdeology]: [FROM.GetName]"
+ GENERIC_ideological_pressure_on_puppet_desc: ""
  #######
  inside_policy: "Внутреняя политика"
  inside_policy_desc: "Временное описание просто для того, чтобы картинка могла появится. Они не появляются без описания в категории решений."

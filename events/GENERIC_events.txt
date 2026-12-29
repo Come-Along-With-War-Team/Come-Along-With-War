@@ -111,3 +111,99 @@ country_event = {
 		FROM = { country_event = no.1 }
 	}
 }
+country_event = {
+	id = caww.5
+	title = caww.5.t
+	desc = caww.5.d
+	picture = GFX_report_event_generic_lands
+    is_triggered_only = yes
+
+	option = {
+		name = caww.5.a
+		add_stability = -0.05
+		add_political_power = -70
+		add_war_support = 0.01
+	}
+}
+country_event = {
+	id = caww.6
+	title = caww.6.t
+	desc = caww.6.d
+	picture = GFX_report_event_generic_lands
+    is_triggered_only = yes
+
+	option = {
+		name = caww.6.a
+		ai_chance = {
+			base = 3
+			
+		}
+		add_political_power = -150
+		FROM = {
+			country_event = yes.1
+			add_autonomy_score = {
+				value = 100
+				localization = GENERIC_allies_offside
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 500
+				producer = ROOT
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 500
+				producer = ROOT
+			}
+			add_equipment_to_stockpile = {
+				type = artillery_equipment
+				amount = 250
+				producer = ROOT
+			}
+		}
+	}
+	option = {
+		name = caww.6.b
+		ai_chance = {
+			base = 2
+			
+		}
+		add_political_power = -30
+		FROM = { 
+			country_event = caww.7
+			effect_tooltip = {
+				add_political_power = 100
+				add_stability = 0.01
+				add_war_support = 0.01
+				army_experience = 5
+			}
+		}
+	}
+	option = {
+		name = caww.6.c
+		ai_chance = {
+			base = 1
+			
+		}
+		add_political_power = 30
+		add_stability = 0.01
+		FROM = {
+			country_event = no.1
+		}
+	}
+}
+country_event = {
+	id = caww.7
+	title = caww.7.t
+	desc = caww.7.d
+	picture = GFX_report_event_generic_lands
+    is_triggered_only = yes
+
+	option = {
+		name = caww.7.a
+		add_political_power = 100
+		add_stability = 0.01
+		add_war_support = 0.01
+		army_experience = 5
+	}
+}

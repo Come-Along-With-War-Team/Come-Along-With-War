@@ -1,7 +1,7 @@
 ﻿l_russian:
  GENERIC_create_army2: "Армия и стройки"
- GENERIC_puppet_now2: "Независимость?"
- GENERIC_now_together2: "[ROOT.GetFactionName]"
+ GENERIC_puppet_now2: "Вассалитет"
+ GENERIC_now_together2: "Альянс"
  GENERIC_left2: "Левый путь"
  GENERIC_right2: "Правый путь"
  ####
@@ -216,6 +216,8 @@
  GENERIC_new_doctrine_of_war_desc: ""
  GENERIC_support_from_state_modifier: "Поддержка государства"
  
+ GENERIC_allies_offside_tt: "\nВ любой стране, которая будет хотя бы минимально положительного мнения о нас, произойдёт данное событие."
+ GENERIC_puppet_now_tt: "\nМы будем разблокировать для своей метрополии новые решения по взаимодействию с [ROOT.GetAdjective]ой территорией всякий раз, когда будем выполнять фокусы из ветки §Y[ROOT.GetLeader] смиряется§!"
  GENERIC_puppet_now: "[ROOT.GetName] теперь марионетка"
  GENERIC_puppet_now_desc: ""
  GENERIC_arms_way: "Тропа войны"
