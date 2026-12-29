@@ -96,6 +96,12 @@
  STATE_16:"Aquamarine"
  STATE_156:"Ruby Ridge"
 
+# RNG ENGAGEMENT RING
+ STATE_157:"Solitaire"
+ STATE_158:"Filigree"
+ STATE_159:"Bezelford"
+ STATE_55:"Hallmark"
+
  STATE_1:0 "Assassins"
  STATE_2:0 "Bee"
  STATE_3:0 "Bear"
@@ -146,7 +152,6 @@
  STATE_52:0 "Raggedy"
  STATE_53:0 "Rock"
  STATE_54:0 "Rump"
- STATE_55:0 "Engagement Ring"
  STATE_56:0 "Soft"
  STATE_57:0 "Shiney Isles"
  STATE_58:0 "Skeleton"

@@ -1,0 +1,28 @@
+state = {
+    id = 157
+    name = "STATE_157"
+    manpower = 629050
+    state_category = city
+
+    history = {
+        owner = RNG
+        add_core_of = RNG
+
+        victory_points = { 4959 25 }
+
+        buildings = {
+            infrastructure = 4
+            industrial_complex = 3
+            arms_factory = 1
+            air_base = 1
+
+            4959 = {
+                naval_base = 2
+            }
+        }
+    }
+
+    provinces = { 2103 2104 2106 4952 4954 4955 4956 4957 4958 4959 4960 5253 5255 }
+
+    local_supplies = 0
+}

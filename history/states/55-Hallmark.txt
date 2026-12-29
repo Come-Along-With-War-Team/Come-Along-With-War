@@ -1,0 +1,25 @@
+state = {
+	id = 55
+	name = "STATE_55"
+	manpower = 248930
+	state_category = rural
+
+	history = {
+		owner = RNG
+		add_core_of = RNG
+
+		buildings = {
+			infrastructure = 2
+		}
+		victory_points = { 5544 1 }
+	}
+
+	resources = {
+		steel = 8
+		coal = 6
+		rubber = 2
+	}
+
+	provinces = { 709 710 711 713 1614 3615 3616 3617 3618 3619 3620 3621 3716 3719 5544 5545 5547 8361 }
+	local_supplies = 0.0
+}

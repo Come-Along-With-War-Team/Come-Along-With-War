@@ -1,0 +1,22 @@
+state = {
+    id = 159
+    name = "STATE_159"
+    manpower = 315000
+    state_category = rural
+
+    history = {
+        owner = RNG
+        add_core_of = RNG
+
+        victory_points = { 2799 5 }
+
+        buildings = {
+            infrastructure = 2
+            industrial_complex = 2
+        }
+    }
+
+    provinces = { 675 1610 1611 1612 1613 1615 1616 2795 2796 2797 2798 2799 3083 5254 }
+
+    local_supplies = 0
+}
