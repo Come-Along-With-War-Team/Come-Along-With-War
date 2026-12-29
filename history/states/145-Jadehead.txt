@@ -1,0 +1,21 @@
+state = {
+	id = 145
+	name = "STATE_145"
+	manpower = 180000
+	state_category = rural
+
+	history = {
+		owner = EMR
+		add_core_of = EMR
+
+		victory_points = { 6880 10 }
+
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces = { 6880 6882 6884 6887 }
+
+	local_supplies = 0
+}

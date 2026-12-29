@@ -1,0 +1,17 @@
+state = {
+    id = 156
+    name = "STATE_156"
+    manpower = 0
+    state_category = wasteland
+
+    impassable = yes
+
+    history = {
+        owner = EMR
+        add_core_of = EMR
+    }
+
+    provinces = { 6844 6845 6865 6874 6913 }
+
+    local_supplies = 0
+}

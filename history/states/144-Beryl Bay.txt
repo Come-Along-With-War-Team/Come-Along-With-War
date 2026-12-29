@@ -1,0 +1,28 @@
+state = {
+    id = 144
+    name = "STATE_144"
+    manpower = 423500
+    state_category = city
+
+    history = {
+        owner = EMR
+        add_core_of = EMR
+
+        buildings = {
+            infrastructure = 3
+            industrial_complex = 2
+            dockyard = 1
+            air_base = 1
+
+            6904 = {
+                naval_base = 2
+            }
+        }
+
+        victory_points = { 6904 20 }
+    }
+
+    provinces = { 6824 6872 6873 6901 6902 6904 6905 }
+
+    local_supplies = 0
+}

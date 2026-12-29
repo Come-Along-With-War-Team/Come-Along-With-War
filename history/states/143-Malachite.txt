@@ -1,0 +1,30 @@
+state = {
+    id = 143
+    name = "STATE_143"
+    manpower = 280500
+    state_category = town
+
+    history = {
+        owner = EMR
+        add_core_of = EMR
+
+        buildings = {
+            infrastructure = 3
+            industrial_complex = 1
+
+            6803 = {
+                naval_base = 1
+            }
+        }
+
+        victory_points = { 6803 10 }
+    }
+
+    resources = {
+        steel = 8
+    }
+
+    provinces = { 6800 6802 6803 6804 6896 6897 }
+
+    local_supplies = 0
+}

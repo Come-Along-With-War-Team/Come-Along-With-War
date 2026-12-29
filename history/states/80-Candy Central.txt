@@ -18,6 +18,10 @@ state = {
 		}
 	}
 
+	resources = {
+		rubber = 10
+	}
+
 	provinces = { 683 685 686 687 692 693 697 3305 5020 5021 5024 5303 5306 5308 }
 
 	local_supplies = 0.0

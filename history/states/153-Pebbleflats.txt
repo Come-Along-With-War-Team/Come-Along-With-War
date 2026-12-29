@@ -1,0 +1,25 @@
+state = {
+	id = 153
+	name = "STATE_153"
+	manpower = 160000
+	state_category = pastoral
+
+	history = {
+		owner = EMR
+		add_core_of = EMR
+
+		victory_points = { 6780 1 }
+
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces = { 6775 6776 6777 6778 6779 6780 6781 6782 6783 6784 6785 6786 6787 6805 6806 6807 6831 6833 8459 }
+
+	resources = {
+		tungsten = 14
+	}
+
+	local_supplies = 0
+}
