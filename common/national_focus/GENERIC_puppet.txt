@@ -316,6 +316,34 @@
 		}
 		x = 48
 		y = 2
+		completion_reward = {
+			if = {
+				limit = {
+					has_completed_focus = GENERIC_arms_way
+				}
+				add_autonomy_score = {
+					value = 500
+					localization = GENERIC_allies_inside
+				}
+				unlock_decision_tooltip = GENERIC_allies_inside
+			}
+			else = {
+				add_autonomy_score = {
+					value = 100
+					localization = GENERIC_allies_inside
+				}
+				add_ideas = GENERIC_allies_inside
+				random_other_country = {
+					limit = {
+						ROOT = { is_puppet_of = PREV }
+					}
+					add_stability = 0.04
+					add_war_support = 0.04
+					unlock_decision_tooltip = GENERIC_debt
+					
+				}
+			}
+		}
 
 	}
 	shared_focus = {

@@ -293,8 +293,97 @@ our_subject_ruling_category = {
 
 		}
 	}
+	GENERIC_debt = {
+		days_remove = 7
+		days_re_enable = 70
+		icon = hol_attract_foreign_investors
+		target_array = ROOT.subjects
+		target_trigger = {
+			FROM = {
+				has_completed_focus = GENERIC_allies_inside
+				has_completed_focus = GENERIC_peace_way
+			}
+		}
+		visible = {
+			FROM = {
+				has_completed_focus = GENERIC_allies_inside
+				has_completed_focus = GENERIC_peace_way
+			}
+		}
+		available = {
+			has_stability > 0.7
+			political_power_daily > 0.05
+		}
+		complete_effect = {
+			add_stability = -0.02
+		}
+		remove_effect = {
+			add_political_power = 100
+			FROM = { 
+				country_event = caww.9
+				effect_tooltip = { 
+					add_political_power = -100
+					add_autonomy_score = {
+						value = 25
+						localization = GENERIC_debt
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			base = 0
+			modifier = {
+				has_political_power < -125
+				add = 15
+			}
+		}
+	}
 }
 inside_policy = {
+	GENERIC_allies_inside = {
+		days_remove = 25
+		days_re_enable = 1
+		icon = generic_speech
+		cost = 100
+		target_array = ROOT.allies
+		target_trigger = {
+			FROM = {
+				ROOT = { is_puppet_of = PREV }
+			}
+		}
+		visible = {
+			FROM = {
+				ROOT = { is_puppet_of = PREV }
+			}
+		}
+		available = {
+			political_power_daily > 0.3
+		}
+		complete_effect = {
+			FROM = {
+				add_popularity = {
+					ideology = THIS
+					popularity = -0.05
+				}
+				
+			}
+		}
+		modifier = { political_power_cost = 0.3 }
+		remove_effect = {
+			add_autonomy_score = {
+				value = 10
+				localization = GENERIC_allies_inside
+			}
+			FROM = {
+				add_stability = -0.01
+				add_war_support = -0.01
+			}
+		}
+		ai_will_do = {
+			base = 1
+			
+		}
+	}
 	GENERIC_comeback = {
 		icon = USSR_claim_state_4
 		fire_only_once = yes

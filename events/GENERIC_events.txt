@@ -233,3 +233,20 @@ country_event = {
 		FROM = { country_event = no.1 }
 	}
 }
+country_event = {
+	id = caww.9
+	title = caww.9.t
+	desc = caww.9.d
+	picture = GFX_report_event_generic_lands
+    is_triggered_only = yes
+
+	option = {
+		name = caww.9.a
+		add_political_power = -100
+		add_autonomy_score = {
+			value = 25
+			localization = GENERIC_debt
+		}
+		effect_tooltip = { FROM = { add_political_power = 100 } }
+	}
+}

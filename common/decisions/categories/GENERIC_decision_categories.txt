@@ -38,7 +38,7 @@ change_ideology_category = {
 				collectivism < 0.75
 			}
 			AND = {
-				has_government =  traditionalism
+				has_government = traditionalism
 				 traditionalism < 0.75
 			}
 			AND = {

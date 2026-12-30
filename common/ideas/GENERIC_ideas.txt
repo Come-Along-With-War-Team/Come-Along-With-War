@@ -45,6 +45,19 @@ ideas = {
 				license_subject_master_purchase_cost = 0.15
 			}
 		}
+		GENERIC_allies_inside = {
+			picture = CHL_the_Hacienda_inquilinaje_system
+			available = { is_puppet = yes }
+			modifier = {
+				political_power_factor = 0.15
+				drift_defence_factor = 0.15
+				stability_factor = 0.15
+				political_advisor_cost_factor = -0.5
+				army_chief_cost_factor = -0.25
+				air_chief_cost_factor = -0.25
+				navy_chief_cost_factor = -0.25
+			}
+		}
 		trad_drift = {
 			picture = generic_immigration
 			modifier = {

@@ -91,6 +91,8 @@
  GENERIC_explore_res_decision_desc: ""
  GENERIC_unite_road_decision: "Объединить [Root.Capital.GetName] и [FROM.Capital.GetName]"
  GENERIC_unite_road_decision_desc: ""
+ GENERIC_debt: "Занять средства у: [FROM.GetName]"
+ GENERIC_debt_desc: ""
  #######
  inside_policy: "Внутреняя политика"
  inside_policy_desc: "Временное описание просто для того, чтобы картинка могла появится. Они не появляются без описания в категории решений."
