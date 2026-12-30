@@ -33,4 +33,77 @@ on_actions = {
 			}
 		}
 	}
+	on_state_control_changed = {
+		effect = {
+			if = {
+				limit = {
+					FROM.FROM = { owner = { has_idea = GENERIC_collab } }
+				}
+				if =  {
+					limit = {
+						ROOT = { 
+							has_country_flag = take_from_flag
+							any_enemy_country = { FROM = { is_puppet_of = PREV } }
+						}
+					}
+					ROOT = {
+						clr_country_flag = take_from_flag
+						set_autonomy = {
+							target = FROM
+							autonomous_state = autonomy_supervised_state
+							end_wars = yes
+							end_civil_wars = no
+							keep_subjects = no
+						}
+					}
+					FROM = {
+						add_autonomy_score = {
+							value = 250
+							localization = GENERIC_collab
+						}
+						add_ideas = GENERIC_collab
+					}
+				}
+				else = { 
+				}
+			}
+		}
+	}
+	on_subject_free = { 
+		effect = {  
+			if = {
+				limit = {
+					ROOT = { has_completed_focus = GENERIC_prepare_resistance_army }
+				}
+				division_template = {
+					name = "Liberate army"
+					regiments = {
+						penal_battalion = { x = 0 y = 0 }
+						penal_battalion = { x = 0 y = 1 }
+						penal_battalion = { x = 0 y = 2 }
+						penal_battalion = { x = 0 y = 3 }
+						penal_battalion = { x = 0 y = 4 }
+					}
+				}
+				random_owned_state = {
+					create_unit = {
+						division = "name = \"Liberate army\" division_template = \"Liberate army\" start_experience_factor = 1"
+						owner = ROOT
+					}
+					create_unit = {
+						division = "name = \"Liberate army\" division_template = \"Liberate army\" start_experience_factor = 1"
+						owner = ROOT
+					}
+					create_unit = {
+						division = "name = \"Liberate army\" division_template = \"Liberate army\" start_experience_factor = 1"
+						owner = ROOT
+					}
+					create_unit = {
+						division = "name = \"Liberate army\" division_template = \"Liberate army\" start_experience_factor = 1"
+						owner = ROOT
+					}
+				}
+			}
+		} 
+	}
 }

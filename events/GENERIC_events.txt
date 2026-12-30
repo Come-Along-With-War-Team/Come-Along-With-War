@@ -207,3 +207,29 @@ country_event = {
 		army_experience = 5
 	}
 }
+country_event = {
+	id = caww.8
+	title = caww.8.t
+	desc = caww.8.d
+	picture = GFX_report_event_generic_lands
+    is_triggered_only = yes
+
+	option = {
+		name = caww.8.a
+		ai_chance = {
+			base = 5
+		}
+		add_political_power = -300
+		set_country_flag = take_from_flag
+		FROM = { country_event = yes.1 }
+		custom_effect_tooltip = collaboration_agreevment_tt
+	}
+	option = {
+		name = caww.8.b
+		ai_chance = {
+			base = 1
+		}
+		add_political_power = 20
+		FROM = { country_event = no.1 }
+	}
+}

@@ -15,6 +15,11 @@ our_subject_ruling_category = {
     priority = 89
 
 }
+GENERIC_raids = {
+	icon = INS_militias
+    priority = 100
+	visible = { is_puppet = yes }
+}
 change_ideology_category = {
 	icon = generic_crisis
 	priority = 90

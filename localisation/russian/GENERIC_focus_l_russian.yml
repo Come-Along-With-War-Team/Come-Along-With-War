@@ -244,6 +244,9 @@
  GENERIC_unite_army_desc: ""
  GENERIC_its_time: "[ROOT.GetAdjectiveCap]ое заявление"
  GENERIC_its_time_desc: ""
+ collaboration_agreevment_tt: "\n[FROM.GetName], сразу после того как мы оккупируем хотя бы один из из регионов, перейдёт на нашу сторону в текущем конфликте и станет нашим §Yподконтрольным государством§! с растущей автономией. §R[FROM.GetAdjectiveCap]ие территории после этого нам не получить!§!"
+ effect_tooltip_agree_col: "\n§YЭффект в случае согласия и последующей оккупации хотя бы одного нашего региона со стороны державы [THIS.GetName]§!"
+ GENERIC_prepare_resistance_army_tt: "\nСразу после освобождения мы получим 4 укомплектованные §Yдивизии ополчения§! из 5 батальонов"
  
  GENERIC_now_together: "[ROOT.GetName] теперь не одни"
  GENERIC_now_together_desc: ""

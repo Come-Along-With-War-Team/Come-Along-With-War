@@ -82,7 +82,13 @@
 		id = GENERIC_allies_offside
 		icon = GFX_goal_generic_military_deal
 		cost = 10
-		available = { is_puppet = yes }
+		available = { 
+			is_puppet = yes
+			has_opinion = {
+				target = ROOT
+				value > 9
+			}
+		}
 		prerequisite = {
 			focus = GENERIC_arms_way
 		}
@@ -98,6 +104,7 @@
 		completion_reward = {
 			every_other_country = {
 				limit = {
+					NOT = { has_war_with = ROOT }
 					has_opinion = {
 						target = ROOT
 						value > 9
@@ -140,7 +147,15 @@
 		id = GENERIC_collab
 		icon = GFX_goal_generic_dangerous_deal
 		cost = 10
-		available = { is_puppet = yes }
+		available = { 
+			is_puppet = yes
+			any_other_country = {
+				ROOT = { is_puppet_of = PREV }
+				has_war = yes
+			}
+			compare_autonomy_state > autonomy_integrated_puppet
+			compare_autonomy_progress_ratio > 0.5
+		}
 		prerequisite = {
 			focus = GENERIC_allies_offside
 		}
@@ -153,6 +168,34 @@
 		}
 		x = 45
 		y = 3
+		completion_reward = {
+			random_other_country = {
+				limit = {
+					any_enemy_country = { ROOT = { is_puppet_of = PREV } }
+				}
+				country_event = caww.8
+				effect_tooltip = {
+					custom_effect_tooltip = effect_tooltip_agree_col
+					ROOT = {
+						add_autonomy_score = {
+							value = 250
+							localization = GENERIC_collab
+						}
+						add_ideas = GENERIC_collab
+					}
+					THIS = {
+						add_political_power = -300
+						set_autonomy = {
+							target = ROOT
+							autonomous_state = autonomy_supervised_state
+							end_wars = no
+							end_civil_wars = no
+							keep_subjects = no
+						}
+					}
+				}
+			}
+		}
 
 	}
 	shared_focus = {
@@ -172,6 +215,14 @@
 		}
 		x = 47
 		y = 3
+		completion_reward = {
+			add_political_power = 100
+			add_autonomy_score = {
+				value = 100
+				localization = GENERIC_raids
+			}
+			unlock_decision_category_tooltip = GENERIC_raids
+		}
 
 	}
 	shared_focus = {
@@ -191,6 +242,16 @@
 		}
 		x = 47
 		y = 4
+		completion_reward = {
+			army_experience = 15
+			add_autonomy_score = {
+				value = 200
+				localization = GENERIC_prepare_resistance_army
+			}
+			add_offsite_building = { type = arms_factory level = 2 }
+			custom_effect_tooltip = GENERIC_prepare_resistance_army_tt
+			set_country_flag = GENERIC_prepare_resistance_army_flag
+		}
 
 	}
 	shared_focus = {
@@ -213,6 +274,28 @@
 		}
 		x = 49
 		y = 1
+		completion_reward = {
+			add_stability = 0.1
+			add_political_power = 200
+			swap_ideas = {
+				remove_idea = GENERIC_puppet_now
+				add_idea = GENERIC_peace_way
+			}
+			add_autonomy_score = {
+				value = 100
+				localization = GENERIC_peace_way
+			}
+			random_other_country = {
+				limit = {
+					ROOT = { is_puppet_of = PREV }
+				}
+				add_political_power = 125
+				add_stability = 0.05
+				unlock_decision_tooltip = GENERIC_unite_road_decision
+				unlock_decision_tooltip = GENERIC_explore_res_decision
+				
+			}
+		}
 
 	}
 	shared_focus = {

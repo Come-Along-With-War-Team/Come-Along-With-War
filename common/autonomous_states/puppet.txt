@@ -1,6 +1,6 @@
 autonomy_state = {
 	id = autonomy_puppet
-	
+	use_overlord_color = yes
 	default = yes
 	is_puppet = yes
 	

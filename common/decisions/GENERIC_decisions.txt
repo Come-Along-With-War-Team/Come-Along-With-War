@@ -210,6 +210,89 @@ our_subject_ruling_category = {
 			}
 		}
 	}
+	GENERIC_unite_road_decision = {
+		days_remove = 80
+		icon = generic_train
+		cost = 75
+		fire_only_once = yes
+		target_array = ROOT.subjects
+		target_trigger = {
+			FROM = {
+				has_completed_focus = GENERIC_peace_way
+			}
+		}
+		visible = {
+			FROM = {
+				has_completed_focus = GENERIC_peace_way
+			}
+		}
+		available = {
+			FROM = { has_completed_focus = GENERIC_peace_way }
+			
+		}
+		modifier = {
+			production_speed_infrastructure_factor = 0.15
+			production_speed_rail_way_factor = 0.15
+		}
+		remove_effect = {
+			capital_scope = {
+				FROM = {
+					build_railway = {
+						level = 3
+						build_only_on_allied = yes
+						start_state = capital
+						target_state = PREV
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			base = 15
+
+		}
+	}
+	GENERIC_explore_res_decision = {
+		days_remove = 40
+		days_re_enable = 100
+		icon = generic_train
+		cost = 100
+		target_array = ROOT.subjects
+		target_trigger = {
+			FROM = {
+				has_completed_focus = GENERIC_peace_way
+			}
+		}
+		visible = {
+			FROM = {
+				has_completed_focus = GENERIC_peace_way
+			}
+		}
+		available = {
+			FROM = { has_completed_focus = GENERIC_peace_way }
+			
+		}
+		complete_effect = {
+			FROM = { 
+				add_political_power = 20
+				add_timed_idea = {
+					idea = GENERIC_explore_res
+					days = 40
+				}
+			}
+		}
+		modifier = {
+			local_resources_factor = 0.15
+			min_export = -0.05
+			trade_opinion_factor = 0.05
+		}
+		remove_effect = {
+			FROM = { random_controlled_state = { add_extra_state_shared_building_slots = 1 } }
+		}
+		ai_will_do = {
+			base = 15
+
+		}
+	}
 }
 inside_policy = {
 	GENERIC_comeback = {
@@ -476,6 +559,267 @@ inside_policy = {
 			add_popularity = {
 				ideology = ROOT
 				popularity = -0.03
+			}
+		}
+	}
+}
+GENERIC_raids = {
+	GENERIC_raid_on_infrastructure = {
+		days_remove = 25
+		days_re_enable = 60
+		icon = generic_motorized
+		cost = 45
+		state_target = yes
+		target_array = FROM.owned_states
+		target_trigger = {
+			FROM = {
+				is_controlled_by_ROOT_or_ally = yes
+				OR = {
+					infrastructure > 0
+					rail_way > 0
+				}
+			}
+		}
+		visible = {
+			FROM = {
+				is_controlled_by_ROOT_or_ally = yes
+				OR = {
+					infrastructure > 0
+					rail_way > 0
+				}
+			}
+		}
+		available = {
+			command_power > 29
+		}
+		complete_effect = {
+			add_command_power = -30
+			add_autonomy_score = {
+				value = 10
+				localization = GENERIC_raids
+			}
+		}
+		remove_effect = {
+			FROM = {
+				damage_building = {
+					tags = { infrastructure rail_way }
+					damage = 1
+				}
+			}
+		}
+		ai_will_do = {
+			base = 0
+			modifier = {
+				FROM = { any_neighbor_state = { controller = { any_enemy_country = { ROOT = { is_puppet_of = PREV } } } } }
+				add = 35
+			}
+		}
+	}
+	GENERIC_raid_on_military_base = {
+		days_remove = 25
+		days_re_enable = 60
+		icon = generic_merge_plant_aircraft
+		cost = 45
+		state_target = yes
+		target_array = FROM.owned_states
+		target_trigger = {
+			FROM = {
+				is_controlled_by_ROOT_or_ally = yes
+				OR = {
+					arms_factory > 0
+					air_base > 0
+					dockyard > 0
+				}
+			}
+		}
+		visible = {
+			FROM = {
+				is_controlled_by_ROOT_or_ally = yes
+				OR = {
+					arms_factory > 0
+					air_base > 0
+					dockyard > 0
+				}
+			}
+		}
+		available = {
+			command_power > 29
+		}
+		complete_effect = {
+			add_command_power = -30
+			add_autonomy_score = {
+				value = 10
+				localization = GENERIC_raids
+			}
+		}
+		remove_effect = {
+			FROM = {
+				damage_building = {
+					tags = { arms_factory air_base dockyard }
+					damage = 1
+				}
+			}
+		}
+		ai_will_do = {
+			base = 0
+			modifier = {
+				FROM = { any_neighbor_state = { controller = { any_enemy_country = { ROOT = { is_puppet_of = PREV } } } } }
+				add = 35
+			}
+		}
+	}
+	GENERIC_raid_on_civil_infrastructure = {
+		days_remove = 25
+		days_re_enable = 60
+		icon = generic_merge_plant_materiel
+		cost = 25
+		state_target = yes
+		target_array = FROM.owned_states
+		target_trigger = {
+			FROM = {
+				is_controlled_by_ROOT_or_ally = yes
+				OR = {
+					industrial_complex > 0
+					naval_base > 0
+				}
+			}
+		}
+		visible = {
+			FROM = {
+				is_controlled_by_ROOT_or_ally = yes
+				OR = {
+					industrial_complex > 0
+					naval_base > 0
+				}
+			}
+		}
+		available = {
+			command_power > 29
+		}
+		complete_effect = {
+			add_command_power = -30
+			add_autonomy_score = {
+				value = 10
+				localization = GENERIC_raids
+			}
+		}
+		remove_effect = {
+			FROM = {
+				damage_building = {
+					tags = { industrial_complex naval_base }
+					damage = 1
+				}
+			}
+		}
+		ai_will_do = {
+			base = 0
+			modifier = {
+				FROM = { any_neighbor_state = { controller = { any_enemy_country = { ROOT = { is_puppet_of = PREV } } } } }
+				add = 35
+			}
+		}
+	}
+	GENERIC_raid_on_oil = {
+		days_remove = 25
+		days_re_enable = 60
+		icon = oil
+		cost = 25
+		state_target = yes
+		target_array = FROM.owned_states
+		target_trigger = {
+			FROM = {
+				is_controlled_by_ROOT_or_ally = yes
+				OR = {
+					synthetic_refinery > 0
+					fuel_silo > 0
+				}
+			}
+		}
+		visible = {
+			FROM = {
+				is_controlled_by_ROOT_or_ally = yes
+				OR = {
+					synthetic_refinery > 0
+					fuel_silo > 0
+				}
+			}
+		}
+		available = {
+			command_power > 29
+		}
+		complete_effect = {
+			add_command_power = -30
+			add_autonomy_score = {
+				value = 10
+				localization = GENERIC_raids
+			}
+		}
+		remove_effect = {
+			FROM = {
+				damage_building = {
+					tags = { synthetic_refinery fuel_silo }
+					damage = 1
+				}
+			}
+		}
+		ai_will_do = {
+			base = 0
+			modifier = {
+				FROM = { any_neighbor_state = { controller = { any_enemy_country = { ROOT = { is_puppet_of = PREV } } } } }
+				add = 35
+			}
+		}
+	}
+	GENERIC_raid_on_radio = {
+		days_remove = 25
+		days_re_enable = 60
+		icon = hol_radio_oranje
+		cost = 25
+		state_target = yes
+		target_array = FROM.owned_states
+		target_trigger = {
+			FROM = {
+				is_controlled_by_ROOT_or_ally = yes
+				OR = {
+					radar_station > 0
+					energy_infrastructure > 0
+					industrial_infrastructure > 0
+				}
+			}
+		}
+		visible = {
+			FROM = {
+				is_controlled_by_ROOT_or_ally = yes
+				OR = {
+					radar_station > 0
+					energy_infrastructure > 0
+					industrial_infrastructure > 0
+				}
+			}
+		}
+		available = {
+			command_power > 29
+		}
+		complete_effect = {
+			add_command_power = -30
+			add_autonomy_score = {
+				value = 10
+				localization = GENERIC_raids
+			}
+		}
+		remove_effect = {
+			FROM = {
+				damage_building = {
+					tags = { industrial_infrastructure radar_station energy_infrastructure }
+					damage = 1
+				}
+			}
+		}
+		ai_will_do = {
+			base = 0
+			modifier = {
+				FROM = { any_neighbor_state = { controller = { any_enemy_country = { ROOT = { is_puppet_of = PREV } } } } }
+				add = 35
 			}
 		}
 	}

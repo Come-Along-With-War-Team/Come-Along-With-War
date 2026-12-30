@@ -71,6 +71,8 @@
  rat_drift_desc: ""
  ann_drift: "Давление аннигиляции"
  ann_drif: ""
+ GENERIC_explore_res: "Разведка ресурсов"
+ GENERIC_explore_res_desc: "Наша метрополия заинтересована в том, чтобы мы добывали усерднее."
  #
  GENERIC_rationalism_group: "Свет науки"
  GENERIC_rationalism_group_desc: "Научная группа, основанная ботанами, чтобы ботанить вместе."
