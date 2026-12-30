@@ -1,0 +1,26 @@
+state = {
+    id = 161
+    name = "STATE_161"
+    manpower = 361920
+    state_category = town
+
+    history = {
+        owner = LEM
+        add_core_of = LEM
+
+        victory_points = { 1471 15 }
+
+        buildings = {
+            infrastructure = 3
+            industrial_complex = 1
+        }
+    }
+
+    resources = {
+        rubber = 3
+    }
+
+    provinces = { 1387 1390 1394 1396 1400 1453 1454 1456 1460 1462 1465 1468 1471 1474 5135 5402 }
+
+    local_supplies = 0
+}

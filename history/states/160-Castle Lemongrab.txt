@@ -1,0 +1,24 @@
+state = {
+    id = 160
+    name = "STATE_160"
+    manpower = 475930
+    state_category = city
+
+    history = {
+        owner = LEM
+        add_core_of = LEM
+
+        victory_points = { 5134 25 }
+
+        buildings = {
+            infrastructure = 3
+            industrial_complex = 2
+            arms_factory = 2
+            air_base = 1
+        }
+    }
+
+    provinces = { 5129 5130 5131 5132 5133 5134 }
+
+    local_supplies = 0
+}

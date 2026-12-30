@@ -102,6 +102,13 @@
  STATE_159:"Bezelford"
  STATE_55:"Hallmark"
 
+# LEM LEMONGRAB
+ STATE_160:"Castle Lemongrab"
+ STATE_161:"Lemonton"
+ STATE_162:"Citrus Mines"
+ STATE_163:"Pulpingham"
+ STATE_34:0 "Zestmoor"
+
  STATE_1:0 "Assassins"
  STATE_2:0 "Bee"
  STATE_3:0 "Bear"
@@ -132,7 +139,6 @@
  STATE_31:0 "Huge"
  STATE_32:0 "Ice"
  STATE_33:0 "Jungle"
- STATE_34:0 "Lemongrab"
  STATE_35:0 "Great Library"
  STATE_36:0 "Lizard"
  STATE_37:0 "Mo Co"

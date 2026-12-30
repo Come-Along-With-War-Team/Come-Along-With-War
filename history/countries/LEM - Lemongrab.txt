@@ -1,14 +1,13 @@
-capital = 34
+capital = 160
 
 oob = ""
 
-set_research_slots = 3
+set_research_slots = 2
 
 set_stability = 0.75
 set_war_support = 0.30
 
 # Starting Politics
-
 
 set_politics = {
     ruling_party = traditionalism
@@ -20,7 +19,7 @@ set_politics = {
 set_popularities = {
     traditionalism = 65
     rationalism = 25
-    traditionalism = 5
+    collectivism = 5
     supremacist = 5
     annihilation = 0
 }

@@ -1,0 +1,26 @@
+state = {
+    id = 162
+    name = "STATE_162"
+    manpower = 221300
+    state_category = rural
+
+    history = {
+        owner = LEM
+        add_core_of = LEM
+
+        victory_points = { 1466 5 }
+
+        buildings = {
+            infrastructure = 2
+        }
+    }
+
+    resources = {
+        steel = 10
+        coal = 6
+    }
+
+    provinces = { 1457 1466 1678 1681 1685 1692 3622 3717 3718 4026 4027 4030 }
+
+    local_supplies = 0
+}
