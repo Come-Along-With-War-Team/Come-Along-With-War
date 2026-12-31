@@ -2,6 +2,7 @@ strategic_region={
 	id = 10
 	name = "STRATEGICREGION_10"
 	provinces = { 7962 8148 }
+	naval_terrain=water_deep_ocean
 	weather = {
 		period = {
 			between = { 0.0 30.0 }
