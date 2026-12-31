@@ -1,0 +1,26 @@
+state = {
+	id = 171
+	name = "STATE_171"
+	manpower = 190000
+	state_category = pastoral
+
+	history = {
+		owner = VRT
+		add_core_of = VRT
+
+		victory_points = { 2487 1 }
+
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces = { 2483 2484 2487 2488 2492 2494 2497 }
+
+	resources = {
+		steel = 12
+		coal = 8
+	}
+
+	local_supplies = 0
+}

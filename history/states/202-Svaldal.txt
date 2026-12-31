@@ -1,0 +1,21 @@
+state = {
+	id = 202
+	name = "STATE_202"
+	manpower = 31250
+	state_category = enclave
+
+	history = {
+		owner = ICE
+		add_core_of = ICE
+
+		victory_points = { 4625 1 }
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = { 4617 4618 4619 4623 4625 4626 4628 4629 4631 4632 4635 4637 }
+
+	local_supplies = 0
+}

@@ -1,0 +1,21 @@
+state = {
+	id = 199
+	name = "STATE_199"
+	manpower = 50000
+	state_category = pastoral
+
+	history = {
+		owner = ICE
+		add_core_of = ICE
+
+		victory_points = { 1078 3 }
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = { 1074 1077 1078 1080 1081 1082 1083 1084 1620 1622 1624 1629 1631 1638 1640 1641 1765 4896 }
+
+	local_supplies = 0
+}

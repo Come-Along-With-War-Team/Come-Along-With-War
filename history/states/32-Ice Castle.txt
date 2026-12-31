@@ -1,0 +1,29 @@
+state = {
+	id = 32
+	name = "STATE_32"
+	manpower = 300000
+	state_category = city
+
+	history = {
+		owner = ICE
+		add_core_of = ICE
+
+		victory_points = { 1790 25 }
+
+		buildings = {
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 1
+			infrastructure = 3
+		}
+	}
+
+	provinces = { 1775 1785 1790 }
+
+	resources = {
+		steel = 6
+		coal = 4
+	}
+
+	local_supplies = 0
+}

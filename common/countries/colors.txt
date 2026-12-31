@@ -347,6 +347,11 @@ SHN = {
 	color_ui = rgb { 218 118 148 }
 }
 
+SZL = {
+	color = rgb { 46 112 168 }
+	color_ui = rgb { 66 132 188 }
+}
+
 WLD = {
 	color = rgb { 95 110 95 }
 	color_ui = rgb { 115 130 115 }

@@ -615,6 +615,20 @@ characters = {
 		}
 	}
 
+	SZL_generic_leader = {
+		name = "Provisional Council"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_generic_leader"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
+
 	SKL_generic_leader = {
 		name = "Provisional Council"
 		portraits = {

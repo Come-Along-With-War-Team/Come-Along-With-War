@@ -1,0 +1,16 @@
+state = {
+	id = 169
+	name = "STATE_169"
+	manpower = 0
+	state_category = wasteland
+	impassable = yes
+
+	history = {
+		owner = VRT
+		add_core_of = VRT
+	}
+
+	provinces = { 1472 2493 2624 2629 2631 2632 2633 2636 2638 2639 3056 }
+
+	local_supplies = 0
+}

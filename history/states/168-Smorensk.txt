@@ -1,0 +1,22 @@
+state = {
+	id = 168
+	name = "STATE_168"
+	manpower = 390000
+	state_category = town
+
+	history = {
+		owner = VRT
+		add_core_of = VRT
+
+		victory_points = { 2793 10 }
+
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+		}
+	}
+
+	provinces = { 2491 2626 2628 2634 2635 2792 2793 2794 4141 4147 4961 4962 4963 4964 }
+
+	local_supplies = 0
+}

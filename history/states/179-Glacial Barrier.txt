@@ -1,0 +1,16 @@
+state = {
+	id = 179
+	name = "STATE_179"
+	manpower = 0
+	state_category = wasteland
+	impassable = yes
+
+	history = {
+		owner = ICE
+		add_core_of = ICE
+	}
+
+	provinces = { 837 841 843 860 878 883 889 892 896 }
+
+	local_supplies = 0
+}

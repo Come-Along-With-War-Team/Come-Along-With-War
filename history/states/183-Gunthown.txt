@@ -1,0 +1,22 @@
+state = {
+	id = 183
+	name = "STATE_183"
+	manpower = 150000
+	state_category = town
+
+	history = {
+		owner = ICE
+		add_core_of = ICE
+
+		victory_points = { 316 15 }
+
+		buildings = {
+			industrial_complex = 1
+			infrastructure = 2
+		}
+	}
+
+	provinces = { 277 279 281 287 298 300 303 308 309 315 316 320 323 864 875 876 885 887 900 8425 }
+
+	local_supplies = 0
+}

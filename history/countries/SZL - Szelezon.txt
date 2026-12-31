@@ -1,0 +1,24 @@
+capital = 8
+
+oob = ""
+
+set_research_slots = 2
+set_stability = 0.70
+set_war_support = 0.35
+
+set_politics = {
+    ruling_party = traditionalism
+    last_election = "1000.1.1"
+    election_frequency = 48
+    elections_allowed = no
+}
+
+set_popularities = {
+    traditionalism = 70
+    rationalism = 15
+    supremacist = 10
+    collectivism = 5
+    annihilation = 0
+}
+
+recruit_character = SZL_generic_leader

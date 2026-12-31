@@ -1,0 +1,25 @@
+state = {
+	id = 186
+	name = "STATE_186"
+	manpower = 75000
+	state_category = rural
+
+	history = {
+		owner = ICE
+		add_core_of = ICE
+
+		victory_points = { 3199 5 }
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = { 862 888 3199 3203 3211 3214 3224 3231 }
+
+	resources = {
+		coal = 3
+	}
+
+	local_supplies = 0
+}
