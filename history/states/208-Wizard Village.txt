@@ -1,0 +1,21 @@
+state = {
+	id = 208
+	name = "STATE_208"
+	manpower = 200000
+	state_category = pastoral
+
+	history = {
+		owner = WIZ
+		add_core_of = WIZ
+
+		victory_points = { 3011 5 }
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = { 623 624 2999 3000 3004 3006 3007 3010 3011 4092 4093 4395 4398 4402 4405 5487 5488 5981 6120 6121 6125 6127 6128 }
+
+	local_supplies = 0
+}

@@ -1,0 +1,24 @@
+state = {
+	id = 69
+	name = "STATE_69"
+	manpower = 420000
+	state_category = city
+
+	history = {
+		owner = WIZ
+		add_core_of = WIZ
+
+		victory_points = { 5789 20 }
+
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 3
+			arms_factory = 1
+			air_base = 1
+		}
+	}
+
+	provinces = { 5786 5789 5800 5805 5806 }
+
+	local_supplies = 0
+}

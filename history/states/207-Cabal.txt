@@ -1,0 +1,26 @@
+state = {
+	id = 207
+	name = "STATE_207"
+	manpower = 130000
+	state_category = pastoral
+
+	history = {
+		owner = WIZ
+		add_core_of = WIZ
+
+		victory_points = { 822 5 }
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = { 816 817 819 822 4142 4145 4146 4653 4654 4662 4667 4681 5011 }
+
+	resources = {
+		tungsten = 2
+		coal = 2
+	}
+
+	local_supplies = 0
+}

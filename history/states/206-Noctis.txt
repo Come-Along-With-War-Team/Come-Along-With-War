@@ -1,0 +1,27 @@
+state = {
+	id = 206
+	name = "STATE_206"
+	manpower = 180000
+	state_category = rural
+
+	history = {
+		owner = WIZ
+		add_core_of = WIZ
+
+		victory_points = { 4659 10 }
+
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+		}
+	}
+
+	provinces = { 3001 3002 3003 3005 3009 3012 4652 4656 4657 4659 4663 4665 4666 4680 4682 5010 }
+
+	resources = {
+		steel = 4
+		coal = 4
+	}
+
+	local_supplies = 0
+}

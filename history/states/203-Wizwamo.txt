@@ -1,0 +1,28 @@
+state = {
+	id = 203
+	name = "STATE_203"
+	manpower = 200000
+	state_category = town
+
+	history = {
+		owner = WIZ
+		add_core_of = WIZ
+
+		victory_points = { 5795 10 }
+
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces = { 5787 5790 5795 5796 5798 5801 5842 5843 5845 }
+
+	resources = {
+		steel = 4
+		tungsten = 4
+	}
+
+	local_supplies = 0
+}

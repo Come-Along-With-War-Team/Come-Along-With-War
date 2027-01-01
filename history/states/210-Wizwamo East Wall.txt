@@ -1,0 +1,16 @@
+state = {
+	id = 210
+	name = "STATE_210"
+	manpower = 0
+	state_category = wasteland
+	impassable = yes
+
+	history = {
+		owner = WIZ
+		add_core_of = WIZ
+	}
+
+	provinces = { 4661 5785 5791 5802 }
+
+	local_supplies = 0
+}

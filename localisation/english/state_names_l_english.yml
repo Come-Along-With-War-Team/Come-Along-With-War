@@ -180,7 +180,7 @@
  STATE_65:0 "Villagers"
  STATE_67:0 "Wildberry"
  STATE_68:0 "Woodland"
- STATE_69:0 "Wizard"
+ STATE_69:0 "Wizard City"
  STATE_71:0 "Whywolves"
  STATE_70:0 "South Woobeewoo"
 
@@ -216,3 +216,13 @@
  STATE_200:0 "Bear Claw"
  STATE_201:0 "Narvik Head"
  STATE_202:0 "Svaldal"
+
+ STATE_203:0 "Wizwamo"
+ STATE_204:0 "Lumen Bay"
+ STATE_205:0 "Solaria"
+ STATE_206:0 "Noctis"
+ STATE_207:0 "Cabal"
+ STATE_208:0 "Wizard Village"
+ STATE_209:0 "Wizwamo West Wall"
+ STATE_210:0 "Wizwamo East Wall"
+ STATE_211:0 "Wizwamo South Rim"

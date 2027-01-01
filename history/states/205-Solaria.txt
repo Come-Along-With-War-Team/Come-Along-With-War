@@ -1,0 +1,25 @@
+state = {
+	id = 205
+	name = "STATE_205"
+	manpower = 150000
+	state_category = rural
+
+	history = {
+		owner = WIZ
+		add_core_of = WIZ
+
+		victory_points = { 5648 10 }
+
+		buildings = {
+			infrastructure = 1
+
+			5648 = {
+				naval_base = 1
+			}
+		}
+	}
+
+	provinces = { 2266 2267 3643 3995 3996 4372 4373 4374 5648 }
+
+	local_supplies = 0
+}
