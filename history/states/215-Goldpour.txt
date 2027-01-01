@@ -1,0 +1,25 @@
+state = {
+	id = 215
+	name = "STATE_215"
+	manpower = 145000
+	state_category = rural
+
+	history = {
+		owner = WBY
+		add_core_of = WBY
+
+		victory_points = { 68 5 }
+
+		buildings = {
+			infrastructure = 1
+			dockyard = 1
+			68 = {
+				naval_base = 2
+			}
+		}
+	}
+
+	provinces = { 68 1320 1321 1322 3243 3245 3246 3247 3248 3249 5620 }
+
+	local_supplies = 0
+}

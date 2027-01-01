@@ -1,0 +1,24 @@
+state = {
+	id = 214
+	name = "STATE_214"
+	manpower = 350000
+	state_category = city
+
+	history = {
+		owner = WBY
+		add_core_of = WBY
+
+		victory_points = { 4421 20 }
+
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 1
+		}
+	}
+
+	provinces = { 2045 4417 4421 4423 5610 }
+
+	local_supplies = 0
+}

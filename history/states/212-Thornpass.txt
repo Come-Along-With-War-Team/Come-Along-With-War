@@ -1,0 +1,17 @@
+state = {
+	id = 212
+	name = "STATE_212"
+	manpower = 80000
+	state_category = pastoral
+
+	history = {
+		owner = WBY
+		add_core_of = WBY
+
+		victory_points = { 5611 1 }
+	}
+
+	provinces = { 5611 5613 5619 5621 5625 }
+
+	local_supplies = 0
+}

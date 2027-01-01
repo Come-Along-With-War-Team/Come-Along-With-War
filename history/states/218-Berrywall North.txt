@@ -1,0 +1,16 @@
+state = {
+	id = 218
+	name = "STATE_218"
+	manpower = 0
+	state_category = wasteland
+	impassable = yes
+
+	history = {
+		owner = WBY
+		add_core_of = WBY
+	}
+
+	provinces = { 5609 5612 5614 5615 5617 5618 5622 5624 5626 5627 5846 8354 }
+
+	local_supplies = 0
+}

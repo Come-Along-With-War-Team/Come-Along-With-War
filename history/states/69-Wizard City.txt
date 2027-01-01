@@ -8,7 +8,7 @@ state = {
 		owner = WIZ
 		add_core_of = WIZ
 
-		victory_points = { 5789 20 }
+		victory_points = { 5789 25 }
 
 		buildings = {
 			infrastructure = 3

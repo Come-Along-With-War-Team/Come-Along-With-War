@@ -1,0 +1,26 @@
+state = {
+	id = 67
+	name = "STATE_67"
+	manpower = 215000
+	state_category = town
+
+	history = {
+		owner = WBY
+		add_core_of = WBY
+
+		victory_points = { 1124 10 }
+
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+	}
+
+	provinces = { 1122 1123 1124 2206 2209 2210 4287 4289 4290 5262 }
+
+	resources = {
+		coal = 6
+	}
+
+	local_supplies = 0
+}
