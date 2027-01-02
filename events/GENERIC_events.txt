@@ -290,11 +290,15 @@ country_event = {
 		name = caww.11.a
 		ai_chance = {
 			base = 5
+			modifier = {
+				is_historical_focus_on = yes
+				FROM = { is_ai = yes }
+				add = -35
+			}
 		}
 		if = {
 			limit = {
 				is_ai = yes
-				is_historical_focus_on = no
 			}
 			every_core_state = { add_core_of = FROM }
 			FROM = {
@@ -317,6 +321,11 @@ country_event = {
 		name = caww.11.b
 		ai_chance = {
 			base = 1
+			modifier = {
+				is_historical_focus_on = yes
+				FROM = { is_ai = yes }
+				add = 100
+			}
 		}
 		FROM = {
 			add_political_power = 250
