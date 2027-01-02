@@ -115,6 +115,7 @@
  effect_tooltip_agree: "\n§YЭффект в случае согласия:§!"
  effect_tooltip_notagree: "\n§YНо в случае отказа:§!"
  ###SHARED FOCUS
+ GENERIC_its_time_tt: "§RРаботает только в том случае, если [THIS.GetName] управляется ИИ!§!"
  GENERIC_foundation_of_economy: "Восстановить [ROOT.GetName]"
  GENERIC_foundation_of_economy_desc: "Кризис элементов не пощадил никого, включая [ROOT.GetName]. И пусть пройдёт не мало времени, прежде чем мы сможем оправиться от такого, первый кирпичик светлого будущего будет заложен уже сегодня."
  GENERIC_create_army: "Армия им. [ROOT.GetLeader]"

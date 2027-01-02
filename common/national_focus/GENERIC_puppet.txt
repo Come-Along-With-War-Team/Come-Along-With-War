@@ -634,6 +634,7 @@
 									transfer_troops = yes
 								}
 							}
+							custom_effect_tooltip = GENERIC_its_time_tt
 						}
 						else = {
 							annex_country = {
