@@ -1,4 +1,153 @@
 our_subject_ruling_category = {
+	GENERIC_spons_factory = {
+		days_remove = 35
+		icon = generic_construction
+		cost = 100
+		target_array = ROOT.subjects
+		target_trigger = {
+			FROM = {
+				has_completed_focus = GENERIC_unite_industri
+			}
+		}
+		visible = {
+			FROM = {
+				has_completed_focus = GENERIC_unite_industri
+			}
+		}
+		available = {
+			num_of_civilian_factories_available_for_projects > 1
+		}
+		modifier = {
+			civilian_factory_use = 2
+		}
+		remove_effect = {
+			FROM = {
+				random_controlled_state = {
+					limit = {
+						free_building_slots = {
+							building = industrial_complex
+							size > 0
+							include_locked = yes
+						}
+					}
+					add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 15
+				FROM = {
+					industrial_complex < 3
+				}
+			}
+		}
+	}
+	GENERIC_spons_arms = {
+		days_remove = 35
+		icon = generic_construction
+		cost = 100
+		target_array = ROOT.subjects
+		target_trigger = {
+			FROM = {
+				has_completed_focus = GENERIC_unite_industri
+			}
+		}
+		visible = {
+			FROM = {
+				has_completed_focus = GENERIC_unite_industri
+			}
+		}
+		available = {
+			num_of_civilian_factories_available_for_projects > 1
+		}
+		modifier = {
+			civilian_factory_use = 2
+		}
+		remove_effect = {
+			FROM = {
+				random_controlled_state = {
+					limit = {
+						free_building_slots = {
+							building = arms_factory
+							size > 0
+							include_locked = yes
+						}
+					}
+					add_building_construction = {
+						type = arms_factory
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 15
+				FROM = {
+					arms_factory < 3
+				}
+			}
+		}
+	}
+	GENERIC_spons_docy = {
+		days_remove = 35
+		icon = generic_construction
+		cost = 100
+		target_array = ROOT.subjects
+		target_trigger = {
+			FROM = {
+				has_completed_focus = GENERIC_unite_industri
+			}
+		}
+		visible = {
+			FROM = {
+				has_completed_focus = GENERIC_unite_industri
+			}
+		}
+		available = {
+			FROM = { any_owned_state = { is_coastal = yes } }
+			num_of_civilian_factories_available_for_projects > 1
+		}
+		modifier = {
+			civilian_factory_use = 2
+		}
+		remove_effect = {
+			FROM = {
+				random_controlled_state = {
+					limit = {
+						is_coastal = yes
+						free_building_slots = {
+							building = dockyard
+							size > 0
+							include_locked = yes
+						}
+					}
+					add_building_construction = {
+						type = dockyard
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 15
+				FROM = {
+					dockyard < 3
+				}
+			}
+		}
+	}
 	GENERIC_ideological_pressure_on_puppet = {
 		days_remove = 35
 		icon = eng_propaganda_campaigns

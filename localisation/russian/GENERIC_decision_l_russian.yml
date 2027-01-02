@@ -93,6 +93,12 @@
  GENERIC_unite_road_decision_desc: ""
  GENERIC_debt: "Занять средства у: [FROM.GetName]"
  GENERIC_debt_desc: ""
+ GENERIC_spons_factory: "Спонсировать постройку фабрики: [FROM.GetName]"
+ GENERIC_spons_factory_desc: ""
+ GENERIC_spons_arms: "Спонсировать постройку военного завода: [FROM.GetName]"
+ GENERIC_spons_arms_desc: ""
+ GENERIC_spons_docy: "Спонсировать постройку верфи: [FROM.GetName]"
+ GENERIC_spons_docy_desc: ""
  #######
  inside_policy: "Внутреняя политика"
  inside_policy_desc: "Временное описание просто для того, чтобы картинка могла появится. Они не появляются без описания в категории решений."
