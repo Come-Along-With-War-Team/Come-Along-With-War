@@ -1,7 +1,23 @@
 ideas = {
     country = {
+		GENERIC_unite_army = {
+			picture = FIN_finnish_federation_of_trade_unions_heavy
+			available = {
+				OR = {
+					is_puppet = yes
+					any_other_country = { is_puppet_of = PREV }
+				}
+			}
+			modifier = {
+				training_time_factor = -0.15
+				command_abilities_cost_factor = -0.25
+				transport_capacity = -0.15
+				land_reinforce_rate = 0.15
+				additional_brigade_column_size = 1
+			}
+		}
 		GENERIC_unite_projects = {
-			picture = mex_revolutionary_army
+			picture = FIN_finnish_federation_of_trade_unions_light
 			available = {
 				OR = {
 					is_puppet = yes
@@ -47,6 +63,30 @@ ideas = {
 				extra_trade_to_overlord_factor = 0.05
 				mic_to_overlord_factor = 0.1
 				cic_to_overlord_factor = 0.1
+			}
+		}
+		GENERIC_coop_state = {
+			picture = tur_disorganised_armed_forces
+			available = { is_puppet = yes }
+			modifier = {
+				political_power_gain = 0.5
+				consumer_goods_factor = -0.25
+				autonomy_gain = 0.5
+				master_ideology_drift = 0.1
+				overlord_trade_cost_factor = -0.2
+				license_subject_master_purchase_cost = -0.2
+				extra_trade_to_overlord_factor = 0.1
+				mic_to_overlord_factor = 0.25
+				cic_to_overlord_factor = 0.25
+			}
+		}
+		GENERIC_liberation_war = {
+			picture = hol_liberation
+			modifier = {
+				army_core_attack_factor = 0.25
+				army_core_defence_factor = 0.25
+				surrender_limit = 0.5
+				org_loss_at_low_org_factor = -0.25
 			}
 		}
 		GENERIC_arms_way = {

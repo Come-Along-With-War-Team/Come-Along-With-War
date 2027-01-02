@@ -1,6 +1,7 @@
 our_subject_ruling_category = {
 	GENERIC_spons_factory = {
-		days_remove = 35
+		days_remove = 60
+		days_re_enable = 100
 		icon = generic_construction
 		cost = 100
 		target_array = ROOT.subjects
@@ -49,7 +50,8 @@ our_subject_ruling_category = {
 		}
 	}
 	GENERIC_spons_arms = {
-		days_remove = 35
+		days_remove = 60
+		days_re_enable = 100
 		icon = generic_construction
 		cost = 100
 		target_array = ROOT.subjects
@@ -98,7 +100,8 @@ our_subject_ruling_category = {
 		}
 	}
 	GENERIC_spons_docy = {
-		days_remove = 35
+		days_remove = 60
+		days_re_enable = 100
 		icon = generic_construction
 		cost = 100
 		target_array = ROOT.subjects
@@ -144,6 +147,50 @@ our_subject_ruling_category = {
 				add = 15
 				FROM = {
 					dockyard < 3
+				}
+			}
+		}
+	}
+	GENERIC_training = {
+		days_remove = 60
+		days_re_enable = 60
+		icon = generic_construction
+		cost = 85
+		target_array = ROOT.subjects
+		target_trigger = {
+			FROM = {
+				has_completed_focus = GENERIC_unite_army
+			}
+		}
+		visible = {
+			FROM = {
+				has_completed_focus = GENERIC_unite_army
+			}
+		}
+		available = {
+			command_power > 29
+			FROM = { NOT = { has_autonomy_state = autonomy_dominion } }
+		}
+		complete_effect = { add_command_power = -30 }
+		modifier = {
+			subjects_autonomy_gain = -0.5
+		}
+		remove_effect = {
+			army_experience = 5
+			air_experience = 5
+			navy_experience = 5
+			FROM = {
+				army_experience = 5
+				air_experience = 5
+				navy_experience = 5
+			}
+		}
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 15
+				FROM = {
+					compare_autonomy_progress_ratio > 0.85
 				}
 			}
 		}

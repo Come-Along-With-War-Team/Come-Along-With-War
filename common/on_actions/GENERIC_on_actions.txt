@@ -90,14 +90,20 @@ on_actions = {
 						division = "name = \"Liberate army\" division_template = \"Liberate army\" start_experience_factor = 1"
 						owner = ROOT
 					}
+				}
+				random_owned_state = {
 					create_unit = {
 						division = "name = \"Liberate army\" division_template = \"Liberate army\" start_experience_factor = 1"
 						owner = ROOT
 					}
+				}
+				random_owned_state = {
 					create_unit = {
 						division = "name = \"Liberate army\" division_template = \"Liberate army\" start_experience_factor = 1"
 						owner = ROOT
 					}
+				}
+				random_owned_state = {
 					create_unit = {
 						division = "name = \"Liberate army\" division_template = \"Liberate army\" start_experience_factor = 1"
 						owner = ROOT

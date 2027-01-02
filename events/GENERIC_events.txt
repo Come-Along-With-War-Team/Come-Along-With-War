@@ -250,3 +250,82 @@ country_event = {
 		effect_tooltip = { FROM = { add_political_power = 100 } }
 	}
 }
+country_event = {
+	id = caww.10
+	title = caww.10.t
+	desc = caww.10.d
+	picture = GFX_report_event_generic_lands
+    is_triggered_only = yes
+
+	option = {
+		name = caww.10.a
+		FROM = {
+			add_timed_idea = {
+				idea = GENERIC_liberation_war
+				days = 85
+			}
+			add_country_leader_trait = father_of_nation
+		}
+		set_autonomy = {
+			target = FROM
+			autonomous_state = autonomy_free
+			end_wars = yes
+			end_civil_wars = no
+			keep_subjects = no
+		}
+		declare_war_on = {
+			target = FROM
+			type = annex_everything
+		}
+	}
+}
+country_event = {
+	id = caww.11
+	title = caww.11.t
+	desc = caww.11.d
+	picture = GFX_report_event_generic_lands
+    is_triggered_only = yes
+
+	option = {
+		name = caww.11.a
+		ai_chance = {
+			base = 5
+		}
+		if = {
+			limit = {
+				is_ai = yes
+			}
+			every_core_state = { add_core_of = FROM }
+			FROM = {
+				country_event = yes.1
+				annex_country = {
+					target = ROOT
+					transfer_troops = yes
+				}
+			}
+		}
+		else = {
+			annex_country = {
+				target = FROM
+				transfer_troops = yes
+			}
+		FROM = { country_event = yes.1 }
+		}
+	}
+	option = {
+		name = caww.11.b
+		ai_chance = {
+			base = 1
+		}
+		FROM = {
+			add_political_power = 250
+			add_command_power = 30
+			add_war_support = 0.15
+			add_autonomy_score = {
+				value = 500
+				localization = GENERIC_its_time
+			}
+			country_event = no.1 
+		}
+	}
+}

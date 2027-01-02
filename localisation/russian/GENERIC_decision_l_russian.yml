@@ -99,6 +99,8 @@
  GENERIC_spons_arms_desc: ""
  GENERIC_spons_docy: "Спонсировать постройку верфи: [FROM.GetName]"
  GENERIC_spons_docy_desc: ""
+ GENERIC_training: "Провести учения: [FROM.GetName]"
+ GENERIC_training_desc: ""
  #######
  inside_policy: "Внутреняя политика"
  inside_policy_desc: "Временное описание просто для того, чтобы картинка могла появится. Они не появляются без описания в категории решений."
